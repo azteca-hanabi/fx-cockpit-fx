@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T06:37:10Z",
-  "last_checked": "2026-11-29T06:37:10Z",
+  "updated": "2026-11-29T16:05:25Z",
+  "last_checked": "2026-11-29T16:05:25Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -50,22 +50,43 @@
       "link": "https://jp.investing.com/news/commodities-news/article-1771823",
       "published": "2026-11-27 01:27:52",
       "isoDate": "2026-11-27T01:27:52Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "欧州ガス価格、中東情勢緊迫化で方向感定まらず",
-      "link": "https://jp.investing.com/news/commodities-news/article-1771669",
-      "published": "2026-11-26 11:14:58",
-      "isoDate": "2026-11-26T11:14:58Z"
     }
   ],
   "usdjpy_items": [
+    {
+      "source": "Investing.com 外為",
+      "title": "米国株の急落、過去の弱気相場と「3つの違い」　ドイツ銀行が分析",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1772533",
+      "published": "2026-11-29 09:39:24",
+      "isoDate": "2026-11-29T09:39:24Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "米ブラックフライデーのオンライン消費額が過去最高2.1兆円、AI経由の購入も急増",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1772597",
+      "published": "2026-11-29 05:54:56",
+      "isoDate": "2026-11-29T05:54:56Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "サムスン電子、初の「人型ロボット」を来年1月に公開へ　米CESで披露",
+      "link": "https://jp.investing.com/news/company-news/article-1772591",
+      "published": "2026-11-29 04:19:02",
+      "isoDate": "2026-11-29T04:19:02Z"
+    },
     {
       "source": "Investing.com 外為",
       "title": "中国「奇瑞汽車」、人型ロボットを交通警察や病院に導入　高齢者介護にも展開へ",
       "link": "https://jp.investing.com/news/stock-market-news/article-1772545",
       "published": "2026-11-28 15:53:26",
       "isoDate": "2026-11-28T15:53:26Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "バイナンス、ブータンにアジア事業の新拠点設立へ　新興市場への進出加速",
+      "link": "https://jp.investing.com/news/cryptocurrency-news/article-1772541",
+      "published": "2026-11-28 15:14:45",
+      "isoDate": "2026-11-28T15:14:45Z"
     },
     {
       "source": "Investing.com 外為",
@@ -90,20 +111,6 @@
     },
     {
       "source": "Investing.com 外為",
-      "title": "CEO電撃復帰で31％急騰のNVIDIA株、今から買うと「危険すぎる」？",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1768741",
-      "published": "2026-11-28 07:52:28",
-      "isoDate": "2026-11-28T07:52:28Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "今買い時の「高級ブランド株」にフェラーリ、リシュモンなど、投資大手が選定",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1772231",
-      "published": "2026-11-28 07:19:21",
-      "isoDate": "2026-11-28T07:19:21Z"
-    },
-    {
-      "source": "Investing.com 外為",
       "title": "「サイバーマンデー」で60%オフ継続中、InvestingProを年間最安値で利用可能",
       "link": "https://jp.investing.com/news/stock-market-news/article-1772495",
       "published": "2026-11-28 05:53:19",
@@ -115,20 +122,6 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1772452",
       "published": "2026-11-28 00:56:46",
       "isoDate": "2026-11-28T00:56:46Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "人型ロボットの「有望株」にトヨタと小鵬汽車、米ゴールドマンが選定",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1772303",
-      "published": "2026-11-27 15:23:47",
-      "isoDate": "2026-11-27T15:23:47Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "長期投資で検討すべき「日本の大型株」、AIが選ぶ時価総額1兆円超え5銘柄",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1772005",
-      "published": "2026-11-27 07:15:22",
-      "isoDate": "2026-11-27T07:15:22Z"
     }
   ],
   "btc_items": [
