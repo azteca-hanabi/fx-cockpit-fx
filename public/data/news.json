@@ -1,17 +1,38 @@
 {
-  "updated": "2026-11-30T04:01:26Z",
-  "last_checked": "2026-11-30T04:01:26Z",
+  "updated": "2026-11-30T15:59:54Z",
+  "last_checked": "2026-11-30T15:59:54Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
-      "title": "金価格、米雇用統計とFRB政策の手がかりを待ち回復継続",
+      "title": "Saudi Aramcoトップ、フーシ派の攻撃にもかかわらず供給回復を強調",
+      "link": "https://jp.investing.com/news/commodities-news/article-1773432",
+      "published": "2026-11-30 13:42:01",
+      "isoDate": "2026-11-30T13:42:01Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "欧州天然ガス、寒波と湾岸緊張で急反発も11月は約17%の大幅下落",
+      "link": "https://jp.investing.com/news/commodities-news/article-1773055",
+      "published": "2026-11-30 10:05:35",
+      "isoDate": "2026-11-30T10:05:35Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "オマーン原油の公式販売価格、1月は1バレル91.01ドルに下落",
+      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1772990",
+      "published": "2026-11-30 08:36:36",
+      "isoDate": "2026-11-30T08:36:36Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "金、3カ月連続の月間下落に向かう",
       "link": "https://jp.investing.com/news/commodities-news/article-1772760",
       "published": "2026-11-30 02:52:59",
       "isoDate": "2026-11-30T02:52:59Z"
     },
     {
       "source": "Investing.com 商品先物",
-      "title": "原油、湾岸輸出の回復と供給過剰懸念で6月以来初の月間下落へ",
+      "title": "原油、供給過剰懸念で6月以来初の月間下落へ",
       "link": "https://jp.investing.com/news/commodities-news/article-1772722",
       "published": "2026-11-30 01:17:47",
       "isoDate": "2026-11-30T01:17:47Z"
@@ -29,85 +50,71 @@
       "link": "https://jp.investing.com/news/commodities-news/article-1772531",
       "published": "2026-11-28 12:20:46",
       "isoDate": "2026-11-28T12:20:46Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "銀は売られすぎか？UBSが急落後の買い場と判断",
-      "link": "https://jp.investing.com/news/commodities-news/article-1772272",
-      "published": "2026-11-27 14:34:17",
-      "isoDate": "2026-11-27T14:34:17Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "バーンスタイン、2027年に向けた金の強気シナリオを提示",
-      "link": "https://jp.investing.com/news/commodities-news/article-1772245",
-      "published": "2026-11-27 13:56:16",
-      "isoDate": "2026-11-27T13:56:16Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "2027年の原油価格予測：バンク・オブ・アメリカが見るブレント原油の行方",
-      "link": "https://jp.investing.com/news/commodities-news/article-1772187",
-      "published": "2026-11-27 12:17:00",
-      "isoDate": "2026-11-27T12:17:00Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "ヨーロッパ天然ガス価格、週間下落へ－原油は中東攻撃で上昇と乖離",
-      "link": "https://jp.investing.com/news/commodities-news/article-1772169",
-      "published": "2026-11-27 11:56:48",
-      "isoDate": "2026-11-27T11:56:48Z"
     }
   ],
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
-      "title": "SpaceXとテスラ、全株式交換による合併協議が大詰めか＝WSJ",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1772772",
-      "published": "2026-11-30 03:02:30",
-      "isoDate": "2026-11-30T03:02:30Z"
+      "title": "エヌビディア、輸出規制と国家安全保障コンプライアンスプログラムを拡充",
+      "link": "https://jp.investing.com/news/assorted/article-432SI-1773484",
+      "published": "2026-11-30 14:07:03",
+      "isoDate": "2026-11-30T14:07:03Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "第一ライフ、豪州保険大手チャレンジャーに買収額引き上げを提案　独占交渉へ",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1772694",
-      "published": "2026-11-30 00:19:37",
-      "isoDate": "2026-11-30T00:19:37Z"
+      "title": "バーンスタイン、割安なチップ株のトップ銘柄を選定",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1773428",
+      "published": "2026-11-30 13:29:09",
+      "isoDate": "2026-11-30T13:29:09Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "サイバーマンデーセール終了迫る！InvestingProを「60％オフ」で入手するチャンス",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1772675",
-      "published": "2026-11-29 23:19:20",
-      "isoDate": "2026-11-29T23:19:20Z"
+      "title": "イーロン・マスク氏、SpaceX・テスラ合併で最大1520億ドル受け取る可能性",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1773303",
+      "published": "2026-11-30 12:47:27",
+      "isoDate": "2026-11-30T12:47:27Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "台湾地方選で与党・民進党が躍進、中国は「統一は不可避」と警告",
-      "link": "https://jp.investing.com/news/economy-news/article-1772587",
-      "published": "2026-11-29 14:47:26",
-      "isoDate": "2026-11-29T14:47:26Z"
+      "title": "リンクスがAI株の回復を予測、投資家がポジション再構築へ",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1773290",
+      "published": "2026-11-30 12:36:58",
+      "isoDate": "2026-11-30T12:36:58Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "ルイ・ヴィトン、中国事業トップを交代へ　売上低迷と不買運動が打撃",
-      "link": "https://jp.investing.com/news/company-news/article-1772619",
-      "published": "2026-11-29 13:32:30",
-      "isoDate": "2026-11-29T13:32:30Z"
+      "title": "米投資銀行大手が選ぶAI半導体の「最有望株」にブロードコムが浮上、上昇余地61%",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1773141",
+      "published": "2026-11-30 12:21:23",
+      "isoDate": "2026-11-30T12:21:23Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "米民主党、マスクら「テック系富豪」の節税策にメス　課税の抜け穴を規制へ",
-      "link": "https://jp.investing.com/news/economy-news/article-1772614",
-      "published": "2026-11-29 12:50:28",
-      "isoDate": "2026-11-29T12:50:28Z"
+      "title": "AI投資への期待再燃で米株先物上昇、　エヌビディアCEOの議会証言に注目",
+      "link": "https://jp.investing.com/news/economy-news/article-1773016",
+      "published": "2026-11-30 12:15:35",
+      "isoDate": "2026-11-30T12:15:35Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "英政府、Netflixなど動画配信サービス利用者にBBC受信料の支払い義務化を検討",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1772608",
-      "published": "2026-11-29 10:27:13",
-      "isoDate": "2026-11-29T10:27:13Z"
+      "title": "AI株急落で脚光浴びる「バフェット銘柄」、年初来約60%高の米鉄鋼株も",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1772971",
+      "published": "2026-11-30 08:25:07",
+      "isoDate": "2026-11-30T08:25:07Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "韓国当局、AI株急落で1.3兆円規模の「市場安定化基金」を始動、さらに規模拡大へ",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1772831",
+      "published": "2026-11-30 05:31:13",
+      "isoDate": "2026-11-30T05:31:13Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "台湾のサーバー大手株が急落、エヌビディア製AI半導体の中国への不正輸出疑惑で",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1772803",
+      "published": "2026-11-30 04:37:42",
+      "isoDate": "2026-11-30T04:37:42Z"
     },
     {
       "source": "Investing.com 外為",
@@ -115,23 +122,44 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1772533",
       "published": "2026-11-29 09:39:24",
       "isoDate": "2026-11-29T09:39:24Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "韓国市場でAIブーム失速、外国人投資家の資金引き上げ鮮明",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1772589",
-      "published": "2026-11-29 08:37:32",
-      "isoDate": "2026-11-29T08:37:32Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "米ブラックフライデーのオンライン消費額が過去最高2.1兆円、AI経由の購入も急増",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1772597",
-      "published": "2026-11-29 05:54:56",
-      "isoDate": "2026-11-29T05:54:56Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "12月1日にMSCI指数除外予定のストラテジー、114億円相当のビットコインを買い増し",
+      "link": "https://coinpost.jp/?p=750053",
+      "published": "Mon, 30 Nov 2026 22:10:30 +0900",
+      "isoDate": "2026-11-30T13:10:30Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ビットコインとステーブルコインは共存か競合か　業界3氏が議論",
+      "link": "https://coinpost.jp/?p=749793",
+      "published": "Mon, 30 Nov 2026 17:15:52 +0900",
+      "isoDate": "2026-11-30T08:15:52Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ビットコイン暗号解読の噂は裏付けなし、真の脅威は量子コンピュータ＝専門家",
+      "link": "https://coinpost.jp/?p=750003",
+      "published": "Mon, 30 Nov 2026 15:23:58 +0900",
+      "isoDate": "2026-11-30T06:23:58Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ビットコイン保有企業の価値はどこにあるか　上場3社が語る次の一手",
+      "link": "https://coinpost.jp/?p=749758",
+      "published": "Mon, 30 Nov 2026 13:40:17 +0900",
+      "isoDate": "2026-11-30T04:40:17Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "フランクリン・テンプルトン、仮想通貨ETFにHYPE組み入れへ",
+      "link": "https://coinpost.jp/?p=749984",
+      "published": "Mon, 30 Nov 2026 13:27:55 +0900",
+      "isoDate": "2026-11-30T04:27:55Z"
+    },
     {
       "source": "CoinPost",
       "title": "トランプ一族のWLFIトークン急落、USD1も一時ペッグ外れ",
@@ -180,20 +208,6 @@
       "link": "https://coinpost.jp/?p=749831",
       "published": "Sat, 28 Nov 2026 07:05:37 +0900",
       "isoDate": "2026-11-27T22:05:37Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ビットコインがスーパーサイクル確立か、最高値突破なら20万3000ドルも視野に＝アナリスト",
-      "link": "https://coinpost.jp/?p=749833",
-      "published": "Sat, 28 Nov 2026 06:12:41 +0900",
-      "isoDate": "2026-11-27T21:12:41Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "米FRB発言が緩和寄りに転じなければ週末に仮想通貨売りの可能性＝アーサー・ヘイズ予測",
-      "link": "https://coinpost.jp/?p=749684",
-      "published": "Fri, 27 Nov 2026 21:00:29 +0900",
-      "isoDate": "2026-11-27T12:00:29Z"
     }
   ]
 }
