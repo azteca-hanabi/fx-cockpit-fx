@@ -1,7 +1,21 @@
 {
-  "updated": "2026-11-29T22:48:16Z",
-  "last_checked": "2026-11-29T22:48:16Z",
+  "updated": "2026-11-30T04:01:26Z",
+  "last_checked": "2026-11-30T04:01:26Z",
   "gold_items": [
+    {
+      "source": "Investing.com 商品先物",
+      "title": "金価格、米雇用統計とFRB政策の手がかりを待ち回復継続",
+      "link": "https://jp.investing.com/news/commodities-news/article-1772760",
+      "published": "2026-11-30 02:52:59",
+      "isoDate": "2026-11-30T02:52:59Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "原油、湾岸輸出の回復と供給過剰懸念で6月以来初の月間下落へ",
+      "link": "https://jp.investing.com/news/commodities-news/article-1772722",
+      "published": "2026-11-30 01:17:47",
+      "isoDate": "2026-11-30T01:17:47Z"
+    },
     {
       "source": "Investing.com 商品先物",
       "title": "OPEC+、2027年の生産量・能力決定を年央まで延期――米・イラン戦争が影響",
@@ -43,29 +57,29 @@
       "link": "https://jp.investing.com/news/commodities-news/article-1772169",
       "published": "2026-11-27 11:56:48",
       "isoDate": "2026-11-27T11:56:48Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "中東攻撃とペルシャ湾の供給回復が交錯し、原油価格が下落",
-      "link": "https://jp.investing.com/news/commodities-news/article-1771854",
-      "published": "2026-11-27 02:10:15",
-      "isoDate": "2026-11-27T02:10:15Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "金価格、今週の15カ月ぶり安値から3%超反発",
-      "link": "https://jp.investing.com/news/commodities-news/article-1771823",
-      "published": "2026-11-27 01:27:52",
-      "isoDate": "2026-11-27T01:27:52Z"
     }
   ],
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
-      "title": "2026年第3四半期、ヘッジファンドのテック配分が拡大——戦略別パフォーマンスを分析",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1772640",
-      "published": "2026-11-29 18:41:41",
-      "isoDate": "2026-11-29T18:41:41Z"
+      "title": "SpaceXとテスラ、全株式交換による合併協議が大詰めか＝WSJ",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1772772",
+      "published": "2026-11-30 03:02:30",
+      "isoDate": "2026-11-30T03:02:30Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "第一ライフ、豪州保険大手チャレンジャーに買収額引き上げを提案　独占交渉へ",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1772694",
+      "published": "2026-11-30 00:19:37",
+      "isoDate": "2026-11-30T00:19:37Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "サイバーマンデーセール終了迫る！InvestingProを「60％オフ」で入手するチャンス",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1772675",
+      "published": "2026-11-29 23:19:20",
+      "isoDate": "2026-11-29T23:19:20Z"
     },
     {
       "source": "Investing.com 外為",
@@ -73,6 +87,27 @@
       "link": "https://jp.investing.com/news/economy-news/article-1772587",
       "published": "2026-11-29 14:47:26",
       "isoDate": "2026-11-29T14:47:26Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "ルイ・ヴィトン、中国事業トップを交代へ　売上低迷と不買運動が打撃",
+      "link": "https://jp.investing.com/news/company-news/article-1772619",
+      "published": "2026-11-29 13:32:30",
+      "isoDate": "2026-11-29T13:32:30Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "米民主党、マスクら「テック系富豪」の節税策にメス　課税の抜け穴を規制へ",
+      "link": "https://jp.investing.com/news/economy-news/article-1772614",
+      "published": "2026-11-29 12:50:28",
+      "isoDate": "2026-11-29T12:50:28Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "英政府、Netflixなど動画配信サービス利用者にBBC受信料の支払い義務化を検討",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1772608",
+      "published": "2026-11-29 10:27:13",
+      "isoDate": "2026-11-29T10:27:13Z"
     },
     {
       "source": "Investing.com 外為",
@@ -94,44 +129,16 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1772597",
       "published": "2026-11-29 05:54:56",
       "isoDate": "2026-11-29T05:54:56Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "サムスン電子、初の「人型ロボット」を来年1月に公開へ　米CESで披露",
-      "link": "https://jp.investing.com/news/company-news/article-1772591",
-      "published": "2026-11-29 04:19:02",
-      "isoDate": "2026-11-29T04:19:02Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "中国「奇瑞汽車」、人型ロボットを交通警察や病院に導入　高齢者介護にも展開へ",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1772545",
-      "published": "2026-11-28 15:53:26",
-      "isoDate": "2026-11-28T15:53:26Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "米経済は2027年も2.2%成長へ、AI投資の減速とインフレが最大のリスク＝BofA",
-      "link": "https://jp.investing.com/news/economy-news/article-1772536",
-      "published": "2026-11-28 14:02:23",
-      "isoDate": "2026-11-28T14:02:23Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "【更新】12月が買い場の米国株1位にグーグル、AIが選ぶ「押し目買い」候補5選",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1770248",
-      "published": "2026-11-28 09:29:12",
-      "isoDate": "2026-11-28T09:29:12Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "来週の相場で注目すべき3つのポイント：日銀総裁記者会見、米エヌビディアフアンCEO議会証言、米雇用統計",
-      "link": "https://jp.investing.com/news/forex-news/article-1772508",
-      "published": "2026-11-28 08:00:03",
-      "isoDate": "2026-11-28T08:00:03Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "トランプ一族のWLFIトークン急落、USD1も一時ペッグ外れ",
+      "link": "https://coinpost.jp/?p=749934",
+      "published": "Mon, 30 Nov 2026 09:20:50 +0900",
+      "isoDate": "2026-11-30T00:20:50Z"
+    },
     {
       "source": "CoinPost",
       "title": "週刊仮想通貨ニュース（11/27）｜分離課税の提言・ グーグルのAI論文・BTC採掘の乗っ取りのまとめ",
@@ -187,13 +194,6 @@
       "link": "https://coinpost.jp/?p=749684",
       "published": "Fri, 27 Nov 2026 21:00:29 +0900",
       "isoDate": "2026-11-27T12:00:29Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "メタプラネット傘下入り予定のスーパーリーグ、8ビットコインを追加購入",
-      "link": "https://coinpost.jp/?p=749685",
-      "published": "Fri, 27 Nov 2026 17:00:39 +0900",
-      "isoDate": "2026-11-27T08:00:39Z"
     }
   ]
 }
