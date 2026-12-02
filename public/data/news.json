@@ -1,10 +1,52 @@
 {
-  "updated": "2026-12-01T06:41:57Z",
-  "last_checked": "2026-12-01T06:41:57Z",
+  "updated": "2026-12-02T04:09:41Z",
+  "last_checked": "2026-12-02T04:09:41Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
-      "title": "ホルムズ海峡への新たな攻撃が供給過剰懸念を相殺し、原油反発",
+      "title": "強い米雇用統計がFRBの利上げ観測を強め、金相場が下落を拡大",
+      "link": "https://jp.investing.com/news/commodities-news/article-1775881",
+      "published": "2026-12-02 02:50:45",
+      "isoDate": "2026-12-02T02:50:45Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "タンカー攻撃で中東原油輸出に懸念、5%急騰後に原油価格が安定",
+      "link": "https://jp.investing.com/news/commodities-news/article-1775853",
+      "published": "2026-12-02 01:54:28",
+      "isoDate": "2026-12-02T01:54:28Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "WCSとWTIの価格差が1バレル22ドルに縮小",
+      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1775599",
+      "published": "2026-12-01 21:41:32",
+      "isoDate": "2026-12-01T21:41:32Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "エネルギー省、シェニエールのテキサス工場からのLNG輸出追加を承認",
+      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1775348",
+      "published": "2026-12-01 18:02:53",
+      "isoDate": "2026-12-01T18:02:53Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "UBSが金価格予想を引き下げ、「失望の年」を反映",
+      "link": "https://jp.investing.com/news/commodities-news/article-1774498",
+      "published": "2026-12-01 10:54:17",
+      "isoDate": "2026-12-01T10:54:17Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "ヨーロッパ天然ガス価格が下落、世界的な供給増が寒波予報を相殺",
+      "link": "https://jp.investing.com/news/commodities-news/article-1774401",
+      "published": "2026-12-01 09:48:55",
+      "isoDate": "2026-12-01T09:48:55Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "トランプ大統領「イラン合意は不要」、原油価格が12月初日に約5%急騰",
       "link": "https://jp.investing.com/news/commodities-news/article-1774010",
       "published": "2026-11-30 23:53:30",
       "isoDate": "2026-11-30T23:53:30Z"
@@ -29,206 +71,150 @@
       "link": "https://jp.investing.com/news/commodities-news/article-93CH-1773705",
       "published": "2026-11-30 18:39:23",
       "isoDate": "2026-11-30T18:39:23Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "西アフリカ産原油の価格差は安定、運賃上昇が市場活動を抑制",
-      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1773704",
-      "published": "2026-11-30 18:38:32",
-      "isoDate": "2026-11-30T18:38:32Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "サウジアラビア、イラクの脱退報道を受けOPEC崩壊懸念を否定",
-      "link": "https://jp.investing.com/news/commodities-news/article-1773700",
-      "published": "2026-11-30 18:34:20",
-      "isoDate": "2026-11-30T18:34:20Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "北西欧州のガソリン精製マージン、わずかに回復し1バレル0.51ドルに",
-      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1773699",
-      "published": "2026-11-30 18:33:05",
-      "isoDate": "2026-11-30T18:33:05Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "Saudi Aramcoトップ、フーシ派の攻撃にもかかわらず供給回復を強調",
-      "link": "https://jp.investing.com/news/commodities-news/article-1773432",
-      "published": "2026-11-30 13:42:01",
-      "isoDate": "2026-11-30T13:42:01Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "欧州天然ガス、寒波と湾岸緊張で急反発も11月は約17%の大幅下落",
-      "link": "https://jp.investing.com/news/commodities-news/article-1773055",
-      "published": "2026-11-30 10:05:35",
-      "isoDate": "2026-11-30T10:05:35Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "オマーン原油の公式販売価格、1月は1バレル91.01ドルに下落",
-      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1772990",
-      "published": "2026-11-30 08:36:36",
-      "isoDate": "2026-11-30T08:36:36Z"
     }
   ],
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
-      "title": "ビットコイン、Anthropicの暗号化懸念後の下落から回復し6万ドル超へ",
-      "link": "https://jp.investing.com/news/cryptocurrency-news/article-1774213",
-      "published": "2026-12-01 06:01:03",
-      "isoDate": "2026-12-01T06:01:03Z"
+      "title": "「投資の神様」ウォーレン・バフェット氏が96歳で死去、バークシャーが発表",
+      "link": "https://jp.investing.com/news/company-news/article-1775732",
+      "published": "2026-12-01 23:47:15",
+      "isoDate": "2026-12-01T23:47:15Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "「サイバーマンデー」は本日終了！今なら月額1200円未満でプロ向けAI投資ツールを入手",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1773429",
-      "published": "2026-12-01 02:35:45",
-      "isoDate": "2026-12-01T02:35:45Z"
+      "title": "OpenAIは今年7兆円以上の資金燃焼へ、「高コスト体質」を投資家も懸念",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1775439",
+      "published": "2026-12-01 22:06:46",
+      "isoDate": "2026-12-01T22:06:46Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "日経平均は24円安でスタート、ソニーGやアシックスなどが下落",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1774041",
-      "published": "2026-12-01 00:45:08",
-      "isoDate": "2026-12-01T00:45:08Z"
+      "title": "NVIDIA株が一時4%急騰、トランプ政権が「出資を本格検討」との報道で",
+      "link": "https://jp.investing.com/news/stock-market-news/article-93CH-1774662",
+      "published": "2026-12-01 21:45:13",
+      "isoDate": "2026-12-01T21:45:13Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "半導体株が反発、AI需要への期待で米マイクロン株が6%急騰",
-      "link": "https://jp.investing.com/news/stock-market-news/article-93CH-1773543",
-      "published": "2026-11-30 14:50:09",
-      "isoDate": "2026-11-30T14:50:09Z"
+      "title": "AMD株が8%急騰、アルファベット傘下の自動運転企業と半導体供給契約で",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1775311",
+      "published": "2026-12-01 21:34:15",
+      "isoDate": "2026-12-01T21:34:15Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "NVIDIAやブロードコムなど「割安な半導体株」5銘柄を米投資大手が選定",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1773428",
-      "published": "2026-11-30 13:29:09",
-      "isoDate": "2026-11-30T13:29:09Z"
+      "title": "エヌビディアCEO、中国への「過度な輸出規制」に反発、米国のAI覇権維持を訴え",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1774936",
+      "published": "2026-12-01 21:27:14",
+      "isoDate": "2026-12-01T21:27:14Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "米投資銀行大手が選ぶAI半導体の「最有望株」にブロードコムが浮上、上昇余地61%",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1773141",
-      "published": "2026-11-30 12:21:23",
-      "isoDate": "2026-11-30T12:21:23Z"
+      "title": "JPモルガンが選ぶ2027年の欧州「決済関連の有望株」3銘柄",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1775403",
+      "published": "2026-12-01 19:31:03",
+      "isoDate": "2026-12-01T19:31:03Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "AI投資への期待再燃で米株先物上昇、　エヌビディアCEOの議会証言に注目",
-      "link": "https://jp.investing.com/news/economy-news/article-1773016",
-      "published": "2026-11-30 12:15:35",
-      "isoDate": "2026-11-30T12:15:35Z"
+      "title": "アンソロピック株に強気評価、AI市場の懸念は行き過ぎと米投資銀行",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1775190",
+      "published": "2026-12-01 15:32:46",
+      "isoDate": "2026-12-01T15:32:46Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "米国株の反発は本物か？ JPモルガンが示す「5つの条件」、AI株の先行きには慎重",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1773081",
-      "published": "2026-11-30 10:39:31",
-      "isoDate": "2026-11-30T10:39:31Z"
+      "title": "サイバーマンデー「延長セール」始動、12月のAI推奨銘柄が今なら55％オフ",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1774389",
+      "published": "2026-12-01 09:15:40",
+      "isoDate": "2026-12-01T09:15:40Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "AI株急落で脚光浴びる「バフェット銘柄」、年初来約60%高の米鉄鋼株も",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1772971",
-      "published": "2026-11-30 08:25:07",
-      "isoDate": "2026-11-30T08:25:07Z"
+      "title": "OpenAIが3兆円規模の資金調達に苦戦、企業価値に投資家の懸念強まる",
+      "link": "https://jp.investing.com/news/stock-market-news/article-93CH-1774223",
+      "published": "2026-12-01 06:19:53",
+      "isoDate": "2026-12-01T06:19:53Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "台湾のサーバー大手株が急落、エヌビディア製AI半導体の中国への不正輸出疑惑で",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1772803",
-      "published": "2026-11-30 04:37:42",
-      "isoDate": "2026-11-30T04:37:42Z"
+      "title": "イビデン株が一時10%超高、AI半導体向けの1,700億円規模の大型投資を好感",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1774167",
+      "published": "2026-12-01 04:22:09",
+      "isoDate": "2026-12-01T04:22:09Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "6万ドル前後のビットコイン、2024年以降のサポート水準試す展開＝グラスノード",
+      "link": "https://coinpost.jp/?p=750246",
+      "published": "Wed, 02 Dec 2026 11:30:47 +0900",
+      "isoDate": "2026-12-02T02:30:47Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "米マイニング企業Hut 8、AIモデル開発企業と18年間72億ドルのリース契約を締結",
+      "link": "https://coinpost.jp/?p=750234",
+      "published": "Wed, 02 Dec 2026 08:50:18 +0900",
+      "isoDate": "2026-12-01T23:50:18Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ビットコインが6万ドル台で停滞予想、新規買い不在で急落余地も＝ウィンターミュート",
+      "link": "https://coinpost.jp/?p=750208",
+      "published": "Wed, 02 Dec 2026 08:25:01 +0900",
+      "isoDate": "2026-12-01T23:25:01Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ストラテジー、今年18万ビットコインを純増、BTC新規供給を約20％上回る",
+      "link": "https://coinpost.jp/?p=750209",
+      "published": "Wed, 02 Dec 2026 07:45:04 +0900",
+      "isoDate": "2026-12-01T22:45:04Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "バイナンス、2.3万超のハッキング関連アドレスに資産引き渡しの裁判所命令",
+      "link": "https://coinpost.jp/?p=750210",
+      "published": "Wed, 02 Dec 2026 07:00:06 +0900",
+      "isoDate": "2026-12-01T22:00:06Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "「ビットコインとイーサリアムに影響与えず」アンソロピックの暗号解析論文にコインベースなどが見解",
+      "link": "https://coinpost.jp/?p=750212",
+      "published": "Wed, 02 Dec 2026 06:30:10 +0900",
+      "isoDate": "2026-12-01T21:30:10Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "アメリカンビットコイン株価41％高騰、採掘機撤去で最大740億円受領",
+      "link": "https://coinpost.jp/?p=750213",
+      "published": "Wed, 02 Dec 2026 05:48:24 +0900",
+      "isoDate": "2026-12-01T20:48:24Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "2028年解禁予定の暗号資産現物ETF、NISA対象外へ＝報道",
+      "link": "https://coinpost.jp/?p=750198",
+      "published": "Tue, 01 Dec 2026 21:50:31 +0900",
+      "isoDate": "2026-12-01T12:50:31Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "現在のビットコインは買い場か、英銀仮想通貨アナリストが見解",
+      "link": "https://coinpost.jp/?p=750117",
+      "published": "Tue, 01 Dec 2026 21:30:49 +0900",
+      "isoDate": "2026-12-01T12:30:49Z"
+    },
     {
       "source": "CoinPost",
       "title": "ビットコイン量子対策案、秘密鍵をネットに置かず残高確認できる機能を維持",
       "link": "https://coinpost.jp/?p=750100",
       "published": "Tue, 01 Dec 2026 15:00:58 +0900",
       "isoDate": "2026-12-01T06:00:58Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "バイナンス、香港の1000種類超の株やETFの取引サービス開始へ",
-      "link": "https://coinpost.jp/?p=750113",
-      "published": "Tue, 01 Dec 2026 11:45:52 +0900",
-      "isoDate": "2026-12-01T02:45:52Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "CZ氏率いるYZiラボ、ロボティクスに390億円投資　仮想通貨分野上回る投資額",
-      "link": "https://coinpost.jp/?p=750107",
-      "published": "Tue, 01 Dec 2026 11:15:46 +0900",
-      "isoDate": "2026-12-01T02:15:46Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "トランプ・メディア、ビットコイン担保で調達し1410億円の転換社債を完済",
-      "link": "https://coinpost.jp/?p=750079",
-      "published": "Tue, 01 Dec 2026 09:25:37 +0900",
-      "isoDate": "2026-12-01T00:25:37Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "「現実的脅威なし」アンソロピック、量子コンピュータで暗号を攻撃する新手法を公表",
-      "link": "https://coinpost.jp/?p=750080",
-      "published": "Tue, 01 Dec 2026 08:45:39 +0900",
-      "isoDate": "2026-11-30T23:45:39Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "「ビットコインは底打ちした可能性高い」コインベースCEO、2030年に40万ドル超えと予想",
-      "link": "https://coinpost.jp/?p=750081",
-      "published": "Tue, 01 Dec 2026 08:00:41 +0900",
-      "isoDate": "2026-11-30T23:00:41Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ストラテジーとメタプラネットがMSCI指数から除外、ビットコインに売り圧力の可能性も",
-      "link": "https://coinpost.jp/?p=750071",
-      "published": "Tue, 01 Dec 2026 07:35:29 +0900",
-      "isoDate": "2026-11-30T22:35:29Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "アンソロピックの暗号解析成果、「主要仮想通貨に影響しない」＝専門家分析",
-      "link": "https://coinpost.jp/?p=750070",
-      "published": "Tue, 01 Dec 2026 06:55:27 +0900",
-      "isoDate": "2026-11-30T21:55:27Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "米マイニング関連株が上昇、ビットコイン6万ドル割れでもAI需要が追い風",
-      "link": "https://coinpost.jp/?p=750069",
-      "published": "Tue, 01 Dec 2026 06:35:25 +0900",
-      "isoDate": "2026-11-30T21:35:25Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "米上場ストライブが48ビットコインを購入、メタプラネットとの保有量差は548BTC",
-      "link": "https://coinpost.jp/?p=750068",
-      "published": "Tue, 01 Dec 2026 06:00:23 +0900",
-      "isoDate": "2026-11-30T21:00:23Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "12月1日にMSCI指数除外予定のストラテジー、114億円相当のビットコインを買い増し",
-      "link": "https://coinpost.jp/?p=750053",
-      "published": "Mon, 30 Nov 2026 22:10:30 +0900",
-      "isoDate": "2026-11-30T13:10:30Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ビットコインとステーブルコインは共存か競合か　業界3氏が議論",
-      "link": "https://coinpost.jp/?p=749793",
-      "published": "Mon, 30 Nov 2026 17:15:52 +0900",
-      "isoDate": "2026-11-30T08:15:52Z"
     }
   ]
 }
