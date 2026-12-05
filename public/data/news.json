@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T13:06:12Z",
-  "last_checked": "2026-12-05T13:06:12Z",
+  "updated": "2026-12-05T21:25:45Z",
+  "last_checked": "2026-12-05T21:25:45Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -76,10 +76,10 @@
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
-      "title": "NHTSAがテスラの意図しない加速に関するリコール申請を却下",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1780474",
-      "published": "2026-12-05 12:41:43",
-      "isoDate": "2026-12-05T12:41:43Z"
+      "title": "AnthropicとOpenAI、AIモデルが暗号化の脆弱性を発見と発表",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1780515",
+      "published": "2026-12-05 18:17:44",
+      "isoDate": "2026-12-05T18:17:44Z"
     },
     {
       "source": "Investing.com 外為",
@@ -94,13 +94,6 @@
       "link": "https://jp.investing.com/news/cryptocurrency-news/article-1780384",
       "published": "2026-12-05 08:24:23",
       "isoDate": "2026-12-05T08:24:23Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "Nvidiа、米輸出規制遵守懸念で台湾チップ出荷を審査",
-      "link": "https://jp.investing.com/news/company-news/article-1780404",
-      "published": "2026-12-05 08:17:42",
-      "isoDate": "2026-12-05T08:17:42Z"
     },
     {
       "source": "Investing.com 外為",
@@ -143,6 +136,13 @@
       "link": "https://jp.investing.com/news/cryptocurrency-news/article-1779894",
       "published": "2026-12-04 14:21:48",
       "isoDate": "2026-12-04T14:21:48Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "【更新】長期投資で検討すべき「日本の大型株」、AIが選ぶ時価総額1兆円超え5銘柄",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1772005",
+      "published": "2026-12-04 07:24:00",
+      "isoDate": "2026-12-04T07:24:00Z"
     }
   ],
   "btc_items": [
