@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T22:07:00Z",
-  "last_checked": "2026-12-04T22:07:00Z",
+  "updated": "2026-12-05T03:45:25Z",
+  "last_checked": "2026-12-05T03:45:25Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -32,14 +32,14 @@
     },
     {
       "source": "Investing.com 商品先物",
-      "title": "原油価格、供給過剰懸念が中東緊張を上回り続落",
+      "title": "原油供給過剰の見通しが中東緊張を上回り、原油価格が続落",
       "link": "https://jp.investing.com/news/commodities-news/article-1779199",
       "published": "2026-12-04 02:55:47",
       "isoDate": "2026-12-04T02:55:47Z"
     },
     {
       "source": "Investing.com 商品先物",
-      "title": "米雇用統計が予想外の減少を示し、金価格が反発",
+      "title": "米雇用者数が予想外の減少、金価格が反発",
       "link": "https://jp.investing.com/news/commodities-news/article-1779187",
       "published": "2026-12-04 02:32:49",
       "isoDate": "2026-12-04T02:32:49Z"
@@ -76,17 +76,45 @@
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
-      "title": "Nvidia株、10-Q提出遅延の報道を受けて7.5%下落",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1779880",
-      "published": "2026-12-04 14:07:34",
-      "isoDate": "2026-12-04T14:07:34Z"
+      "title": "NVIDIA株が時間外含め11%急落、CEOを巡る疑惑で四半期報告書の提出延期で",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1780203",
+      "published": "2026-12-05 01:30:44",
+      "isoDate": "2026-12-05T01:30:44Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "AI株が下落、OpenAIの収益懸念でSentinelOneは急騰",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1779740",
-      "published": "2026-12-04 12:32:58",
-      "isoDate": "2026-12-04T12:32:58Z"
+      "title": "【更新】55%割引セール継続中、お得な価格でInvestingProに加入できる!!!",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1770265",
+      "published": "2026-12-05 00:10:25",
+      "isoDate": "2026-12-05T00:10:25Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "【更新】12月が買い場の米国株1位にグーグル、AIが選ぶ「押し目買い」候補5選",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1770248",
+      "published": "2026-12-04 23:55:42",
+      "isoDate": "2026-12-04T23:55:42Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "米国株式市場は下落。半導体・AI関連銘柄が急落",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1780253",
+      "published": "2026-12-04 23:00:05",
+      "isoDate": "2026-12-04T23:00:05Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "アンソロピック株が一時5.5%安、AI投資への懸念再燃と材料出尽くしで",
+      "link": "https://jp.investing.com/news/stock-market-news/article-93CH-1779951",
+      "published": "2026-12-04 15:01:58",
+      "isoDate": "2026-12-04T15:01:58Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "ビットコイン最大の強み「分散型ガバナンス」が弱点になる可能性",
+      "link": "https://jp.investing.com/news/cryptocurrency-news/article-1779894",
+      "published": "2026-12-04 14:21:48",
+      "isoDate": "2026-12-04T14:21:48Z"
     },
     {
       "source": "Investing.com 外為",
@@ -104,38 +132,10 @@
     },
     {
       "source": "Investing.com 外為",
-      "title": "【更新】長期投資で検討すべき「日本の大型株」、AIが選ぶ時価総額1兆円超え5銘柄",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1772005",
-      "published": "2026-12-04 07:24:00",
-      "isoDate": "2026-12-04T07:24:00Z"
-    },
-    {
-      "source": "Investing.com 外為",
       "title": "【更新】AI株急落で脚光浴びる「バフェット銘柄」、年初来約60%高の米鉄鋼株も",
       "link": "https://jp.investing.com/news/stock-market-news/article-1772971",
       "published": "2026-12-04 07:19:01",
       "isoDate": "2026-12-04T07:19:01Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "自動運転のWaymo、企業価値22兆円規模へ、米投資大手が株式取得を協議",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1778791",
-      "published": "2026-12-04 00:26:06",
-      "isoDate": "2026-12-04T00:26:06Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "ソフトバンクGがアームの業績を「底上げ」か、米空売り系メディアが指摘",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1778761",
-      "published": "2026-12-03 23:33:46",
-      "isoDate": "2026-12-03T23:33:46Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "NVIDIAファンCEOは半導体業界の「ベーブ・ルース」、トランプが投稿",
-      "link": "https://jp.investing.com/news/pro/article-432SI-1778680",
-      "published": "2026-12-03 22:49:31",
-      "isoDate": "2026-12-03T22:49:31Z"
     },
     {
       "source": "Investing.com 外為",
@@ -146,6 +146,41 @@
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "ビットコイン年初来安値更新、暗号解読の噂とメタプラネットなどDAT企業を巡る懸念｜仮想NISHI",
+      "link": "https://coinpost.jp/?p=750830",
+      "published": "Sat, 05 Dec 2026 10:15:43 +0900",
+      "isoDate": "2026-12-05T01:15:43Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "「ビットコインの電子署名を脅かしうる成果は得ていない」、オープンAI科学者が噂を否定",
+      "link": "https://coinpost.jp/?p=750821",
+      "published": "Sat, 05 Dec 2026 09:55:33 +0900",
+      "isoDate": "2026-12-05T00:55:33Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "米上場トゥエンティワンが押し目買い、ビットコイン保有量でメタプラネット抜き上場企業2位に",
+      "link": "https://coinpost.jp/?p=750822",
+      "published": "Sat, 05 Dec 2026 09:30:35 +0900",
+      "isoDate": "2026-12-05T00:30:35Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "英大手銀、ビットコインの年末価格予想を10万ドルから6万ドルに引き下げ　AI・量子リスクを受け",
+      "link": "https://coinpost.jp/?p=750805",
+      "published": "Sat, 05 Dec 2026 08:00:18 +0900",
+      "isoDate": "2026-12-04T23:00:18Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "AIで暗号技術の脆弱性が高まるも、仮想通貨に差し迫ったリスクなし＝イーロン・マスク",
+      "link": "https://coinpost.jp/?p=750806",
+      "published": "Sat, 05 Dec 2026 07:25:19 +0900",
+      "isoDate": "2026-12-04T22:25:19Z"
+    },
     {
       "source": "CoinPost",
       "title": "ビットコインの「量子パニック」はIT企業の宣伝効果、セイラーが指摘",
@@ -201,34 +236,6 @@
       "link": "https://coinpost.jp/?p=750688",
       "published": "Fri, 04 Dec 2026 17:30:27 +0900",
       "isoDate": "2026-12-04T08:30:27Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "JPモルガン、ビットコイン売り方の買い戻し開始と分析　ETF流出も一服",
-      "link": "https://coinpost.jp/?p=750668",
-      "published": "Fri, 04 Dec 2026 15:00:13 +0900",
-      "isoDate": "2026-12-04T06:00:13Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "メタプラネット、保有ビットコインの約15％売却を容認　10万BTC目標を撤回",
-      "link": "https://coinpost.jp/?p=750717",
-      "published": "Fri, 04 Dec 2026 13:02:52 +0900",
-      "isoDate": "2026-12-04T04:02:52Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ANAPホールディングス、ビットコイン建て出資でディープテック関連事業などを支援へ",
-      "link": "https://coinpost.jp/?p=750667",
-      "published": "Fri, 04 Dec 2026 12:40:00 +0900",
-      "isoDate": "2026-12-04T03:40:00Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "米NSA警告の引き金はAI企業の未公開発見か、ビットコインの暗号への脅威は示されず",
-      "link": "https://coinpost.jp/?p=750657",
-      "published": "Fri, 04 Dec 2026 10:40:32 +0900",
-      "isoDate": "2026-12-04T01:40:32Z"
     }
   ]
 }
