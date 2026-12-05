@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T03:45:25Z",
-  "last_checked": "2026-12-05T03:45:25Z",
+  "updated": "2026-12-05T13:06:12Z",
+  "last_checked": "2026-12-05T13:06:12Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -76,6 +76,41 @@
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
+      "title": "NHTSAがテスラの意図しない加速に関するリコール申請を却下",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1780474",
+      "published": "2026-12-05 12:41:43",
+      "isoDate": "2026-12-05T12:41:43Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "まもなく始まる米国株「23時間取引」は危険？ 投資初心者がハマる「落とし穴」",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1780416",
+      "published": "2026-12-05 09:27:38",
+      "isoDate": "2026-12-05T09:27:38Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "ビットコイン、ついに4万5000ドル割れ、メタプラネットなど保有企業にも逆風",
+      "link": "https://jp.investing.com/news/cryptocurrency-news/article-1780384",
+      "published": "2026-12-05 08:24:23",
+      "isoDate": "2026-12-05T08:24:23Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "Nvidiа、米輸出規制遵守懸念で台湾チップ出荷を審査",
+      "link": "https://jp.investing.com/news/company-news/article-1780404",
+      "published": "2026-12-05 08:17:42",
+      "isoDate": "2026-12-05T08:17:42Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "来週の相場で注目すべき3つのポイント：米FOMC、米CPI、メジャーSQ",
+      "link": "https://jp.investing.com/news/forex-news/article-1780398",
+      "published": "2026-12-05 08:00:04",
+      "isoDate": "2026-12-05T08:00:04Z"
+    },
+    {
+      "source": "Investing.com 外為",
       "title": "NVIDIA株が時間外含め11%急落、CEOを巡る疑惑で四半期報告書の提出延期で",
       "link": "https://jp.investing.com/news/stock-market-news/article-1780203",
       "published": "2026-12-05 01:30:44",
@@ -97,13 +132,6 @@
     },
     {
       "source": "Investing.com 外為",
-      "title": "米国株式市場は下落。半導体・AI関連銘柄が急落",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1780253",
-      "published": "2026-12-04 23:00:05",
-      "isoDate": "2026-12-04T23:00:05Z"
-    },
-    {
-      "source": "Investing.com 外為",
       "title": "アンソロピック株が一時5.5%安、AI投資への懸念再燃と材料出尽くしで",
       "link": "https://jp.investing.com/news/stock-market-news/article-93CH-1779951",
       "published": "2026-12-04 15:01:58",
@@ -115,37 +143,44 @@
       "link": "https://jp.investing.com/news/cryptocurrency-news/article-1779894",
       "published": "2026-12-04 14:21:48",
       "isoDate": "2026-12-04T14:21:48Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "OpenAIの売上高が伸び悩み、AI投資への懸念再燃でアジア株が下落",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1779234",
-      "published": "2026-12-04 07:38:13",
-      "isoDate": "2026-12-04T07:38:13Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "アンソロピックが今月ナスダック100に採用、60億ドル規模の買い需要も",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1779165",
-      "published": "2026-12-04 07:33:14",
-      "isoDate": "2026-12-04T07:33:14Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "【更新】AI株急落で脚光浴びる「バフェット銘柄」、年初来約60%高の米鉄鋼株も",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1772971",
-      "published": "2026-12-04 07:19:01",
-      "isoDate": "2026-12-04T07:19:01Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "半導体マイクロンは「買い」、オンセミは「売り」、ゴールドマンが評価見直し",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1778280",
-      "published": "2026-12-03 13:29:16",
-      "isoDate": "2026-12-03T13:29:16Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "トランプ・メディア、借り入れ直後のビットコイン急落で追加担保　40億円拠出",
+      "link": "https://coinpost.jp/?p=750875",
+      "published": "Sat, 05 Dec 2026 16:00:27 +0900",
+      "isoDate": "2026-12-05T07:00:27Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "米民主党議員ら、OCCにトランプ一族WLFIの銀行免許承認保留を要請",
+      "link": "https://coinpost.jp/?p=750835",
+      "published": "Sat, 05 Dec 2026 15:00:34 +0900",
+      "isoDate": "2026-12-05T06:00:34Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "仕様変更なしでビットコインを量子攻撃から守れる、エスプレッソが新手法を発表",
+      "link": "https://coinpost.jp/?p=750849",
+      "published": "Sat, 05 Dec 2026 14:00:02 +0900",
+      "isoDate": "2026-12-05T05:00:02Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "米フィデリティ、NEARとハイパーリキッドの現物ETFをSECに申請",
+      "link": "https://coinpost.jp/?p=750874",
+      "published": "Sat, 05 Dec 2026 13:25:25 +0900",
+      "isoDate": "2026-12-05T04:25:25Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "採掘プール大手F2Pool、ビットコインの量子対策案を支持",
+      "link": "https://coinpost.jp/?p=750850",
+      "published": "Sat, 05 Dec 2026 13:00:04 +0900",
+      "isoDate": "2026-12-05T04:00:04Z"
+    },
     {
       "source": "CoinPost",
       "title": "ビットコイン年初来安値更新、暗号解読の噂とメタプラネットなどDAT企業を巡る懸念｜仮想NISHI",
@@ -201,41 +236,6 @@
       "link": "https://coinpost.jp/?p=750809",
       "published": "Sat, 05 Dec 2026 05:50:26 +0900",
       "isoDate": "2026-12-04T20:50:26Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ビットコイン急落、CZ氏やセイラー氏ら業界幹部が量子懸念に反論",
-      "link": "https://coinpost.jp/?p=750728",
-      "published": "Fri, 04 Dec 2026 22:30:54 +0900",
-      "isoDate": "2026-12-04T13:30:54Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ビットコイン保有者の実現損失、1日約6400億円で過去最大に＝グラスノード",
-      "link": "https://coinpost.jp/?p=750776",
-      "published": "Fri, 04 Dec 2026 22:00:56 +0900",
-      "isoDate": "2026-12-04T13:00:56Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "仮想通貨採掘・AIデータセンターに電力費用の全額負担、米許認可改革法が成立",
-      "link": "https://coinpost.jp/?p=750656",
-      "published": "Fri, 04 Dec 2026 21:00:51 +0900",
-      "isoDate": "2026-12-04T12:00:51Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "AIと暗号資産の最前線でゼロイチに挑む　インターンから社員になった18歳",
-      "link": "https://coinpost.jp/?p=746637",
-      "published": "Fri, 04 Dec 2026 18:39:36 +0900",
-      "isoDate": "2026-12-04T09:39:36Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ビットコインの暗号解読めぐり400億円の賭け提案、8社のPQC移行支持を受け",
-      "link": "https://coinpost.jp/?p=750688",
-      "published": "Fri, 04 Dec 2026 17:30:27 +0900",
-      "isoDate": "2026-12-04T08:30:27Z"
     }
   ]
 }
