@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T11:35:59Z",
-  "last_checked": "2026-12-06T11:35:59Z",
+  "updated": "2026-12-06T20:07:54Z",
+  "last_checked": "2026-12-06T20:07:54Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -43,22 +43,22 @@
       "link": "https://jp.investing.com/news/commodities-news/article-1779187",
       "published": "2026-12-04 02:32:49",
       "isoDate": "2026-12-04T02:32:49Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "ICEキャノーラ先物、カナダ作物報告を前に下落",
-      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1778804",
-      "published": "2026-12-03 20:05:41",
-      "isoDate": "2026-12-03T20:05:41Z"
     }
   ],
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
-      "title": "NvidiaのMegaspeedとの取引、会計修正申告のリスクに直面",
+      "title": "NVIDIAにさらなる逆風、ファン氏の不倫問題で「過去の決算訂正」の可能性も",
       "link": "https://jp.investing.com/news/company-news/article-1780626",
-      "published": "2026-12-06 10:58:17",
-      "isoDate": "2026-12-06T10:58:17Z"
+      "published": "2026-12-06 12:56:49",
+      "isoDate": "2026-12-06T12:56:49Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "ビットコインが暗号技術の刷新でイーサリアムより苦戦する理由",
+      "link": "https://jp.investing.com/news/cryptocurrency-news/article-1780610",
+      "published": "2026-12-06 12:44:18",
+      "isoDate": "2026-12-06T12:44:18Z"
     },
     {
       "source": "Investing.com 外為",
@@ -111,17 +111,10 @@
     },
     {
       "source": "Investing.com 外為",
-      "title": "メルセデス・ベンツ、ドイツ国内に1.2兆円超を投資へ、全工場の存続で労組と合意",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1780508",
-      "published": "2026-12-05 17:33:54",
-      "isoDate": "2026-12-05T17:33:54Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "来週の相場で注目すべき3つのポイント：米FOMC、米CPI、メジャーSQ",
-      "link": "https://jp.investing.com/news/forex-news/article-1780398",
-      "published": "2026-12-05 08:00:04",
-      "isoDate": "2026-12-05T08:00:04Z"
+      "title": "まもなく始まる米国株「23時間取引」は危険？ 投資初心者がハマる「落とし穴」",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1780416",
+      "published": "2026-12-05 09:27:38",
+      "isoDate": "2026-12-05T09:27:38Z"
     }
   ],
   "btc_items": [
