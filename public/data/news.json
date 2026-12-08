@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-08T00:42:34Z",
-  "last_checked": "2026-12-08T00:42:34Z",
+  "updated": "2026-12-08T11:44:10Z",
+  "last_checked": "2026-12-08T11:44:10Z",
   "gold_items": [
+    {
+      "source": "Investing.com 商品先物",
+      "title": "湾岸からの原油輸出が堅調、原油価格は4日続落",
+      "link": "https://jp.investing.com/news/commodities-news/article-1782169",
+      "published": "2026-12-08 01:59:20",
+      "isoDate": "2026-12-08T01:59:20Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "金価格まちまち、FRB政策会合を前に投資家が利上げ見通しを見極め",
+      "link": "https://jp.investing.com/news/commodities-news/article-1782137",
+      "published": "2026-12-08 01:04:18",
+      "isoDate": "2026-12-08T01:04:18Z"
+    },
     {
       "source": "Investing.com 商品先物",
       "title": "中東での船舶攻撃拡大を受け、原油グレードが上昇",
@@ -55,6 +69,41 @@
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
+      "title": "10年後を見据えた米国株投資、AIで選ぶ「変化に負けない大型株」5銘柄",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1782408",
+      "published": "2026-12-08 08:06:15",
+      "isoDate": "2026-12-08T08:06:15Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "米国株見通し：下げ渋りか、エヌビディア問題を注視",
+      "link": "https://jp.investing.com/news/forex-news/article-1782302",
+      "published": "2026-12-08 05:30:20",
+      "isoDate": "2026-12-08T05:30:20Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "トランプ氏、FRBが利上げなら「不満」と発言、改めて大幅利下げ要求",
+      "link": "https://jp.investing.com/news/world-news/article-1782233",
+      "published": "2026-12-08 03:19:59",
+      "isoDate": "2026-12-08T03:19:59Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "NVIDIA、四半期報告を「再延期」か、一部取締役がさらなる精査を要求",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1782211",
+      "published": "2026-12-08 02:57:45",
+      "isoDate": "2026-12-08T02:57:45Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "メモリー半導体市場は2030年に2兆ドル超へ、米金融大手がSKハイニックスに強気",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1780915",
+      "published": "2026-12-08 02:53:13",
+      "isoDate": "2026-12-08T02:53:13Z"
+    },
+    {
+      "source": "Investing.com 外為",
       "title": "米玩具大手マテル株が6%超急騰、ブランド管理大手ABGによる買収観測で",
       "link": "https://jp.investing.com/news/stock-market-news/article-1781789",
       "published": "2026-12-07 22:32:07",
@@ -66,13 +115,6 @@
       "link": "https://jp.investing.com/news/assorted/article-432SI-1781545",
       "published": "2026-12-07 22:07:21",
       "isoDate": "2026-12-07T22:07:21Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "ホテル予約のトリバゴ株が4%急騰、メタのAIエージェント「Muse」と連携で",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1781740",
-      "published": "2026-12-07 17:05:03",
-      "isoDate": "2026-12-07T17:05:03Z"
     },
     {
       "source": "Investing.com 外為",
@@ -94,37 +136,51 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1780967",
       "published": "2026-12-07 08:34:21",
       "isoDate": "2026-12-07T08:34:21Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "【更新】日銀利上げで注目の「地方銀行株」、ここから伸びる7銘柄をAIが特定",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1776090",
-      "published": "2026-12-07 07:43:49",
-      "isoDate": "2026-12-07T07:43:49Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "アンソロピックCEO、AI開発の減速を改めて提唱、中国にも協調訴え",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1780806",
-      "published": "2026-12-07 06:58:00",
-      "isoDate": "2026-12-07T06:58:00Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "キオクシア株が一時7%超急騰、最大2.2兆円の自社株買いと米国上場計画を好感",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1780787",
-      "published": "2026-12-07 06:54:01",
-      "isoDate": "2026-12-07T06:54:01Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "台湾株が一時5%急落、NVIDIAの輸出規制問題とAI需要見通しの悪化で",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1780868",
-      "published": "2026-12-07 05:53:38",
-      "isoDate": "2026-12-07T05:53:38Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "初期マイナーが1万8450BTC移動　量子リスクへの備えか＝分析",
+      "link": "https://coinpost.jp/?p=751144",
+      "published": "Tue, 08 Dec 2026 17:00:24 +0900",
+      "isoDate": "2026-12-08T08:00:24Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "公開鍵を隠せば量子攻撃は防げる？　大手取引所の創業者がビットコインのセルフ防御策を紹介",
+      "link": "https://coinpost.jp/?p=751060",
+      "published": "Tue, 08 Dec 2026 16:30:36 +0900",
+      "isoDate": "2026-12-08T07:30:36Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "楕円曲線暗号の一部に弱点、10月に判明済み　ビットコイン下落は事前に知る者の売りか",
+      "link": "https://coinpost.jp/?p=751066",
+      "published": "Tue, 08 Dec 2026 12:35:03 +0900",
+      "isoDate": "2026-12-08T03:35:03Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "リミックスポイント、1200BTC貸出　BTC取得目的のワラント調達せず",
+      "link": "https://coinpost.jp/?p=751084",
+      "published": "Tue, 08 Dec 2026 11:41:56 +0900",
+      "isoDate": "2026-12-08T02:41:56Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ビットコイン開発者10人、米政府の暗号警告を受け新署名方式への移行ロードマップを提示",
+      "link": "https://coinpost.jp/?p=751042",
+      "published": "Tue, 08 Dec 2026 11:30:48 +0900",
+      "isoDate": "2026-12-08T02:30:48Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "CZ氏が過去1カ月でビットコイン買い増し、「ステーブルコインを使い切った」",
+      "link": "https://coinpost.jp/?p=751067",
+      "published": "Tue, 08 Dec 2026 11:00:07 +0900",
+      "isoDate": "2026-12-08T02:00:07Z"
+    },
     {
       "source": "CoinPost",
       "title": "ヴィタリック、イーサリアムの合意層の安全性低下を指摘　耐量子対策を加速",
@@ -159,69 +215,6 @@
       "link": "https://coinpost.jp/?p=751026",
       "published": "Tue, 08 Dec 2026 06:30:02 +0900",
       "isoDate": "2026-12-07T21:30:02Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ストライブがビットコイン保有上場企業で2位に、ストラテジーは500BTC買い増し",
-      "link": "https://coinpost.jp/?p=751028",
-      "published": "Tue, 08 Dec 2026 05:50:06 +0900",
-      "isoDate": "2026-12-07T20:50:06Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ビットコイン含み損1200万BTC超え、2019年以来の深刻さ＝グラスノード",
-      "link": "https://coinpost.jp/?p=750984",
-      "published": "Mon, 07 Dec 2026 23:30:48 +0900",
-      "isoDate": "2026-12-07T14:30:48Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ビットコイン、2027年後半に2万〜3万ドルで底打ちか　CoinEX創業者が予測",
-      "link": "https://coinpost.jp/?p=750958",
-      "published": "Mon, 07 Dec 2026 23:00:11 +0900",
-      "isoDate": "2026-12-07T14:00:11Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "バイナンス、約34万ビットコインを新アドレスへ　量子リスク露出は週3.7％減",
-      "link": "https://coinpost.jp/?p=750941",
-      "published": "Mon, 07 Dec 2026 22:30:33 +0900",
-      "isoDate": "2026-12-07T13:30:33Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "休眠ビットコイン4万3079BTCが移動、取引所流入は1割未満",
-      "link": "https://coinpost.jp/?p=750929",
-      "published": "Mon, 07 Dec 2026 22:00:46 +0900",
-      "isoDate": "2026-12-07T13:00:46Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "耐量子暗号の移行、メインネット段階は53プロジェクト中11件　CertiK集計",
-      "link": "https://coinpost.jp/?p=750968",
-      "published": "Mon, 07 Dec 2026 15:30:43 +0900",
-      "isoDate": "2026-12-07T06:30:43Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "バイナンス、資産を公開鍵が露出していない新アドレスに段階的移行　量子対策発表",
-      "link": "https://coinpost.jp/?p=750946",
-      "published": "Mon, 07 Dec 2026 15:00:37 +0900",
-      "isoDate": "2026-12-07T06:00:37Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "リミックスポイント、10億円でビットコイン127.5BTC追加購入",
-      "link": "https://coinpost.jp/?p=750937",
-      "published": "Mon, 07 Dec 2026 11:00:49 +0900",
-      "isoDate": "2026-12-07T02:00:49Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "米NSA、AIの暗号解読研究に規制案　グーグルなど3社が研究停止＝報道",
-      "link": "https://coinpost.jp/?p=750924",
-      "published": "Mon, 07 Dec 2026 10:20:37 +0900",
-      "isoDate": "2026-12-07T01:20:37Z"
     }
   ]
 }
