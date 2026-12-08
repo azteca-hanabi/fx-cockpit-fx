@@ -1,17 +1,31 @@
 {
-  "updated": "2026-12-08T11:44:10Z",
-  "last_checked": "2026-12-08T11:44:10Z",
+  "updated": "2026-12-08T23:20:28Z",
+  "last_checked": "2026-12-08T23:20:28Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
-      "title": "湾岸からの原油輸出が堅調、原油価格は4日続落",
+      "title": "銅相場、Fed金利決定を前に1トン1万2000ドル超に上昇",
+      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1783433",
+      "published": "2026-12-08 20:07:18",
+      "isoDate": "2026-12-08T20:07:18Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "ホルムズ海峡での機雷攻撃とLNGタンカー被弾を受け欧州ガス急騰",
+      "link": "https://jp.investing.com/news/commodities-news/article-1782677",
+      "published": "2026-12-08 11:59:12",
+      "isoDate": "2026-12-08T11:59:12Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "タンカー攻撃が中東供給懸念を再燃させ、原油価格が上昇",
       "link": "https://jp.investing.com/news/commodities-news/article-1782169",
       "published": "2026-12-08 01:59:20",
       "isoDate": "2026-12-08T01:59:20Z"
     },
     {
       "source": "Investing.com 商品先物",
-      "title": "金価格まちまち、FRB政策会合を前に投資家が利上げ見通しを見極め",
+      "title": "金価格まちまち、Fed政策会合を前に利上げ見通しを市場が注視",
       "link": "https://jp.investing.com/news/commodities-news/article-1782137",
       "published": "2026-12-08 01:04:18",
       "isoDate": "2026-12-08T01:04:18Z"
@@ -57,36 +71,64 @@
       "link": "https://jp.investing.com/news/commodities-news/article-1780724",
       "published": "2026-12-07 00:45:03",
       "isoDate": "2026-12-07T00:45:03Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "原油価格が2%超下落、供給過剰懸念が地政学的リスクを上回る",
-      "link": "https://jp.investing.com/news/commodities-news/article-1780719",
-      "published": "2026-12-07 00:35:09",
-      "isoDate": "2026-12-07T00:35:09Z"
     }
   ],
   "usdjpy_items": [
+    {
+      "source": "Investing.com 外為",
+      "title": "【独自】米ヤフー、全従業員の約1割を削減、AI活用で開発体制を刷新",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1783215",
+      "published": "2026-12-08 22:53:46",
+      "isoDate": "2026-12-08T22:53:46Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "米メタ、小型AIモデル「Muse Ember」を30%値下げ、業務利用活性化へ",
+      "link": "https://jp.investing.com/news/company-news/article-1783304",
+      "published": "2026-12-08 17:01:32",
+      "isoDate": "2026-12-08T17:01:32Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "米司法省、メガスピード関連の中国企業幹部を起訴、NVIDIA製半導体巡り",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1783275",
+      "published": "2026-12-08 16:20:27",
+      "isoDate": "2026-12-08T16:20:27Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "英サッカー、マンU株が15%急騰、サウジ勢による買収観測で",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1783209",
+      "published": "2026-12-08 15:19:43",
+      "isoDate": "2026-12-08T15:19:43Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "仏金融大手、スペースXと合併破談のテスラを「格下げ」",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1783039",
+      "published": "2026-12-08 14:21:32",
+      "isoDate": "2026-12-08T14:21:32Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "12月に買うべき米国株は？ 会計ソフトと建設機械株がAI分析で浮上",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1776129",
+      "published": "2026-12-08 14:04:09",
+      "isoDate": "2026-12-08T14:04:09Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "月額1200円未満で「最強の投資戦略」を入手、InvestingProが今なら55％オフ",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1771610",
+      "published": "2026-12-08 12:17:00",
+      "isoDate": "2026-12-08T12:17:00Z"
+    },
     {
       "source": "Investing.com 外為",
       "title": "10年後を見据えた米国株投資、AIで選ぶ「変化に負けない大型株」5銘柄",
       "link": "https://jp.investing.com/news/stock-market-news/article-1782408",
       "published": "2026-12-08 08:06:15",
       "isoDate": "2026-12-08T08:06:15Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "米国株見通し：下げ渋りか、エヌビディア問題を注視",
-      "link": "https://jp.investing.com/news/forex-news/article-1782302",
-      "published": "2026-12-08 05:30:20",
-      "isoDate": "2026-12-08T05:30:20Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "トランプ氏、FRBが利上げなら「不満」と発言、改めて大幅利下げ要求",
-      "link": "https://jp.investing.com/news/world-news/article-1782233",
-      "published": "2026-12-08 03:19:59",
-      "isoDate": "2026-12-08T03:19:59Z"
     },
     {
       "source": "Investing.com 外為",
@@ -101,44 +143,30 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1780915",
       "published": "2026-12-08 02:53:13",
       "isoDate": "2026-12-08T02:53:13Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "米玩具大手マテル株が6%超急騰、ブランド管理大手ABGによる買収観測で",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1781789",
-      "published": "2026-12-07 22:32:07",
-      "isoDate": "2026-12-07T22:32:07Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "メタがEUでAIエージェント「Muse」提供開始、旅行予約や返金交渉も代行",
-      "link": "https://jp.investing.com/news/assorted/article-432SI-1781545",
-      "published": "2026-12-07 22:07:21",
-      "isoDate": "2026-12-07T22:07:21Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "プレマーケット動向：テスラ急落、NvidiaとAnthropicも下落",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1781319",
-      "published": "2026-12-07 12:34:05",
-      "isoDate": "2026-12-07T12:34:05Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "年初来40%高のコカ・コーラ株にさらなる上昇余地、目標株価引き上げ",
-      "link": "https://jp.investing.com/news/analyst-ratings/article-93CH-1781277",
-      "published": "2026-12-07 12:15:25",
-      "isoDate": "2026-12-07T12:15:25Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "AIが買い推奨した米小型テック株、2倍に急伸後も「55％の上昇余地」",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1780967",
-      "published": "2026-12-07 08:34:21",
-      "isoDate": "2026-12-07T08:34:21Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "DAT企業の対応割れる　ストラテジーら買い増し、エンペリー全量売却＝アナリスト",
+      "link": "https://coinpost.jp/?p=751162",
+      "published": "Tue, 08 Dec 2026 23:30:34 +0900",
+      "isoDate": "2026-12-08T14:30:34Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "米アイオニック、2991BTCを全売却　ビットコイン採掘から撤退へ",
+      "link": "https://coinpost.jp/?p=751137",
+      "published": "Tue, 08 Dec 2026 23:00:38 +0900",
+      "isoDate": "2026-12-08T14:00:38Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ストラテジー、配当負担重く　ビットコイン低迷なら28年資金不足も＝分析",
+      "link": "https://coinpost.jp/?p=751126",
+      "published": "Tue, 08 Dec 2026 22:00:46 +0900",
+      "isoDate": "2026-12-08T13:00:46Z"
+    },
     {
       "source": "CoinPost",
       "title": "初期マイナーが1万8450BTC移動　量子リスクへの備えか＝分析",
@@ -194,27 +222,6 @@
       "link": "https://coinpost.jp/?p=751022",
       "published": "Tue, 08 Dec 2026 09:05:53 +0900",
       "isoDate": "2026-12-08T00:05:53Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "米上場企業エンペリー・デジタルがビットコインを全売却、ソラナ保有企業は13週連続で保有増",
-      "link": "https://coinpost.jp/?p=751023",
-      "published": "Tue, 08 Dec 2026 08:10:55 +0900",
-      "isoDate": "2026-12-07T23:10:55Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "イーロン・マスク、AIによる暗号技術の脆弱化でも「ビットコインは心配無用」",
-      "link": "https://coinpost.jp/?p=751025",
-      "published": "Tue, 08 Dec 2026 06:55:00 +0900",
-      "isoDate": "2026-12-07T21:55:00Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ブラックロックなど9社、ビットコイン開発者の量子コンピュータ対策計画を支持",
-      "link": "https://coinpost.jp/?p=751026",
-      "published": "Tue, 08 Dec 2026 06:30:02 +0900",
-      "isoDate": "2026-12-07T21:30:02Z"
     }
   ]
 }
