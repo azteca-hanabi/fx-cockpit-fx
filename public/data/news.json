@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T21:47:59Z",
-  "last_checked": "2026-12-11T21:47:59Z",
+  "updated": "2026-12-12T11:45:33Z",
+  "last_checked": "2026-12-12T11:45:33Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -25,7 +25,7 @@
     },
     {
       "source": "Investing.com 商品先物",
-      "title": "イランとの戦争リスクプレミアム後退で原油5%急落、8月以来の安値",
+      "title": "イランとの戦争リスクプレミアム後退で原油が6%急落、8月以来の安値",
       "link": "https://jp.investing.com/news/commodities-news/article-1787085",
       "published": "2026-12-11 01:18:57",
       "isoDate": "2026-12-11T01:18:57Z"
@@ -76,10 +76,59 @@
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
-      "title": "市場は底を打ったのか？ヤルデニが「投げ売り」について見解を示す",
+      "title": "AIトレード回復で欧州株が2027年に米国株に後れを取るリスク",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1788292",
+      "published": "2026-12-12 11:04:03",
+      "isoDate": "2026-12-12T11:04:03Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "辞任後もMegaspeedに深く関与し続けたAlice Huang＝ロイター",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1788286",
+      "published": "2026-12-12 10:24:11",
+      "isoDate": "2026-12-12T10:24:11Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "AnthropicがNasdaq 100に加入、CoreWeaveは年次入れ替えで除外",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1788268",
+      "published": "2026-12-12 07:06:07",
+      "isoDate": "2026-12-12T07:06:07Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "新興市場見通し：生成AI株売り直しで軟調か、金利上昇を懸念、押し目買い吹き値売り",
+      "link": "https://jp.investing.com/news/forex-news/article-1788256",
+      "published": "2026-12-12 06:15:04",
+      "isoDate": "2026-12-12T06:15:04Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "注目銘柄：2026年12月14日〜18日の週",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1788218",
+      "published": "2026-12-12 03:04:15",
+      "isoDate": "2026-12-12T03:04:15Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "米国株の「投げ売り」は底打ちの予兆、ヤルデニが強気の見方",
       "link": "https://jp.investing.com/news/stock-market-news/article-1787529",
-      "published": "2026-12-11 11:34:25",
-      "isoDate": "2026-12-11T11:34:25Z"
+      "published": "2026-12-11 23:23:52",
+      "isoDate": "2026-12-11T23:23:52Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "米国株式市場はまちまち、原油相場急落で金利低下が支えに",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1788122",
+      "published": "2026-12-11 23:00:06",
+      "isoDate": "2026-12-11T23:00:06Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "AI分析で浮上の米ヘルスケア株が64％高、がん治療薬の注目企業も26％高",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1782366",
+      "published": "2026-12-11 11:20:46",
+      "isoDate": "2026-12-11T11:20:46Z"
     },
     {
       "source": "Investing.com 外為",
@@ -90,62 +139,69 @@
     },
     {
       "source": "Investing.com 外為",
-      "title": "AI株急落の今こそ注目の「バフェット銘柄」、年初来60%高の米鉄鋼株も",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1772971",
-      "published": "2026-12-11 09:36:08",
-      "isoDate": "2026-12-11T09:36:08Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "【更新】日本人が知らない「米防衛テックの老舗」、株価2倍以上に急伸、AIが見抜いた実力",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1718903",
-      "published": "2026-12-11 06:37:24",
-      "isoDate": "2026-12-11T06:37:24Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "【更新】日経平均急落、その時どうする?「暴落したら買うべき日本株」をAIで分析",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1745960",
-      "published": "2026-12-11 05:54:34",
-      "isoDate": "2026-12-11T05:54:34Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "日本人が知らない米国の中小型株、「12月に急騰中」の2銘柄をAIで発見",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1785717",
-      "published": "2026-12-11 01:49:47",
-      "isoDate": "2026-12-11T01:49:47Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "YouTubeがオーディオブック「無料」配信、巨大市場の争奪戦へ",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1786562",
-      "published": "2026-12-10 23:37:15",
-      "isoDate": "2026-12-10T23:37:15Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "アンソロピックと大型契約の英インフラ企業がIPO延期、主力施設売却も",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1786717",
-      "published": "2026-12-10 22:50:36",
-      "isoDate": "2026-12-10T22:50:36Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "中国の闇市場でエヌビディア製品が急騰、AIサーバー1台が4億円超に",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1785838",
-      "published": "2026-12-10 21:48:41",
-      "isoDate": "2026-12-10T21:48:41Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "ChatGPTの広告事業急拡大で逆風のピンタレスト、米大手銀行が「格下げ」",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1786659",
-      "published": "2026-12-10 21:39:14",
-      "isoDate": "2026-12-10T21:39:14Z"
+      "title": "【更新】日銀利上げで注目の「地方銀行株」、ここから伸びる7銘柄をAIが特定",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1776090",
+      "published": "2026-12-10 13:08:11",
+      "isoDate": "2026-12-10T13:08:11Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "ビットコインは環境に良い存在か、2031〜47年にCO2削減が排出上回る可能性＝アナリスト試算",
+      "link": "https://coinpost.jp/?p=751916",
+      "published": "Sat, 12 Dec 2026 18:00:22 +0900",
+      "isoDate": "2026-12-12T09:00:22Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ビル・ゲイツ「AIでビットコインの暗号技術を破れる」と発言　業界リーダーの見解は？",
+      "link": "https://coinpost.jp/?p=751926",
+      "published": "Sat, 12 Dec 2026 13:55:29 +0900",
+      "isoDate": "2026-12-12T04:55:29Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "第2のビットコイン量子対策、開発者が任意導入の『Hashcover』を提案",
+      "link": "https://coinpost.jp/?p=751927",
+      "published": "Sat, 12 Dec 2026 11:40:31 +0900",
+      "isoDate": "2026-12-12T02:40:31Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ビットコイン、3万ドル台前半まで下落の可能性＝SkyBridge創業者スカラムチ氏",
+      "link": "https://coinpost.jp/?p=751928",
+      "published": "Sat, 12 Dec 2026 11:25:36 +0900",
+      "isoDate": "2026-12-12T02:25:36Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "米投資銀行、量子懸念でビットコインの2027年末価格予想を約35％引き下げ",
+      "link": "https://coinpost.jp/?p=751888",
+      "published": "Sat, 12 Dec 2026 10:45:06 +0900",
+      "isoDate": "2026-12-12T01:45:06Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ビットコインの採掘収益、計算能力単位で過去最低に＝グラスノード",
+      "link": "https://coinpost.jp/?p=751876",
+      "published": "Sat, 12 Dec 2026 09:50:59 +0900",
+      "isoDate": "2026-12-12T00:50:59Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ビットコイン、耐量子署名で初のマルチシグ取引　テストネットで完了",
+      "link": "https://coinpost.jp/?p=751911",
+      "published": "Sat, 12 Dec 2026 08:35:48 +0900",
+      "isoDate": "2026-12-11T23:35:48Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "レジャーウォレット、約1200ビットコインが危険にさらされる恐れ　7アプリに修正版",
+      "link": "https://coinpost.jp/?p=751878",
+      "published": "Sat, 12 Dec 2026 06:50:07 +0900",
+      "isoDate": "2026-12-11T21:50:07Z"
+    },
     {
       "source": "CoinPost",
       "title": "サトシの110万ビットコインが量子攻撃で売却されても影響は一時的＝ビットゴーCEO",
@@ -166,48 +222,6 @@
       "link": "https://coinpost.jp/?p=751847",
       "published": "Fri, 11 Dec 2026 22:30:25 +0900",
       "isoDate": "2026-12-11T13:30:25Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ブロック社、耐量子暗号への移行準備を加速　ビットコイン署名案も評価",
-      "link": "https://coinpost.jp/?p=751800",
-      "published": "Fri, 11 Dec 2026 22:00:27 +0900",
-      "isoDate": "2026-12-11T13:00:27Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "楕円曲線暗号への攻撃費用は最大数十億ドルか、アンソロピック試算＝報道",
-      "link": "https://coinpost.jp/?p=751742",
-      "published": "Fri, 11 Dec 2026 16:00:10 +0900",
-      "isoDate": "2026-12-11T07:00:10Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ビットコイン量子対策、凍結反対が最多　緊急性は割れる＝クリプトクアント",
-      "link": "https://coinpost.jp/?p=751772",
-      "published": "Fri, 11 Dec 2026 15:30:57 +0900",
-      "isoDate": "2026-12-11T06:30:57Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ヴィタリック、ビットコインの量子対策は2点の変更で十分と主張",
-      "link": "https://coinpost.jp/?p=751725",
-      "published": "Fri, 11 Dec 2026 12:30:09 +0900",
-      "isoDate": "2026-12-11T03:30:09Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "レジャー旧ソフト、タップルート型ビットコインの秘密鍵が漏洩の恐れ＝開発者",
-      "link": "https://coinpost.jp/?p=751680",
-      "published": "Fri, 11 Dec 2026 10:45:52 +0900",
-      "isoDate": "2026-12-11T01:45:52Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "メタプラネット傘下スーパープラネット、9週連続でビットコイン追加購入",
-      "link": "https://coinpost.jp/?p=751681",
-      "published": "Fri, 11 Dec 2026 10:15:54 +0900",
-      "isoDate": "2026-12-11T01:15:54Z"
     }
   ]
 }
