@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-12T11:45:33Z",
-  "last_checked": "2026-12-12T11:45:33Z",
+  "updated": "2026-12-13T04:07:13Z",
+  "last_checked": "2026-12-13T04:07:13Z",
   "gold_items": [
+    {
+      "source": "Investing.com 商品先物",
+      "title": "銀が金を上回るのは来夏以降、ストラテジストが見解",
+      "link": "https://jp.investing.com/news/commodities-news/article-1788347",
+      "published": "2026-12-12 18:34:15",
+      "isoDate": "2026-12-12T18:34:15Z"
+    },
     {
       "source": "Investing.com 商品先物",
       "title": "北西ヨーロッパのガソリンマージンが上昇、原油価格は5%超下落",
@@ -50,30 +57,37 @@
       "link": "https://jp.investing.com/news/commodities-news/article-1785742",
       "published": "2026-12-10 09:57:18",
       "isoDate": "2026-12-10T09:57:18Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "中東の海運リスクが供給過剰懸念を相殺し、原油価格はまちまち",
-      "link": "https://jp.investing.com/news/commodities-news/article-1785384",
-      "published": "2026-12-10 01:00:13",
-      "isoDate": "2026-12-10T01:00:13Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "ICEキャノーラ先物、カナダドル安に支えられ小幅上昇",
-      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1785188",
-      "published": "2026-12-09 21:56:35",
-      "isoDate": "2026-12-09T21:56:35Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "米小麦先物が契約最安値を更新、世界的な供給過剰が重荷に",
-      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1785130",
-      "published": "2026-12-09 21:24:18",
-      "isoDate": "2026-12-09T21:24:18Z"
     }
   ],
   "usdjpy_items": [
+    {
+      "source": "Investing.com 外為",
+      "title": "今週注目の米国株7選、ナイキやオラクルなど「買いor売り」の見極めポイント",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1788218",
+      "published": "2026-12-12 23:17:29",
+      "isoDate": "2026-12-12T23:17:29Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "2027年の米国市場を揺るがす「10の想定外シナリオ」、英金融大手が分析",
+      "link": "https://jp.investing.com/news/economy-news/article-1780539",
+      "published": "2026-12-12 22:24:52",
+      "isoDate": "2026-12-12T22:24:52Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "今週決算で急騰期待の米国株4銘柄、AI分析で最大55％の上昇余地",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1787377",
+      "published": "2026-12-12 22:12:27",
+      "isoDate": "2026-12-12T22:12:27Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "銀が金を上回るのは来夏以降、ストラテジストが見解",
+      "link": "https://jp.investing.com/news/commodities-news/article-1788347",
+      "published": "2026-12-12 18:34:15",
+      "isoDate": "2026-12-12T18:34:15Z"
+    },
     {
       "source": "Investing.com 外為",
       "title": "AIトレード回復で欧州株が2027年に米国株に後れを取るリスク",
@@ -104,24 +118,10 @@
     },
     {
       "source": "Investing.com 外為",
-      "title": "注目銘柄：2026年12月14日〜18日の週",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1788218",
-      "published": "2026-12-12 03:04:15",
-      "isoDate": "2026-12-12T03:04:15Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "米国株の「投げ売り」は底打ちの予兆、ヤルデニが強気の見方",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1787529",
-      "published": "2026-12-11 23:23:52",
-      "isoDate": "2026-12-11T23:23:52Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "米国株式市場はまちまち、原油相場急落で金利低下が支えに",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1788122",
-      "published": "2026-12-11 23:00:06",
-      "isoDate": "2026-12-11T23:00:06Z"
+      "title": "イラン戦争終結なら「半導体株が反発の主役」、アナリストが分析",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1788014",
+      "published": "2026-12-11 23:06:18",
+      "isoDate": "2026-12-11T23:06:18Z"
     },
     {
       "source": "Investing.com 外為",
@@ -129,23 +129,37 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1782366",
       "published": "2026-12-11 11:20:46",
       "isoDate": "2026-12-11T11:20:46Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "【更新】長期投資で検討すべき「日本の大型株」、AIが選ぶ時価総額1兆円超え5銘柄",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1772005",
-      "published": "2026-12-11 10:39:29",
-      "isoDate": "2026-12-11T10:39:29Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "【更新】日銀利上げで注目の「地方銀行株」、ここから伸びる7銘柄をAIが特定",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1776090",
-      "published": "2026-12-10 13:08:11",
-      "isoDate": "2026-12-10T13:08:11Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "ビットコイン、暗号解読懸念後退も上げ幅失う　焦点はAI投資に｜bitbankアナリスト寄稿",
+      "link": "https://coinpost.jp/?p=751853",
+      "published": "Sun, 13 Dec 2026 11:30:10 +0900",
+      "isoDate": "2026-12-13T02:30:10Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "週刊仮想通貨ニュース（12/11）｜量子対策・米FRB利上げ・BTC底打ち分析のまとめ",
+      "link": "https://coinpost.jp/?p=751709",
+      "published": "Sun, 13 Dec 2026 09:25:43 +0900",
+      "isoDate": "2026-12-13T00:25:43Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ビットコイン軟調、米国株23時間取引開始とクリスマス休暇を警戒｜仮想NISHI",
+      "link": "https://coinpost.jp/?p=751965",
+      "published": "Sun, 13 Dec 2026 09:10:57 +0900",
+      "isoDate": "2026-12-13T00:10:57Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "量子リスクへの懸念で、ビットコイン供給量の3％超が新アドレスへ移動",
+      "link": "https://coinpost.jp/?p=751946",
+      "published": "Sat, 12 Dec 2026 21:00:55 +0900",
+      "isoDate": "2026-12-12T12:00:55Z"
+    },
     {
       "source": "CoinPost",
       "title": "ビットコインは環境に良い存在か、2031〜47年にCO2削減が排出上回る可能性＝アナリスト試算",
@@ -201,27 +215,6 @@
       "link": "https://coinpost.jp/?p=751878",
       "published": "Sat, 12 Dec 2026 06:50:07 +0900",
       "isoDate": "2026-12-11T21:50:07Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "サトシの110万ビットコインが量子攻撃で売却されても影響は一時的＝ビットゴーCEO",
-      "link": "https://coinpost.jp/?p=751880",
-      "published": "Sat, 12 Dec 2026 06:15:12 +0900",
-      "isoDate": "2026-12-11T21:15:12Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ゴールドマン・サックス、運用会社買収後にビットコイン収益型ETFの申請を取り下げ",
-      "link": "https://coinpost.jp/?p=751881",
-      "published": "Sat, 12 Dec 2026 05:55:14 +0900",
-      "isoDate": "2026-12-11T20:55:14Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ビットコイン長期保有者のバイナンス送金、2年ぶり高水準＝アナリスト",
-      "link": "https://coinpost.jp/?p=751847",
-      "published": "Fri, 11 Dec 2026 22:30:25 +0900",
-      "isoDate": "2026-12-11T13:30:25Z"
     }
   ]
 }
