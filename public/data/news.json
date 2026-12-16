@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T14:04:39Z",
-  "last_checked": "2026-12-16T14:04:39Z",
+  "updated": "2026-12-16T22:17:09Z",
+  "last_checked": "2026-12-16T22:17:09Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -25,7 +25,7 @@
     },
     {
       "source": "Investing.com 商品先物",
-      "title": "ドル高とFED利上げ観測で金価格が下落",
+      "title": "米ドル急騰と利上げ期待の高まりで金価格が下落",
       "link": "https://jp.investing.com/news/commodities-news/article-1791140",
       "published": "2026-12-16 03:59:47",
       "isoDate": "2026-12-16T03:59:47Z"
@@ -74,6 +74,13 @@
     }
   ],
   "usdjpy_items": [
+    {
+      "source": "Investing.com 外為",
+      "title": "【論考】NVIDIA株は今が底か？ 米投資誌「バロンズ」の推奨撤回が示すもの",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1791997",
+      "published": "2026-12-16 15:28:04",
+      "isoDate": "2026-12-16T15:28:04Z"
+    },
     {
       "source": "Investing.com 外為",
       "title": "AI分析で「割安サイン点灯」、最大66%の反発期待の米国株4銘柄",
@@ -136,13 +143,6 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1790694",
       "published": "2026-12-15 23:47:16",
       "isoDate": "2026-12-15T23:47:16Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "エヌビディア株が2カ月で「半値」に、時価総額470兆円消失",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1790859",
-      "published": "2026-12-15 21:27:03",
-      "isoDate": "2026-12-15T21:27:03Z"
     }
   ],
   "btc_items": [
