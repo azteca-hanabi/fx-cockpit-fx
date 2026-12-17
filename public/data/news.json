@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T20:29:14Z",
-  "last_checked": "2026-12-17T20:29:14Z",
+  "updated": "2026-12-17T23:49:39Z",
+  "last_checked": "2026-12-17T23:49:39Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -25,14 +25,14 @@
     },
     {
       "source": "Investing.com 商品先物",
-      "title": "ドル安と株高を背景に金価格が小幅上昇",
+      "title": "金価格上昇、先物2%超高――ドル安とハイテク株高が追い風",
       "link": "https://jp.investing.com/news/commodities-news/article-1792507",
       "published": "2026-12-17 01:58:59",
       "isoDate": "2026-12-17T01:58:59Z"
     },
     {
       "source": "Investing.com 商品先物",
-      "title": "イランの船舶攻撃が供給懸念を高め、原油価格が上昇",
+      "title": "原油価格が約4%上昇、船舶攻撃の急増で1週間ぶり高値に",
       "link": "https://jp.investing.com/news/commodities-news/article-1792461",
       "published": "2026-12-17 00:21:48",
       "isoDate": "2026-12-17T00:21:48Z"
@@ -76,24 +76,59 @@
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
+      "title": "マイクロンテクノロジー、2026年度Q1決算が予想を上回るも株価は反落",
+      "link": "https://jp.investing.com/news/transcripts/article-93CH-1793758",
+      "published": "2026-12-17 22:46:08",
+      "isoDate": "2026-12-17T22:46:08Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "NVIDIA、海外向けAI半導体の「レンタル方式」始動へ、中国への流出防止が狙い",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1793507",
+      "published": "2026-12-17 22:10:39",
+      "isoDate": "2026-12-17T22:10:39Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "マイクロン株が時間外で一時6%安、「過去最高の業績」にもかかわらず",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1793618",
+      "published": "2026-12-17 21:48:03",
+      "isoDate": "2026-12-17T21:48:03Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "【決算速報】マイクロンテクノロジー.、売上高は予想を上回り、利益は予想を上回る結果に",
+      "link": "https://jp.investing.com/news/earnings/article-1793579",
+      "published": "2026-12-17 21:07:14",
+      "isoDate": "2026-12-17T21:07:14Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "マイクロンテクノロジー、360億ドルの自社株買い増枠を取締役会が承認",
+      "link": "https://jp.investing.com/news/assorted/article-432SI-1793578",
+      "published": "2026-12-17 21:06:02",
+      "isoDate": "2026-12-17T21:06:02Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "米シティ、キオクシアの目標株価を45%引き下げ、「買い」評価は維持",
+      "link": "https://jp.investing.com/news/stock-market-news/article-93CH-1792775",
+      "published": "2026-12-17 12:56:43",
+      "isoDate": "2026-12-17T12:56:43Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "2027年は円高・ドル安、「年末には1ドル145円」と米金融大手シティが予測",
+      "link": "https://jp.investing.com/news/forex-news/article-93CH-1792776",
+      "published": "2026-12-17 12:47:35",
+      "isoDate": "2026-12-17T12:47:35Z"
+    },
+    {
+      "source": "Investing.com 外為",
       "title": "S&P 500の「底打ち」はまだ先、株安を予見した有力筋が一段安を警告",
       "link": "https://jp.investing.com/news/stock-market-news/article-1792712",
       "published": "2026-12-17 09:02:10",
       "isoDate": "2026-12-17T09:02:10Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "今が買いの中国「AIロボット関連株」3選、ゴールドマン選定",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1792631",
-      "published": "2026-12-17 06:22:05",
-      "isoDate": "2026-12-17T06:22:05Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "AIが買い推奨の米クラウド株が11％急騰、「インシデント管理」の注目企業",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1779510",
-      "published": "2026-12-17 05:17:10",
-      "isoDate": "2026-12-17T05:17:10Z"
     },
     {
       "source": "Investing.com 外為",
@@ -104,48 +139,27 @@
     },
     {
       "source": "Investing.com 外為",
-      "title": "10年後も持つべき日本の大型株は？ 新NISAの人気13銘柄をAIで分析",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1788655",
-      "published": "2026-12-17 05:11:06",
-      "isoDate": "2026-12-17T05:11:06Z"
-    },
-    {
-      "source": "Investing.com 外為",
       "title": "「売られすぎのハイテク株」4銘柄をAIで特定、最大75％の反発期待",
       "link": "https://jp.investing.com/news/stock-market-news/article-1791643",
       "published": "2026-12-17 01:09:33",
       "isoDate": "2026-12-17T01:09:33Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "アンソロピックと英アーム、「ロボット制御AI」の標準規格を拡充へ",
-      "link": "https://jp.investing.com/news/assorted/article-432SI-1792082",
-      "published": "2026-12-16 22:53:17",
-      "isoDate": "2026-12-16T22:53:17Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "マスク氏、SpaceXとブロードコムによるカスタムAIチップ開発の報道を否定",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1792349",
-      "published": "2026-12-16 22:38:18",
-      "isoDate": "2026-12-16T22:38:18Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "マイクロン株が急伸、アップルと1.4兆円規模のメモリ供給契約で",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1791872",
-      "published": "2026-12-16 22:25:00",
-      "isoDate": "2026-12-16T22:25:00Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "OpenAIが2月にもIPO、アンソロピックの上場成功で計画前倒しか",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1792117",
-      "published": "2026-12-16 22:07:56",
-      "isoDate": "2026-12-16T22:07:56Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "ソラナ、量子対策の資産保護と巻き戻し防止の導入目標を2027年2月に前倒し",
+      "link": "https://coinpost.jp/?p=752683",
+      "published": "Fri, 18 Dec 2026 07:55:11 +0900",
+      "isoDate": "2026-12-17T22:55:11Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "量子懸念でビットコインが「極端な弱気水準」に、JPモルガン分析",
+      "link": "https://coinpost.jp/?p=752686",
+      "published": "Fri, 18 Dec 2026 06:15:17 +0900",
+      "isoDate": "2026-12-17T21:15:17Z"
+    },
     {
       "source": "CoinPost",
       "title": "クリプトクアントCEO、量子攻撃の最大損失を約200万ビットコインと試算",
@@ -201,41 +215,6 @@
       "link": "https://coinpost.jp/?p=752559",
       "published": "Thu, 17 Dec 2026 10:21:56 +0900",
       "isoDate": "2026-12-17T01:21:56Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "公開鍵が露出したビットコイン、約92万BTC減少　バイナンスなどが未使用アドレスへ移動＝クリプトクアント",
-      "link": "https://coinpost.jp/?p=752535",
-      "published": "Thu, 17 Dec 2026 10:00:37 +0900",
-      "isoDate": "2026-12-17T01:00:37Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "トランプ一族の仮想通貨関連の3資産、26年は評価額が88％減で約876億円に＝CNBC",
-      "link": "https://coinpost.jp/?p=752531",
-      "published": "Thu, 17 Dec 2026 09:15:16 +0900",
-      "isoDate": "2026-12-17T00:15:16Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ビットコインのマイナー赤字示すプエル倍数0.6、底値形成か＝アナリスト",
-      "link": "https://coinpost.jp/?p=752488",
-      "published": "Wed, 16 Dec 2026 22:00:30 +0900",
-      "isoDate": "2026-12-16T13:00:30Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "「AI、クリプト、量子が21世紀の社会構造に変革をもたらす技術に」＝フランクリン・テンプルトン",
-      "link": "https://coinpost.jp/?p=752417",
-      "published": "Wed, 16 Dec 2026 20:30:13 +0900",
-      "isoDate": "2026-12-16T11:30:13Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "PayPay連携一年経過のバイナンスジャパン、利用状況を公表",
-      "link": "https://coinpost.jp/?p=752481",
-      "published": "Wed, 16 Dec 2026 17:08:14 +0900",
-      "isoDate": "2026-12-16T08:08:14Z"
     }
   ]
 }
