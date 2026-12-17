@@ -1,17 +1,24 @@
 {
-  "updated": "2026-12-17T02:42:03Z",
-  "last_checked": "2026-12-17T02:42:03Z",
+  "updated": "2026-12-17T09:26:53Z",
+  "last_checked": "2026-12-17T09:26:53Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
-      "title": "金価格は小幅上昇、強いドルとFED利上げ観測が上値を抑制",
+      "title": "IEAが2026年の石炭需要が89億トンで過去最高になると予測",
+      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1792648",
+      "published": "2026-12-17 06:16:38",
+      "isoDate": "2026-12-17T06:16:38Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "金、小幅上昇も強いドルとFED利上げ観測が上値を抑制",
       "link": "https://jp.investing.com/news/commodities-news/article-1792507",
       "published": "2026-12-17 01:58:59",
       "isoDate": "2026-12-17T01:58:59Z"
     },
     {
       "source": "Investing.com 商品先物",
-      "title": "イランの船舶攻撃と米原油在庫の予想外の減少で原油価格が続伸",
+      "title": "イランの船舶攻撃と米在庫減少で原油価格が大幅上昇",
       "link": "https://jp.investing.com/news/commodities-news/article-1792461",
       "published": "2026-12-17 00:21:48",
       "isoDate": "2026-12-17T00:21:48Z"
@@ -64,36 +71,64 @@
       "link": "https://jp.investing.com/news/commodities-news/article-1790067",
       "published": "2026-12-15 10:40:41",
       "isoDate": "2026-12-15T10:40:41Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "米PPIまちまちでドル下落、金価格1%超上昇",
-      "link": "https://jp.investing.com/news/commodities-news/article-1789820",
-      "published": "2026-12-15 04:42:37",
-      "isoDate": "2026-12-15T04:42:37Z"
     }
   ],
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
-      "title": "トランプ大統領、マイクロソフトとAmazonがホワイトハウスのAI協定に参加すると発表",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1792484",
-      "published": "2026-12-17 01:01:37",
-      "isoDate": "2026-12-17T01:01:37Z"
+      "title": "S&P 500の「底打ち」はまだ先、株安を予見した有力筋が一段安を警告",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1792712",
+      "published": "2026-12-17 09:02:10",
+      "isoDate": "2026-12-17T09:02:10Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "アンソロピックと英アーム、「ロボット制御AI」の標準規格を拡充へ",
-      "link": "https://jp.investing.com/news/assorted/article-432SI-1792082",
-      "published": "2026-12-16 22:53:17",
-      "isoDate": "2026-12-16T22:53:17Z"
+      "title": "今が買いの中国「AIロボット関連株」3選、ゴールドマン選定",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1792631",
+      "published": "2026-12-17 06:22:05",
+      "isoDate": "2026-12-17T06:22:05Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "スペースXが独自AIチップ開発へ、ブロードコムと提携で",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1792349",
-      "published": "2026-12-16 22:38:18",
-      "isoDate": "2026-12-16T22:38:18Z"
+      "title": "AI株急落の今こそ注目の「バフェット銘柄」、年初来60%高の米鉄鋼株も",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1772971",
+      "published": "2026-12-17 05:23:11",
+      "isoDate": "2026-12-17T05:23:11Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "月額1200円未満で「最強の投資術」を、InvestingProが55％オフセール中",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1777798",
+      "published": "2026-12-17 05:19:31",
+      "isoDate": "2026-12-17T05:19:31Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "AIが買い推奨の米クラウド株が11％急騰、「インシデント管理」の注目企業",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1779510",
+      "published": "2026-12-17 05:17:10",
+      "isoDate": "2026-12-17T05:17:10Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "米国株「売られすぎ」4銘柄をAIが特定、最大73％反発の見通し",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1788506",
+      "published": "2026-12-17 05:13:05",
+      "isoDate": "2026-12-17T05:13:05Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "10年後も持つべき日本の大型株は？ 新NISAの人気13銘柄をAIで分析",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1788655",
+      "published": "2026-12-17 05:11:06",
+      "isoDate": "2026-12-17T05:11:06Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "「売られすぎのハイテク株」4銘柄をAIで特定、最大75％の反発期待",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1791643",
+      "published": "2026-12-17 01:09:33",
+      "isoDate": "2026-12-17T01:09:33Z"
     },
     {
       "source": "Investing.com 外為",
@@ -108,44 +143,30 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1792117",
       "published": "2026-12-16 22:07:56",
       "isoDate": "2026-12-16T22:07:56Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "AI分析で「割安サイン点灯」、最大66%の反発期待の米国株4銘柄",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1791335",
-      "published": "2026-12-16 10:29:52",
-      "isoDate": "2026-12-16T10:29:52Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "米国株「売られすぎ」4銘柄をAIが特定、最大73％反発の見通し",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1788506",
-      "published": "2026-12-16 07:42:57",
-      "isoDate": "2026-12-16T07:42:57Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "日本たばこ株が大幅続落で一時5%安、英たばこ大手が共同買収提案を拒否",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1791158",
-      "published": "2026-12-16 07:12:25",
-      "isoDate": "2026-12-16T07:12:25Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "シャープ株が急騰、亀山工場を850億円でルネサスに売却、配当も復活か？",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1791190",
-      "published": "2026-12-16 07:03:31",
-      "isoDate": "2026-12-16T07:03:31Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "NVIDIAファン氏、台湾の女性ら「新たに2人以上」との不倫認める＝米報道",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1791015",
-      "published": "2026-12-16 03:01:56",
-      "isoDate": "2026-12-16T03:01:56Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "コインベース、ブラックロックETF11銘柄を参照するトークンを提供開始",
+      "link": "https://coinpost.jp/?p=752576",
+      "published": "Thu, 17 Dec 2026 15:30:17 +0900",
+      "isoDate": "2026-12-17T06:30:17Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "半減期後のビットコイン採掘コスト、現難易度なら12.4万ドル　現価格の約3倍",
+      "link": "https://coinpost.jp/?p=752590",
+      "published": "Thu, 17 Dec 2026 15:00:14 +0900",
+      "isoDate": "2026-12-17T06:00:14Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "X Money、全米ユーザーへの提供を正式発表　仮想通貨は未対応",
+      "link": "https://coinpost.jp/?p=752580",
+      "published": "Thu, 17 Dec 2026 11:45:29 +0900",
+      "isoDate": "2026-12-17T02:45:29Z"
+    },
     {
       "source": "CoinPost",
       "title": "リミックスポイント、6000万円で8.56ビットコイン追加購入",
@@ -215,27 +236,6 @@
       "link": "https://coinpost.jp/?p=752338",
       "published": "Wed, 16 Dec 2026 13:35:24 +0900",
       "isoDate": "2026-12-16T04:35:24Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "民主党上院議員ら、トランプ一族WLFの銀行免許めぐりOCCに批判的質問",
-      "link": "https://coinpost.jp/?p=752370",
-      "published": "Wed, 16 Dec 2026 11:30:40 +0900",
-      "isoDate": "2026-12-16T02:30:40Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "リミックスポイント、16.61ビットコインを追加購入　3日間で計26BTC超",
-      "link": "https://coinpost.jp/?p=752396",
-      "published": "Wed, 16 Dec 2026 10:25:41 +0900",
-      "isoDate": "2026-12-16T01:25:41Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "オラクル提供企業レッドストーン、ETHテストネット上でトークン化ファンドのデータに耐量子署名",
-      "link": "https://coinpost.jp/?p=752365",
-      "published": "Wed, 16 Dec 2026 10:20:37 +0900",
-      "isoDate": "2026-12-16T01:20:37Z"
     }
   ]
 }
