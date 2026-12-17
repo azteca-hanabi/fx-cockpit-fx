@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-17T15:59:19Z",
-  "last_checked": "2026-12-17T15:59:19Z",
+  "updated": "2026-12-17T20:29:14Z",
+  "last_checked": "2026-12-17T20:29:14Z",
   "gold_items": [
+    {
+      "source": "Investing.com 商品先物",
+      "title": "銅価格、供給懸念で1年ぶり安値から急反発",
+      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1793515",
+      "published": "2026-12-17 19:14:41",
+      "isoDate": "2026-12-17T19:14:41Z"
+    },
     {
       "source": "Investing.com 商品先物",
       "title": "フジャイラとホルムズ海峡でのタンカー攻撃、欧州ガス価格を押し上げ",
@@ -64,23 +71,9 @@
       "link": "https://jp.investing.com/news/commodities-news/article-1791061",
       "published": "2026-12-16 02:06:29",
       "isoDate": "2026-12-16T02:06:29Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "UBS、2027年末の金価格目標を5,000ドル、銀を90ドルと予測",
-      "link": "https://jp.investing.com/news/commodities-news/article-1790274",
-      "published": "2026-12-15 12:22:43",
-      "isoDate": "2026-12-15T12:22:43Z"
     }
   ],
   "usdjpy_items": [
-    {
-      "source": "Investing.com 外為",
-      "title": "ウェルズ・ファーゴ、決算前にマイクロンテクノロジーの目標株価を39%引き下げ",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1793129",
-      "published": "2026-12-17 13:28:46",
-      "isoDate": "2026-12-17T13:28:46Z"
-    },
     {
       "source": "Investing.com 外為",
       "title": "S&P 500の「底打ち」はまだ先、株安を予見した有力筋が一段安を警告",
@@ -94,6 +87,13 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1792631",
       "published": "2026-12-17 06:22:05",
       "isoDate": "2026-12-17T06:22:05Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "AIが買い推奨の米クラウド株が11％急騰、「インシデント管理」の注目企業",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1779510",
+      "published": "2026-12-17 05:17:10",
+      "isoDate": "2026-12-17T05:17:10Z"
     },
     {
       "source": "Investing.com 外為",
