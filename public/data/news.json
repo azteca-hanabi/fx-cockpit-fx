@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-17T09:26:53Z",
-  "last_checked": "2026-12-17T09:26:53Z",
+  "updated": "2026-12-17T15:59:19Z",
+  "last_checked": "2026-12-17T15:59:19Z",
   "gold_items": [
+    {
+      "source": "Investing.com 商品先物",
+      "title": "フジャイラとホルムズ海峡でのタンカー攻撃、欧州ガス価格を押し上げ",
+      "link": "https://jp.investing.com/news/commodities-news/article-1792788",
+      "published": "2026-12-17 09:36:41",
+      "isoDate": "2026-12-17T09:36:41Z"
+    },
     {
       "source": "Investing.com 商品先物",
       "title": "IEAが2026年の石炭需要が89億トンで過去最高になると予測",
@@ -11,14 +18,14 @@
     },
     {
       "source": "Investing.com 商品先物",
-      "title": "金、小幅上昇も強いドルとFED利上げ観測が上値を抑制",
+      "title": "ドル安と株高を背景に金価格が小幅上昇",
       "link": "https://jp.investing.com/news/commodities-news/article-1792507",
       "published": "2026-12-17 01:58:59",
       "isoDate": "2026-12-17T01:58:59Z"
     },
     {
       "source": "Investing.com 商品先物",
-      "title": "イランの船舶攻撃と米在庫減少で原油価格が大幅上昇",
+      "title": "イランの船舶攻撃が供給懸念を高め、原油価格が上昇",
       "link": "https://jp.investing.com/news/commodities-news/article-1792461",
       "published": "2026-12-17 00:21:48",
       "isoDate": "2026-12-17T00:21:48Z"
@@ -64,16 +71,16 @@
       "link": "https://jp.investing.com/news/commodities-news/article-1790274",
       "published": "2026-12-15 12:22:43",
       "isoDate": "2026-12-15T12:22:43Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "欧州天然ガス、2カ月ぶり安値付近で安定——LNG大量流入が下支え相殺",
-      "link": "https://jp.investing.com/news/commodities-news/article-1790067",
-      "published": "2026-12-15 10:40:41",
-      "isoDate": "2026-12-15T10:40:41Z"
     }
   ],
   "usdjpy_items": [
+    {
+      "source": "Investing.com 外為",
+      "title": "ウェルズ・ファーゴ、決算前にマイクロンテクノロジーの目標株価を39%引き下げ",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1793129",
+      "published": "2026-12-17 13:28:46",
+      "isoDate": "2026-12-17T13:28:46Z"
+    },
     {
       "source": "Investing.com 外為",
       "title": "S&P 500の「底打ち」はまだ先、株安を予見した有力筋が一段安を警告",
@@ -87,27 +94,6 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1792631",
       "published": "2026-12-17 06:22:05",
       "isoDate": "2026-12-17T06:22:05Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "AI株急落の今こそ注目の「バフェット銘柄」、年初来60%高の米鉄鋼株も",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1772971",
-      "published": "2026-12-17 05:23:11",
-      "isoDate": "2026-12-17T05:23:11Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "月額1200円未満で「最強の投資術」を、InvestingProが55％オフセール中",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1777798",
-      "published": "2026-12-17 05:19:31",
-      "isoDate": "2026-12-17T05:19:31Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "AIが買い推奨の米クラウド株が11％急騰、「インシデント管理」の注目企業",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1779510",
-      "published": "2026-12-17 05:17:10",
-      "isoDate": "2026-12-17T05:17:10Z"
     },
     {
       "source": "Investing.com 外為",
@@ -132,6 +118,20 @@
     },
     {
       "source": "Investing.com 外為",
+      "title": "アンソロピックと英アーム、「ロボット制御AI」の標準規格を拡充へ",
+      "link": "https://jp.investing.com/news/assorted/article-432SI-1792082",
+      "published": "2026-12-16 22:53:17",
+      "isoDate": "2026-12-16T22:53:17Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "マスク氏、SpaceXとブロードコムによるカスタムAIチップ開発の報道を否定",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1792349",
+      "published": "2026-12-16 22:38:18",
+      "isoDate": "2026-12-16T22:38:18Z"
+    },
+    {
+      "source": "Investing.com 外為",
       "title": "マイクロン株が急伸、アップルと1.4兆円規模のメモリ供給契約で",
       "link": "https://jp.investing.com/news/stock-market-news/article-1791872",
       "published": "2026-12-16 22:25:00",
@@ -146,6 +146,34 @@
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "クリプトクアントCEO、量子攻撃の最大損失を約200万ビットコインと試算",
+      "link": "https://coinpost.jp/?p=752661",
+      "published": "Thu, 17 Dec 2026 23:30:00 +0900",
+      "isoDate": "2026-12-17T14:30:00Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "仮想通貨年初来43％安、法定通貨評価は逆張りサインか＝サンティメント",
+      "link": "https://coinpost.jp/?p=752655",
+      "published": "Thu, 17 Dec 2026 23:00:49 +0900",
+      "isoDate": "2026-12-17T14:00:49Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ビットコインは銀行より量子・AIに強いか、5項目で比較＝レポート",
+      "link": "https://coinpost.jp/?p=752608",
+      "published": "Thu, 17 Dec 2026 22:30:53 +0900",
+      "isoDate": "2026-12-17T13:30:53Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ジーキャッシュが先陣を切る、量子対策を備えたアップグレードをメインネットで実装",
+      "link": "https://coinpost.jp/?p=752670",
+      "published": "Thu, 17 Dec 2026 22:10:29 +0900",
+      "isoDate": "2026-12-17T13:10:29Z"
+    },
     {
       "source": "CoinPost",
       "title": "コインベース、ブラックロックETF11銘柄を参照するトークンを提供開始",
@@ -208,34 +236,6 @@
       "link": "https://coinpost.jp/?p=752481",
       "published": "Wed, 16 Dec 2026 17:08:14 +0900",
       "isoDate": "2026-12-16T08:08:14Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "レジャー、秘密鍵漏洩の恐れは乱数の偏りが原因と報告　修正版OSは公開済み",
-      "link": "https://coinpost.jp/?p=752460",
-      "published": "Wed, 16 Dec 2026 17:00:30 +0900",
-      "isoDate": "2026-12-16T08:00:30Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "SwissquoteとTaurus、アークのメインネット上で耐量子取引を実行",
-      "link": "https://coinpost.jp/?p=752418",
-      "published": "Wed, 16 Dec 2026 15:30:12 +0900",
-      "isoDate": "2026-12-16T06:30:12Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "AI執筆の論文、楕円曲線の新解法を主張　ビットコイン攻撃は示さず",
-      "link": "https://coinpost.jp/?p=752450",
-      "published": "Wed, 16 Dec 2026 15:00:10 +0900",
-      "isoDate": "2026-12-16T06:00:10Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "「安全性低下の恐れ」、ビットコイン新署名方式案についてビットゴーCEOがアダム・バックと議論",
-      "link": "https://coinpost.jp/?p=752338",
-      "published": "Wed, 16 Dec 2026 13:35:24 +0900",
-      "isoDate": "2026-12-16T04:35:24Z"
     }
   ]
 }
