@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-17T23:49:39Z",
-  "last_checked": "2026-12-17T23:49:39Z",
+  "updated": "2026-12-18T04:43:10Z",
+  "last_checked": "2026-12-18T04:43:10Z",
   "gold_items": [
+    {
+      "source": "Investing.com 商品先物",
+      "title": "イランのタンカー攻撃で供給懸念、原油は2日間の上昇後に横ばい",
+      "link": "https://jp.investing.com/news/commodities-news/article-1793885",
+      "published": "2026-12-18 02:04:41",
+      "isoDate": "2026-12-18T02:04:41Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "ドル高の勢い鈍化と技術株反発が金価格を下支え",
+      "link": "https://jp.investing.com/news/commodities-news/article-1793874",
+      "published": "2026-12-18 01:39:49",
+      "isoDate": "2026-12-18T01:39:49Z"
+    },
     {
       "source": "Investing.com 商品先物",
       "title": "銅価格、供給懸念で1年ぶり安値から急反発",
@@ -57,29 +71,50 @@
       "link": "https://jp.investing.com/news/commodities-news/article-1791284",
       "published": "2026-12-16 07:59:48",
       "isoDate": "2026-12-16T07:59:48Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "米ドル急騰と利上げ期待の高まりで金価格が下落",
-      "link": "https://jp.investing.com/news/commodities-news/article-1791140",
-      "published": "2026-12-16 03:59:47",
-      "isoDate": "2026-12-16T03:59:47Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "原油、2週間超ぶりの大幅高－米在庫予想外の減少と船舶攻撃が支援",
-      "link": "https://jp.investing.com/news/commodities-news/article-1791061",
-      "published": "2026-12-16 02:06:29",
-      "isoDate": "2026-12-16T02:06:29Z"
     }
   ],
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
-      "title": "マイクロンテクノロジー、2026年度Q1決算が予想を上回るも株価は反落",
-      "link": "https://jp.investing.com/news/transcripts/article-93CH-1793758",
-      "published": "2026-12-17 22:46:08",
-      "isoDate": "2026-12-17T22:46:08Z"
+      "title": "10年後も持つべき日本の大型株は？ 新NISAの人気13銘柄をAIで分析",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1788655",
+      "published": "2026-12-18 04:06:04",
+      "isoDate": "2026-12-18T04:06:04Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "年初来20%高のアップル株はまだ「買い」か？ 投資特化型AIの回答",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1789908",
+      "published": "2026-12-18 03:59:37",
+      "isoDate": "2026-12-18T03:59:37Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "AI株急落で注目の米国株は？ 映画館大手とヘルスケア株が12月に急伸中",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1790026",
+      "published": "2026-12-18 03:25:24",
+      "isoDate": "2026-12-18T03:25:24Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "AI分析で「割安サイン点灯」、最大66%の反発期待の米国株4銘柄",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1791335",
+      "published": "2026-12-18 03:22:42",
+      "isoDate": "2026-12-18T03:22:42Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "米国株「売られすぎ」4銘柄をAIが特定、最大73％反発の見通し",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1788506",
+      "published": "2026-12-18 03:21:04",
+      "isoDate": "2026-12-18T03:21:04Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "米国株先物下落、マイクロンテクノロジーが好決算にも関わらず急落",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1793843",
+      "published": "2026-12-18 00:42:52",
+      "isoDate": "2026-12-18T00:42:52Z"
     },
     {
       "source": "Investing.com 外為",
@@ -97,20 +132,6 @@
     },
     {
       "source": "Investing.com 外為",
-      "title": "【決算速報】マイクロンテクノロジー.、売上高は予想を上回り、利益は予想を上回る結果に",
-      "link": "https://jp.investing.com/news/earnings/article-1793579",
-      "published": "2026-12-17 21:07:14",
-      "isoDate": "2026-12-17T21:07:14Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "マイクロンテクノロジー、360億ドルの自社株買い増枠を取締役会が承認",
-      "link": "https://jp.investing.com/news/assorted/article-432SI-1793578",
-      "published": "2026-12-17 21:06:02",
-      "isoDate": "2026-12-17T21:06:02Z"
-    },
-    {
-      "source": "Investing.com 外為",
       "title": "米シティ、キオクシアの目標株価を45%引き下げ、「買い」評価は維持",
       "link": "https://jp.investing.com/news/stock-market-news/article-93CH-1792775",
       "published": "2026-12-17 12:56:43",
@@ -122,30 +143,44 @@
       "link": "https://jp.investing.com/news/forex-news/article-93CH-1792776",
       "published": "2026-12-17 12:47:35",
       "isoDate": "2026-12-17T12:47:35Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "S&P 500の「底打ち」はまだ先、株安を予見した有力筋が一段安を警告",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1792712",
-      "published": "2026-12-17 09:02:10",
-      "isoDate": "2026-12-17T09:02:10Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "米国株「売られすぎ」4銘柄をAIが特定、最大73％反発の見通し",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1788506",
-      "published": "2026-12-17 05:13:05",
-      "isoDate": "2026-12-17T05:13:05Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "「売られすぎのハイテク株」4銘柄をAIで特定、最大75％の反発期待",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1791643",
-      "published": "2026-12-17 01:09:33",
-      "isoDate": "2026-12-17T01:09:33Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "『イーサリアム3.0』へ機能向上が加速、ヴィタリックが量子・AI対策を楽観視",
+      "link": "https://coinpost.jp/?p=752722",
+      "published": "Fri, 18 Dec 2026 11:30:49 +0900",
+      "isoDate": "2026-12-18T02:30:49Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "クラーケン、トークン化未上場株の取引サービス「xPO」発表　27年1月にローンチ予定",
+      "link": "https://coinpost.jp/?p=752728",
+      "published": "Fri, 18 Dec 2026 11:00:42 +0900",
+      "isoDate": "2026-12-18T02:00:42Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "2026年の仮想通貨盗難、過去最高の1.6兆円超　北朝鮮系が約8割＝分析",
+      "link": "https://coinpost.jp/?p=752717",
+      "published": "Fri, 18 Dec 2026 10:00:38 +0900",
+      "isoDate": "2026-12-18T01:00:38Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "iPhone向けマルウェア、MetamaskやPhantomなど150超の仮想通貨ウォレットが標的",
+      "link": "https://coinpost.jp/?p=752682",
+      "published": "Fri, 18 Dec 2026 09:05:09 +0900",
+      "isoDate": "2026-12-18T00:05:09Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "米採掘大手クリーンスパーク、9月末以降にビットコインを約7442BTC売却",
+      "link": "https://coinpost.jp/?p=752700",
+      "published": "Fri, 18 Dec 2026 08:55:04 +0900",
+      "isoDate": "2026-12-17T23:55:04Z"
+    },
     {
       "source": "CoinPost",
       "title": "ソラナ、量子対策の資産保護と巻き戻し防止の導入目標を2027年2月に前倒し",
@@ -187,34 +222,6 @@
       "link": "https://coinpost.jp/?p=752670",
       "published": "Thu, 17 Dec 2026 22:10:29 +0900",
       "isoDate": "2026-12-17T13:10:29Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "コインベース、ブラックロックETF11銘柄を参照するトークンを提供開始",
-      "link": "https://coinpost.jp/?p=752576",
-      "published": "Thu, 17 Dec 2026 15:30:17 +0900",
-      "isoDate": "2026-12-17T06:30:17Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "半減期後のビットコイン採掘コスト、現難易度なら12.4万ドル　現価格の約3倍",
-      "link": "https://coinpost.jp/?p=752590",
-      "published": "Thu, 17 Dec 2026 15:00:14 +0900",
-      "isoDate": "2026-12-17T06:00:14Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "X Money、全米ユーザーへの提供を正式発表　仮想通貨は未対応",
-      "link": "https://coinpost.jp/?p=752580",
-      "published": "Thu, 17 Dec 2026 11:45:29 +0900",
-      "isoDate": "2026-12-17T02:45:29Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "リミックスポイント、6000万円で8.56ビットコイン追加購入",
-      "link": "https://coinpost.jp/?p=752559",
-      "published": "Thu, 17 Dec 2026 10:21:56 +0900",
-      "isoDate": "2026-12-17T01:21:56Z"
     }
   ]
 }
