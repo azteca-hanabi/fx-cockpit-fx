@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T00:19:59Z",
-  "last_checked": "2026-12-19T00:19:59Z",
+  "updated": "2026-12-19T05:38:08Z",
+  "last_checked": "2026-12-19T05:38:08Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -76,6 +76,27 @@
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
+      "title": "AnthropicがClaudeのAI研究機能に新たな制限を導入",
+      "link": "https://jp.investing.com/news/company-news/article-1794915",
+      "published": "2026-12-19 04:20:08",
+      "isoDate": "2026-12-19T04:20:08Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "「サンタクロース・ラリー」到来か？ 米ナスダックが週間で5.5%高",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1793843",
+      "published": "2026-12-19 00:14:22",
+      "isoDate": "2026-12-19T00:14:22Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "アップル株が3%高、マイクロンとの1.4兆円規模の半導体調達契約を好感",
+      "link": "https://jp.investing.com/news/stock-market-news/article-93CH-1794670",
+      "published": "2026-12-19 00:04:14",
+      "isoDate": "2026-12-19T00:04:14Z"
+    },
+    {
+      "source": "Investing.com 外為",
       "title": "米国株式市場は大幅続伸、主要企業の好決算を好感",
       "link": "https://jp.investing.com/news/stock-market-news/article-1794804",
       "published": "2026-12-18 23:00:07",
@@ -83,31 +104,17 @@
     },
     {
       "source": "Investing.com 外為",
-      "title": "Anthropic株が急騰、Nasdaq-100採用前日に8.4%上昇",
-      "link": "https://jp.investing.com/news/stock-market-news/article-93CH-1794697",
-      "published": "2026-12-18 20:43:00",
-      "isoDate": "2026-12-18T20:43:00Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "NvidiaボードがジェンセンHuangのCEO復帰を余儀なくされた理由、NYTが報道",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1794642",
-      "published": "2026-12-18 17:01:43",
-      "isoDate": "2026-12-18T17:01:43Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "マイクロンテクノロジー.、ナイキ、暗号資産関連株が時間外取引で下落、アクセンチュアは上昇",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1794307",
-      "published": "2026-12-18 12:02:04",
-      "isoDate": "2026-12-18T12:02:04Z"
-    },
-    {
-      "source": "Investing.com 外為",
       "title": "【更新】日銀利上げで注目の「地方銀行株」、ここから伸びる7銘柄をAIが特定",
       "link": "https://jp.investing.com/news/stock-market-news/article-1776090",
       "published": "2026-12-18 06:25:27",
       "isoDate": "2026-12-18T06:25:27Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "AI株急落の今こそ注目の「バフェット銘柄」、年初来60%高の米鉄鋼株も",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1772971",
+      "published": "2026-12-18 06:19:35",
+      "isoDate": "2026-12-18T06:19:35Z"
     },
     {
       "source": "Investing.com 外為",
@@ -122,13 +129,6 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1788655",
       "published": "2026-12-18 04:06:04",
       "isoDate": "2026-12-18T04:06:04Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "AI株急落で注目の米国株は？ 映画館大手とヘルスケア株が12月に急伸中",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1790026",
-      "published": "2026-12-18 03:25:24",
-      "isoDate": "2026-12-18T03:25:24Z"
     },
     {
       "source": "Investing.com 外為",
@@ -148,6 +148,27 @@
   "btc_items": [
     {
       "source": "CoinPost",
+      "title": "英大手銀、売り局面でもアービトラムに強気　収益重視の流れを予想",
+      "link": "https://coinpost.jp/?p=752858",
+      "published": "Sat, 19 Dec 2026 12:15:54 +0900",
+      "isoDate": "2026-12-19T03:15:54Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "米保管企業アンカレッジ、鍵を専用機器内に置いたまま量子対策でビットコイン送金を実証",
+      "link": "https://coinpost.jp/?p=752857",
+      "published": "Sat, 19 Dec 2026 10:30:32 +0900",
+      "isoDate": "2026-12-19T01:30:32Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "Chrome脆弱性5件で仮想通貨盗難の恐れ、セキュリティ企業GoPlusが更新を促す",
+      "link": "https://coinpost.jp/?p=752829",
+      "published": "Sat, 19 Dec 2026 10:00:11 +0900",
+      "isoDate": "2026-12-19T01:00:11Z"
+    },
+    {
+      "source": "CoinPost",
       "title": "米当局の暫定措置、外国人投資家のステーキング報酬で源泉徴収を不要に",
       "link": "https://coinpost.jp/?p=752832",
       "published": "Sat, 19 Dec 2026 06:55:17 +0900",
@@ -155,7 +176,7 @@
     },
     {
       "source": "CoinPost",
-      "title": "日銀が31年ぶり高水準の1.5％に利上げ、ビットコインは4万5000ドル前後で推移",
+      "title": "日銀が31年ぶり高水準の1.5％に利上げ、ビットコインは4万7000ドル前後で推移",
       "link": "https://coinpost.jp/?p=752833",
       "published": "Sat, 19 Dec 2026 06:35:19 +0900",
       "isoDate": "2026-12-18T21:35:19Z"
@@ -194,27 +215,6 @@
       "link": "https://coinpost.jp/?p=752759",
       "published": "Fri, 18 Dec 2026 16:00:40 +0900",
       "isoDate": "2026-12-18T07:00:40Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "『イーサリアム3.0』へ機能向上が加速、ヴィタリックが量子・AI対策を楽観視",
-      "link": "https://coinpost.jp/?p=752722",
-      "published": "Fri, 18 Dec 2026 11:30:49 +0900",
-      "isoDate": "2026-12-18T02:30:49Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "クラーケン、トークン化未上場株の取引サービス「xPO」発表　27年1月にローンチ予定",
-      "link": "https://coinpost.jp/?p=752728",
-      "published": "Fri, 18 Dec 2026 11:00:42 +0900",
-      "isoDate": "2026-12-18T02:00:42Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "2026年の仮想通貨盗難、過去最高の1.6兆円超　北朝鮮系が約8割＝分析",
-      "link": "https://coinpost.jp/?p=752717",
-      "published": "Fri, 18 Dec 2026 10:00:38 +0900",
-      "isoDate": "2026-12-18T01:00:38Z"
     }
   ]
 }
