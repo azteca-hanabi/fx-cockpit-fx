@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T08:39:10Z",
-  "last_checked": "2026-12-20T08:39:10Z",
+  "updated": "2026-12-20T15:08:43Z",
+  "last_checked": "2026-12-20T15:08:43Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -29,22 +29,50 @@
       "link": "https://jp.investing.com/news/commodities-news/article-93CH-1793515",
       "published": "2026-12-17 19:14:41",
       "isoDate": "2026-12-17T19:14:41Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "フジャイラとホルムズ海峡でのタンカー攻撃、欧州ガス価格を押し上げ",
-      "link": "https://jp.investing.com/news/commodities-news/article-1792788",
-      "published": "2026-12-17 09:36:41",
-      "isoDate": "2026-12-17T09:36:41Z"
     }
   ],
   "usdjpy_items": [
+    {
+      "source": "Investing.com 外為",
+      "title": "2027年の米国株「2割高」予想は楽観的すぎるか？ 米金融大手が検証",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1795123",
+      "published": "2026-12-20 14:33:39",
+      "isoDate": "2026-12-20T14:33:39Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "ビットコインの「4年サイクル」は過去のもの？ 米金融大手シティが分析",
+      "link": "https://jp.investing.com/news/cryptocurrency-news/article-1795082",
+      "published": "2026-12-20 14:23:51",
+      "isoDate": "2026-12-20T14:23:51Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "中国製AIハッキングツールが猛威、世界の金融システムに新たな脅威",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1795101",
+      "published": "2026-12-20 14:08:58",
+      "isoDate": "2026-12-20T14:08:58Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "【今週のAI株】アンソロピックとマイクロソフトに「買い」、アップルにも強気評価",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1795090",
+      "published": "2026-12-20 14:01:16",
+      "isoDate": "2026-12-20T14:01:16Z"
+    },
     {
       "source": "Investing.com 外為",
       "title": "株価6倍に急伸の「セキュリティ企業」見抜いたAI投資ツール、今なら55%オフ",
       "link": "https://jp.investing.com/news/stock-market-news/article-1793903",
       "published": "2026-12-20 07:15:15",
       "isoDate": "2026-12-20T07:15:15Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "ビットコイン、ETF資金流出と弱気予測が重しとなり4万6000ドル台を維持",
+      "link": "https://jp.investing.com/news/cryptocurrency-news/article-1795073",
+      "published": "2026-12-20 05:48:01",
+      "isoDate": "2026-12-20T05:48:01Z"
     },
     {
       "source": "Investing.com 外為",
@@ -66,41 +94,6 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1795038",
       "published": "2026-12-20 01:39:21",
       "isoDate": "2026-12-20T01:39:21Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "台湾、AIチップ密輸疑惑で米国ブラックリスト企業を調査へ",
-      "link": "https://jp.investing.com/news/economy-news/article-1794979",
-      "published": "2026-12-19 10:59:33",
-      "isoDate": "2026-12-19T10:59:33Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "AIが発掘の米ハイテク株が2倍以上に急伸、「サイバー防衛」関連株にも買い",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1779402",
-      "published": "2026-12-19 08:51:22",
-      "isoDate": "2026-12-19T08:51:22Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "AI株急落の今買うべき米国株は？ 会計ソフトと建設機械株がAI分析で浮上",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1776129",
-      "published": "2026-12-19 08:42:32",
-      "isoDate": "2026-12-19T08:42:32Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "新年セール始動、12月のAI推奨銘柄が今なら55％オフ",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1774389",
-      "published": "2026-12-19 08:39:02",
-      "isoDate": "2026-12-19T08:39:02Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "7カ月で株価5倍、北欧発「量子セキュリティ」関連企業、AIが見抜いた実力",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1779849",
-      "published": "2026-12-19 08:23:42",
-      "isoDate": "2026-12-19T08:23:42Z"
     },
     {
       "source": "Investing.com 外為",
