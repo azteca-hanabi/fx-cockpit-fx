@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T02:12:38Z",
-  "last_checked": "2026-12-20T02:12:38Z",
+  "updated": "2026-12-20T08:39:10Z",
+  "last_checked": "2026-12-20T08:39:10Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -36,22 +36,43 @@
       "link": "https://jp.investing.com/news/commodities-news/article-1792788",
       "published": "2026-12-17 09:36:41",
       "isoDate": "2026-12-17T09:36:41Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "IEAが2026年の石炭需要が89億トンで過去最高になると予測",
-      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1792648",
-      "published": "2026-12-17 06:16:38",
-      "isoDate": "2026-12-17T06:16:38Z"
     }
   ],
   "usdjpy_items": [
+    {
+      "source": "Investing.com 外為",
+      "title": "株価6倍に急伸の「セキュリティ企業」見抜いたAI投資ツール、今なら55%オフ",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1793903",
+      "published": "2026-12-20 07:15:15",
+      "isoDate": "2026-12-20T07:15:15Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "【年末セール開始】InvestingProが55％オフ、月額1200円未満で利用可能に",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1793520",
+      "published": "2026-12-20 02:43:30",
+      "isoDate": "2026-12-20T02:43:30Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "パランティア株が最高値に迫る、米金融大手が相次ぎ強気評価",
+      "link": "https://jp.investing.com/news/stock-market-news/article-93CH-1794576",
+      "published": "2026-12-20 01:49:03",
+      "isoDate": "2026-12-20T01:49:03Z"
+    },
     {
       "source": "Investing.com 外為",
       "title": "市場はAI需要を「悲観し過ぎ」、ハイテク株の強気派が見解",
       "link": "https://jp.investing.com/news/stock-market-news/article-1795038",
       "published": "2026-12-20 01:39:21",
       "isoDate": "2026-12-20T01:39:21Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "台湾、AIチップ密輸疑惑で米国ブラックリスト企業を調査へ",
+      "link": "https://jp.investing.com/news/economy-news/article-1794979",
+      "published": "2026-12-19 10:59:33",
+      "isoDate": "2026-12-19T10:59:33Z"
     },
     {
       "source": "Investing.com 外為",
@@ -83,41 +104,20 @@
     },
     {
       "source": "Investing.com 外為",
-      "title": "米利上げに耐える米国株5選、「セキュリティ需要」で18％急伸の注目株も",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1784040",
-      "published": "2026-12-18 06:49:38",
-      "isoDate": "2026-12-18T06:49:38Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "AI株急落の今こそ注目の「バフェット銘柄」、年初来60%高の米鉄鋼株も",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1772971",
-      "published": "2026-12-18 06:19:35",
-      "isoDate": "2026-12-18T06:19:35Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "10年後も持つべき日本の大型株は？ 新NISAの人気13銘柄をAIで分析",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1788655",
-      "published": "2026-12-18 04:06:04",
-      "isoDate": "2026-12-18T04:06:04Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "AI分析で「割安サイン点灯」、最大66%の反発期待の米国株4銘柄",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1791335",
-      "published": "2026-12-18 03:22:42",
-      "isoDate": "2026-12-18T03:22:42Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "米国株「売られすぎ」4銘柄をAIが特定、最大73％反発の見通し",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1788506",
-      "published": "2026-12-18 03:21:04",
-      "isoDate": "2026-12-18T03:21:04Z"
+      "title": "ユーロ週間見通し：弱含みか、日欧政策決定を消化し金利差を意識",
+      "link": "https://jp.investing.com/news/forex-news/article-1794926",
+      "published": "2026-12-19 05:30:04",
+      "isoDate": "2026-12-19T05:30:04Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "ビットコイン、一時700万円割れ　マイクロン決算と23日PCE発表が焦点｜bitbankアナリスト寄稿",
+      "link": "https://coinpost.jp/?p=752710",
+      "published": "Sun, 20 Dec 2026 11:30:57 +0900",
+      "isoDate": "2026-12-20T02:30:57Z"
+    },
     {
       "source": "CoinPost",
       "title": "週刊仮想通貨ニュース（12/18）｜量子対策・半減期後のBTC採掘コスト・国税庁の取引調査のまとめ",
@@ -187,13 +187,6 @@
       "link": "https://coinpost.jp/?p=752776",
       "published": "Fri, 18 Dec 2026 22:00:17 +0900",
       "isoDate": "2026-12-18T13:00:17Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "JCBA、自己保管型ウォレットに民間認証制度を提言　金融庁研究会",
-      "link": "https://coinpost.jp/?p=752806",
-      "published": "Fri, 18 Dec 2026 18:44:26 +0900",
-      "isoDate": "2026-12-18T09:44:26Z"
     }
   ]
 }
