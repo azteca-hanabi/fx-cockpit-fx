@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T19:30:15Z",
-  "last_checked": "2026-12-20T19:30:15Z",
+  "updated": "2026-12-20T23:12:23Z",
+  "last_checked": "2026-12-20T23:12:23Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -27,24 +27,31 @@
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
-      "title": "注目株：2026年12月21日～25日の週間見通し",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1795147",
-      "published": "2026-12-20 15:48:08",
-      "isoDate": "2026-12-20T15:48:08Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "NvidiaのBlackwell GPU価格、さらに48%下落でも収益性維持の可能性：アナリスト",
+      "title": "エヌビディアのAI半導体、レンタル価格「半減」でも採算確保の見通し",
       "link": "https://jp.investing.com/news/technology-news/article-1795141",
-      "published": "2026-12-20 15:34:39",
-      "isoDate": "2026-12-20T15:34:39Z"
+      "published": "2026-12-20 22:34:20",
+      "isoDate": "2026-12-20T22:34:20Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "2027年の米国株「2割高」予想は楽観的すぎるか？ 米金融大手が検証",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1795123",
-      "published": "2026-12-20 14:33:39",
-      "isoDate": "2026-12-20T14:33:39Z"
+      "title": "2027年の「ネット関連有望株」8選、アンソロピックやグーグル、Netflixほか",
+      "link": "https://jp.investing.com/news/analyst-ratings/article-1795160",
+      "published": "2026-12-20 20:57:40",
+      "isoDate": "2026-12-20T20:57:40Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "【今週の米国株】アンソロピック、スペースX、エヌビディアほか7銘柄",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1795147",
+      "published": "2026-12-20 20:47:30",
+      "isoDate": "2026-12-20T20:47:30Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "中国、半導体の重要素材「ガリウム」の対米輸出を3年超ぶりに再開",
+      "link": "https://jp.investing.com/news/economy-news/article-1795093",
+      "published": "2026-12-20 20:39:20",
+      "isoDate": "2026-12-20T20:39:20Z"
     },
     {
       "source": "Investing.com 外為",
@@ -83,13 +90,6 @@
     },
     {
       "source": "Investing.com 外為",
-      "title": "パランティア株が最高値に迫る、米金融大手が相次ぎ強気評価",
-      "link": "https://jp.investing.com/news/stock-market-news/article-93CH-1794576",
-      "published": "2026-12-20 01:49:03",
-      "isoDate": "2026-12-20T01:49:03Z"
-    },
-    {
-      "source": "Investing.com 外為",
       "title": "市場はAI需要を「悲観し過ぎ」、ハイテク株の強気派が見解",
       "link": "https://jp.investing.com/news/stock-market-news/article-1795038",
       "published": "2026-12-20 01:39:21",
@@ -97,6 +97,13 @@
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "セイラー氏、サトシ保有ビットコインの鍵は18年無傷　量子対策の拙速に警鐘",
+      "link": "https://coinpost.jp/?p=752909",
+      "published": "Mon, 21 Dec 2026 07:22:15 +0900",
+      "isoDate": "2026-12-20T22:22:15Z"
+    },
     {
       "source": "CoinPost",
       "title": "ビットコイン、一時700万円割れ　マイクロン決算と23日PCE発表が焦点｜bitbankアナリスト寄稿",
@@ -159,20 +166,6 @@
       "link": "https://coinpost.jp/?p=752834",
       "published": "Sat, 19 Dec 2026 06:20:21 +0900",
       "isoDate": "2026-12-18T21:20:21Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "グラスノード、イーサリアムの34％が量子リスクに露出と集計",
-      "link": "https://coinpost.jp/?p=752794",
-      "published": "Fri, 18 Dec 2026 22:30:09 +0900",
-      "isoDate": "2026-12-18T13:30:09Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ビットコイン長期保有者の売り、実際は見かけの約半分＝ギャラクシー",
-      "link": "https://coinpost.jp/?p=752776",
-      "published": "Fri, 18 Dec 2026 22:00:17 +0900",
-      "isoDate": "2026-12-18T13:00:17Z"
     }
   ]
 }
