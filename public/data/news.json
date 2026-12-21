@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-21T02:29:25Z",
-  "last_checked": "2026-12-21T02:29:25Z",
+  "updated": "2026-12-21T09:33:19Z",
+  "last_checked": "2026-12-21T09:33:19Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
-      "title": "金、米インフレ指標待ちとドル高を見極めながら小幅上昇",
+      "title": "ロシアの液化天然ガス生産量、2026年も横ばい見通し",
+      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1795395",
+      "published": "2026-12-21 07:33:02",
+      "isoDate": "2026-12-21T07:33:02Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "イランのタンカー攻撃で供給不安が高まり、原油相場が上昇を維持",
+      "link": "https://jp.investing.com/news/commodities-news/article-1795275",
+      "published": "2026-12-21 03:10:57",
+      "isoDate": "2026-12-21T03:10:57Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "金価格は小幅上昇、米インフレ指標とドル動向を注視",
       "link": "https://jp.investing.com/news/commodities-news/article-1795212",
       "published": "2026-12-21 00:58:26",
       "isoDate": "2026-12-21T00:58:26Z"
@@ -20,17 +34,59 @@
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
-      "title": "日経平均は573円高でスタート、ソフトバンクGやアドバンテストなどが上昇",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1795205",
-      "published": "2026-12-21 00:30:06",
-      "isoDate": "2026-12-21T00:30:06Z"
+      "title": "米国株「売られすぎ」4銘柄をAIが特定、最大73％反発の見通し",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1788506",
+      "published": "2026-12-21 08:22:27",
+      "isoDate": "2026-12-21T08:22:27Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "エヌビディアのAI半導体、レンタル価格「半減」でも採算確保の見通し",
-      "link": "https://jp.investing.com/news/technology-news/article-1795141",
-      "published": "2026-12-20 22:34:20",
-      "isoDate": "2026-12-20T22:34:20Z"
+      "title": "10年後も持つべき日本の大型株は？ 新NISAの人気13銘柄をAIで分析",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1788655",
+      "published": "2026-12-21 07:48:26",
+      "isoDate": "2026-12-21T07:48:26Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "中国の自動運転WeRide株が急騰、ロボタクシー車両の海外展開強化で",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1795348",
+      "published": "2026-12-21 07:28:55",
+      "isoDate": "2026-12-21T07:28:55Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "三菱重工など防衛関連株が急騰、政府が5年間の防衛費を66兆円規模に拡大で",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1795364",
+      "published": "2026-12-21 07:04:00",
+      "isoDate": "2026-12-21T07:04:00Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "英アクティビスト、ヒロセ電機に2000億円の自社株買い要求",
+      "link": "https://jp.investing.com/news/stock-market-news/article-93CH-1795336",
+      "published": "2026-12-21 06:06:27",
+      "isoDate": "2026-12-21T06:06:27Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "OpenAI、「結婚式」を挙げ「娘」を作り出した実験モデルを停止",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1795190",
+      "published": "2026-12-21 03:37:43",
+      "isoDate": "2026-12-21T03:37:43Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "半導体市場の「隠れた有望株」をAIが発掘、12月に20％超の急騰に",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1793671",
+      "published": "2026-12-21 00:02:07",
+      "isoDate": "2026-12-21T00:02:07Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "米国人の老後資産は「AI関連株に集中し過ぎ」、投資大手が警鐘",
+      "link": "https://jp.investing.com/news/economy-news/article-1795161",
+      "published": "2026-12-20 22:44:43",
+      "isoDate": "2026-12-20T22:44:43Z"
     },
     {
       "source": "Investing.com 外為",
@@ -45,51 +101,23 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1795147",
       "published": "2026-12-20 20:47:30",
       "isoDate": "2026-12-20T20:47:30Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "中国、半導体の重要素材「ガリウム」の対米輸出を3年超ぶりに再開",
-      "link": "https://jp.investing.com/news/economy-news/article-1795093",
-      "published": "2026-12-20 20:39:20",
-      "isoDate": "2026-12-20T20:39:20Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "ビットコインの「4年サイクル」は過去のもの？ 米金融大手シティが分析",
-      "link": "https://jp.investing.com/news/cryptocurrency-news/article-1795082",
-      "published": "2026-12-20 14:23:51",
-      "isoDate": "2026-12-20T14:23:51Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "【今週のAI株】アンソロピックとマイクロソフトに「買い」、アップルにも強気評価",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1795090",
-      "published": "2026-12-20 14:01:16",
-      "isoDate": "2026-12-20T14:01:16Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "株価6倍に急伸の「セキュリティ企業」見抜いたAI投資ツール、今なら55%オフ",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1793903",
-      "published": "2026-12-20 07:15:15",
-      "isoDate": "2026-12-20T07:15:15Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "【年末セール開始】InvestingProが55％オフ、月額1200円未満で利用可能に",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1793520",
-      "published": "2026-12-20 02:43:30",
-      "isoDate": "2026-12-20T02:43:30Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "市場はAI需要を「悲観し過ぎ」、ハイテク株の強気派が見解",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1795038",
-      "published": "2026-12-20 01:39:21",
-      "isoDate": "2026-12-20T01:39:21Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "コールドカード盗難5カ月、盗まれたビットコインの行方　73％が未移動",
+      "link": "https://coinpost.jp/?p=752940",
+      "published": "Mon, 21 Dec 2026 15:00:09 +0900",
+      "isoDate": "2026-12-21T06:00:09Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "マイクロソフトCEO、AI防御に3提言　BTCも揺れた暗号切替に言及",
+      "link": "https://coinpost.jp/?p=752952",
+      "published": "Mon, 21 Dec 2026 14:00:29 +0900",
+      "isoDate": "2026-12-21T05:00:29Z"
+    },
     {
       "source": "CoinPost",
       "title": "メタプラネット、556億円減資の審議持ち越し　定足数届かず",
@@ -159,20 +187,6 @@
       "link": "https://coinpost.jp/?p=752858",
       "published": "Sat, 19 Dec 2026 12:15:54 +0900",
       "isoDate": "2026-12-19T03:15:54Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "米保管企業アンカレッジ、鍵を専用機器内に置いたまま量子対策でビットコイン送金を実証",
-      "link": "https://coinpost.jp/?p=752857",
-      "published": "Sat, 19 Dec 2026 10:30:32 +0900",
-      "isoDate": "2026-12-19T01:30:32Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "Chrome脆弱性5件で仮想通貨盗難の恐れ、セキュリティ企業GoPlusが更新を促す",
-      "link": "https://coinpost.jp/?p=752829",
-      "published": "Sat, 19 Dec 2026 10:00:11 +0900",
-      "isoDate": "2026-12-19T01:00:11Z"
     }
   ]
 }
