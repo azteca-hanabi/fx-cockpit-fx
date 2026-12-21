@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-20T23:12:23Z",
-  "last_checked": "2026-12-20T23:12:23Z",
+  "updated": "2026-12-21T02:29:25Z",
+  "last_checked": "2026-12-21T02:29:25Z",
   "gold_items": [
+    {
+      "source": "Investing.com 商品先物",
+      "title": "金、米インフレ指標待ちとドル高を見極めながら小幅上昇",
+      "link": "https://jp.investing.com/news/commodities-news/article-1795212",
+      "published": "2026-12-21 00:58:26",
+      "isoDate": "2026-12-21T00:58:26Z"
+    },
     {
       "source": "Investing.com 商品先物",
       "title": "ヨーロッパの天然ガス価格、輸入改善の兆しで週間下落へ",
       "link": "https://jp.investing.com/news/commodities-news/article-1794209",
       "published": "2026-12-18 10:32:45",
       "isoDate": "2026-12-18T10:32:45Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "タンカー攻撃急増を受け、ブレント原油が9月以来最大の週間上昇を記録",
-      "link": "https://jp.investing.com/news/commodities-news/article-1793885",
-      "published": "2026-12-18 02:04:41",
-      "isoDate": "2026-12-18T02:04:41Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "ドル急騰でFRB利上げ観測強まり、金は週間で約2%下落",
-      "link": "https://jp.investing.com/news/commodities-news/article-1793874",
-      "published": "2026-12-18 01:39:49",
-      "isoDate": "2026-12-18T01:39:49Z"
     }
   ],
   "usdjpy_items": [
+    {
+      "source": "Investing.com 外為",
+      "title": "日経平均は573円高でスタート、ソフトバンクGやアドバンテストなどが上昇",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1795205",
+      "published": "2026-12-21 00:30:06",
+      "isoDate": "2026-12-21T00:30:06Z"
+    },
     {
       "source": "Investing.com 外為",
       "title": "エヌビディアのAI半導体、レンタル価格「半減」でも採算確保の見通し",
@@ -62,13 +62,6 @@
     },
     {
       "source": "Investing.com 外為",
-      "title": "中国製AIハッキングツールが猛威、世界の金融システムに新たな脅威",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1795101",
-      "published": "2026-12-20 14:08:58",
-      "isoDate": "2026-12-20T14:08:58Z"
-    },
-    {
-      "source": "Investing.com 外為",
       "title": "【今週のAI株】アンソロピックとマイクロソフトに「買い」、アップルにも強気評価",
       "link": "https://jp.investing.com/news/stock-market-news/article-1795090",
       "published": "2026-12-20 14:01:16",
@@ -97,6 +90,41 @@
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "メタプラネット、556億円減資の審議持ち越し　定足数届かず",
+      "link": "https://coinpost.jp/?p=752945",
+      "published": "Mon, 21 Dec 2026 11:09:52 +0900",
+      "isoDate": "2026-12-21T02:09:52Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "公開鍵露出のビットコイン、供給の28％に　12月に156万BTC減＝アナリスト",
+      "link": "https://coinpost.jp/?p=752937",
+      "published": "Mon, 21 Dec 2026 11:00:31 +0900",
+      "isoDate": "2026-12-21T02:00:31Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "オープンAIの楕円曲線論文、ビットコインの鍵には影響せず＝スカイブリッジ創設者",
+      "link": "https://coinpost.jp/?p=752922",
+      "published": "Mon, 21 Dec 2026 10:00:49 +0900",
+      "isoDate": "2026-12-21T01:00:49Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "衛星でビットコインを採掘、米発明家の特許出願が公開",
+      "link": "https://coinpost.jp/?p=752926",
+      "published": "Mon, 21 Dec 2026 09:12:04 +0900",
+      "isoDate": "2026-12-21T00:12:04Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ビットコイン含み損64兆円超、2022年の約2倍に＝報道",
+      "link": "https://coinpost.jp/?p=752916",
+      "published": "Mon, 21 Dec 2026 08:40:14 +0900",
+      "isoDate": "2026-12-20T23:40:14Z"
+    },
     {
       "source": "CoinPost",
       "title": "セイラー氏、サトシ保有ビットコインの鍵は18年無傷　量子対策の拙速に警鐘",
@@ -145,27 +173,6 @@
       "link": "https://coinpost.jp/?p=752829",
       "published": "Sat, 19 Dec 2026 10:00:11 +0900",
       "isoDate": "2026-12-19T01:00:11Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "米当局の暫定措置、外国人投資家のステーキング報酬で源泉徴収を不要に",
-      "link": "https://coinpost.jp/?p=752832",
-      "published": "Sat, 19 Dec 2026 06:55:17 +0900",
-      "isoDate": "2026-12-18T21:55:17Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "日銀が31年ぶり高水準の1.5％に利上げ、ビットコインは4万7000ドル前後で推移",
-      "link": "https://coinpost.jp/?p=752833",
-      "published": "Sat, 19 Dec 2026 06:35:19 +0900",
-      "isoDate": "2026-12-18T21:35:19Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "カナダ投資会社Tony G Corp、購入価格割れでビットコインの半分を売却",
-      "link": "https://coinpost.jp/?p=752834",
-      "published": "Sat, 19 Dec 2026 06:20:21 +0900",
-      "isoDate": "2026-12-18T21:20:21Z"
     }
   ]
 }
