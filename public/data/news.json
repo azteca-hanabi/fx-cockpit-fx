@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T01:59:47Z",
-  "last_checked": "2026-12-22T01:59:47Z",
+  "updated": "2026-12-22T08:44:26Z",
+  "last_checked": "2026-12-22T08:44:26Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -11,7 +11,7 @@
     },
     {
       "source": "Investing.com 商品先物",
-      "title": "金価格、原油高によるインフレ懸念とFRB利上げ観測で下落続く",
+      "title": "ドル高とFED利上げ懸念で金価格が下落",
       "link": "https://jp.investing.com/news/commodities-news/article-1796308",
       "published": "2026-12-22 01:01:58",
       "isoDate": "2026-12-22T01:01:58Z"
@@ -46,6 +46,27 @@
     }
   ],
   "usdjpy_items": [
+    {
+      "source": "Investing.com 外為",
+      "title": "「アンソロピック効果」で急伸期待、大手会計ソフト株に70％超の上昇余地",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1795526",
+      "published": "2026-12-22 06:43:39",
+      "isoDate": "2026-12-22T06:43:39Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "年末ラリーで注目の「割安株4銘柄」をAIが特定、最大57%急伸の可能性",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1795468",
+      "published": "2026-12-22 05:56:52",
+      "isoDate": "2026-12-22T05:56:52Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "日経平均は41円安でスタート、レゾナックやルネサスなどが下落",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1796290",
+      "published": "2026-12-22 00:45:10",
+      "isoDate": "2026-12-22T00:45:10Z"
+    },
     {
       "source": "Investing.com 外為",
       "title": "Netflix株に底打ちの気配、米バロンズ誌が「買い場」と指摘",
@@ -94,30 +115,51 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1788506",
       "published": "2026-12-21 08:22:27",
       "isoDate": "2026-12-21T08:22:27Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "10年後も持つべき日本の大型株は？ 新NISAの人気13銘柄をAIで分析",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1788655",
-      "published": "2026-12-21 07:48:26",
-      "isoDate": "2026-12-21T07:48:26Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "三菱重工など防衛関連株が急騰、政府が5年間の防衛費を66兆円規模に拡大で",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1795364",
-      "published": "2026-12-21 07:04:00",
-      "isoDate": "2026-12-21T07:04:00Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "OpenAI、「結婚式」を挙げ「娘」を作り出した実験モデルを停止",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1795190",
-      "published": "2026-12-21 03:37:43",
-      "isoDate": "2026-12-21T03:37:43Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "パンテラ、仮想通貨は「恐怖のピーク」に近いと分析　一段安の可能性も",
+      "link": "https://coinpost.jp/?p=753159",
+      "published": "Tue, 22 Dec 2026 16:00:36 +0900",
+      "isoDate": "2026-12-22T07:00:36Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "米司法省、仮想通貨投資詐欺に関連する48のウェブドメインを閉鎖",
+      "link": "https://coinpost.jp/?p=753093",
+      "published": "Tue, 22 Dec 2026 15:30:39 +0900",
+      "isoDate": "2026-12-22T06:30:39Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "韓国ビットマックス、保有ビットコイン全量売却へ　USDTに転換",
+      "link": "https://coinpost.jp/?p=753142",
+      "published": "Tue, 22 Dec 2026 15:00:11 +0900",
+      "isoDate": "2026-12-22T06:00:11Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "野村の仮想通貨子会社レーザー・デジタル、取引の大半を停止＝ブルームバーグ",
+      "link": "https://coinpost.jp/?p=753096",
+      "published": "Tue, 22 Dec 2026 13:00:00 +0900",
+      "isoDate": "2026-12-22T04:00:00Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "コインベース、保管ビットコインの9割以上が量子攻撃に耐性　残りも1月19日まで完了予定",
+      "link": "https://coinpost.jp/?p=753033",
+      "published": "Tue, 22 Dec 2026 11:30:21 +0900",
+      "isoDate": "2026-12-22T02:30:21Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "スタークネット、アドレスを変えずに量子対策が可能に",
+      "link": "https://coinpost.jp/?p=753032",
+      "published": "Tue, 22 Dec 2026 11:15:17 +0900",
+      "isoDate": "2026-12-22T02:15:17Z"
+    },
     {
       "source": "CoinPost",
       "title": "リミックスポイント、8000万円で10.74BTC追加購入",
@@ -166,48 +208,6 @@
       "link": "https://coinpost.jp/?p=753010",
       "published": "Tue, 22 Dec 2026 07:35:55 +0900",
       "isoDate": "2026-12-21T22:35:55Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "アダム・バックがサトシのビットコイン移動を予想、売却懸念に賛否",
-      "link": "https://coinpost.jp/?p=753023",
-      "published": "Tue, 22 Dec 2026 06:30:18 +0900",
-      "isoDate": "2026-12-21T21:30:18Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ビットマイン、15億円相当のイーサリアム追加購入　「インフレ率はビットコイン並み」＝リー会長",
-      "link": "https://coinpost.jp/?p=753013",
-      "published": "Tue, 22 Dec 2026 06:10:03 +0900",
-      "isoDate": "2026-12-21T21:10:03Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "メタプラネット傘下スーパープラネットが8BTC追加購入、11週連続買い増し",
-      "link": "https://coinpost.jp/?p=753014",
-      "published": "Tue, 22 Dec 2026 05:55:05 +0900",
-      "isoDate": "2026-12-21T20:55:05Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ストラテジーが1500BTCを追加購入、2位のストライブも買い増し",
-      "link": "https://coinpost.jp/?p=753015",
-      "published": "Tue, 22 Dec 2026 05:45:07 +0900",
-      "isoDate": "2026-12-21T20:45:07Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "米上場の仮想通貨関連株20社、年初来下落率は中央値で約45%＝報道",
-      "link": "https://coinpost.jp/?p=752980",
-      "published": "Mon, 21 Dec 2026 22:00:00 +0900",
-      "isoDate": "2026-12-21T13:00:00Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "コールドカード盗難5カ月、盗まれたビットコインの行方　73％が未移動",
-      "link": "https://coinpost.jp/?p=752940",
-      "published": "Mon, 21 Dec 2026 15:00:09 +0900",
-      "isoDate": "2026-12-21T06:00:09Z"
     }
   ]
 }
