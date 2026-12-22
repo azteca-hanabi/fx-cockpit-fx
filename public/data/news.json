@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-22T16:33:02Z",
-  "last_checked": "2026-12-22T16:33:02Z",
+  "updated": "2026-12-22T21:50:14Z",
+  "last_checked": "2026-12-22T21:50:14Z",
   "gold_items": [
+    {
+      "source": "Investing.com 商品先物",
+      "title": "黒海からの輸出見通し改善でヨーロッパ小麦先物が下落",
+      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1797182",
+      "published": "2026-12-22 18:59:10",
+      "isoDate": "2026-12-22T18:59:10Z"
+    },
     {
       "source": "Investing.com 商品先物",
       "title": "欧州天然ガス価格が上昇、貯蔵水準と中東情勢が焦点",
@@ -18,7 +25,7 @@
     },
     {
       "source": "Investing.com 商品先物",
-      "title": "米インフレ指標発表を前にドル安定、金価格は下落",
+      "title": "金価格、主要米インフレ指標発表前日に3日続落",
       "link": "https://jp.investing.com/news/commodities-news/article-1796308",
       "published": "2026-12-22 01:01:58",
       "isoDate": "2026-12-22T01:01:58Z"
@@ -55,10 +62,10 @@
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
-      "title": "ジェンソン・ファンは「全力投球」——だがNvidiaの株価はすでに天井を打ったのか",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1797039",
-      "published": "2026-12-22 14:35:55",
-      "isoDate": "2026-12-22T14:35:55Z"
+      "title": "イランのドローンにNvidiaチップ、米軍攻撃に使用と報道",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1797277",
+      "published": "2026-12-22 21:25:00",
+      "isoDate": "2026-12-22T21:25:00Z"
     },
     {
       "source": "Investing.com 外為",
@@ -125,6 +132,20 @@
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "ビットコイン価格、年末年始も4万1000ドルから5万1000ドルで推移か＝レポート",
+      "link": "https://coinpost.jp/?p=753201",
+      "published": "Wed, 23 Dec 2026 06:20:34 +0900",
+      "isoDate": "2026-12-22T21:20:34Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "アンソロピックが量子耐性研究でジーキャッシュの暗号技術を評価、ZEC価格が25％急騰",
+      "link": "https://coinpost.jp/?p=753206",
+      "published": "Wed, 23 Dec 2026 05:45:51 +0900",
+      "isoDate": "2026-12-22T20:45:51Z"
+    },
     {
       "source": "CoinPost",
       "title": "ビットコインの資金流出、2020年以降で最大ペース＝グラスノード",
@@ -201,20 +222,6 @@
       "link": "https://coinpost.jp/?p=753036",
       "published": "Tue, 22 Dec 2026 08:15:40 +0900",
       "isoDate": "2026-12-21T23:15:40Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ビットコイン量子対策に新案『ハッシュストーン』、先行案『ウェイストーン』との違いは？",
-      "link": "https://coinpost.jp/?p=753012",
-      "published": "Tue, 22 Dec 2026 08:00:59 +0900",
-      "isoDate": "2026-12-21T23:00:59Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "未更新iPhoneは閲覧だけで感染、仮想通貨窃取の攻撃をカスペルスキーが確認",
-      "link": "https://coinpost.jp/?p=753024",
-      "published": "Tue, 22 Dec 2026 07:45:20 +0900",
-      "isoDate": "2026-12-21T22:45:20Z"
     }
   ]
 }
