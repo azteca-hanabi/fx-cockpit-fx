@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-23T02:00:13Z",
-  "last_checked": "2026-12-23T02:00:13Z",
+  "updated": "2026-12-23T08:41:01Z",
+  "last_checked": "2026-12-23T08:41:01Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
-      "title": "中東攻撃で供給懸念、原油は3%急騰後に横ばい",
+      "title": "ドル高とFRB利上げ観測が重荷、金相場は強弱まちまち",
+      "link": "https://jp.investing.com/news/commodities-news/article-1797599",
+      "published": "2026-12-23 02:15:20",
+      "isoDate": "2026-12-23T02:15:20Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "中東攻撃を受け、原油価格は急騰後に下落",
       "link": "https://jp.investing.com/news/commodities-news/article-1797531",
       "published": "2026-12-23 01:26:13",
       "isoDate": "2026-12-23T01:26:13Z"
@@ -69,10 +76,24 @@
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
-      "title": "AIチップ輸出規制を受けたウォール街の下落後、米株先物は横ばい",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1797467",
-      "published": "2026-12-23 00:28:01",
-      "isoDate": "2026-12-23T00:28:01Z"
+      "title": "NVIDIA株は再び「市場の主役」になれるか？ 株価復活を阻む高い壁",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1797039",
+      "published": "2026-12-23 05:05:46",
+      "isoDate": "2026-12-23T05:05:46Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "米国株に4年ぶりの「サンタクロース・ラリー」復活なるか？ 24日からが正念場",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1796732",
+      "published": "2026-12-23 04:24:09",
+      "isoDate": "2026-12-23T04:24:09Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "年初来33％安のNetflix株は「売られすぎ」、AI分析で約4割の急反発期待",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1796597",
+      "published": "2026-12-23 03:11:41",
+      "isoDate": "2026-12-23T03:11:41Z"
     },
     {
       "source": "Investing.com 外為",
@@ -87,13 +108,6 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1797364",
       "published": "2026-12-22 23:19:48",
       "isoDate": "2026-12-22T23:19:48Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "トランプ大統領、半導体輸出規制法案に懸念を示す",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1797397",
-      "published": "2026-12-22 23:01:42",
-      "isoDate": "2026-12-22T23:01:42Z"
     },
     {
       "source": "Investing.com 外為",
@@ -129,16 +143,51 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1797277",
       "published": "2026-12-22 21:56:47",
       "isoDate": "2026-12-22T21:56:47Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "【論考】AI株の主役はNVIDIAからアンソロピックへ？ 両社の決定的な違い",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1796048",
-      "published": "2026-12-21 23:09:31",
-      "isoDate": "2026-12-21T23:09:31Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "ジーキャッシュ財団ら、旧プール「Sapling」の一時凍結を提案",
+      "link": "https://coinpost.jp/?p=753339",
+      "published": "Wed, 23 Dec 2026 16:00:29 +0900",
+      "isoDate": "2026-12-23T07:00:29Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "トランプ・メディア、バイビットに500BTC送金＝アナリスト",
+      "link": "https://coinpost.jp/?p=753329",
+      "published": "Wed, 23 Dec 2026 15:00:07 +0900",
+      "isoDate": "2026-12-23T06:00:07Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "「失敗許されぬ急務」、米下院超党派が仮想通貨含む金融業界に量子対策の即時着手を要請",
+      "link": "https://coinpost.jp/?p=753204",
+      "published": "Wed, 23 Dec 2026 13:34:45 +0900",
+      "isoDate": "2026-12-23T04:34:45Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "リミックスポイント、6000万円で8.09BTC追加購入",
+      "link": "https://coinpost.jp/?p=753317",
+      "published": "Wed, 23 Dec 2026 12:31:51 +0900",
+      "isoDate": "2026-12-23T03:31:51Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "バイナンスのアイルランド法人、25年に4800億円超の税引き前利益　コインベースの約2倍",
+      "link": "https://coinpost.jp/?p=753300",
+      "published": "Wed, 23 Dec 2026 12:30:55 +0900",
+      "isoDate": "2026-12-23T03:30:55Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "米CFTCセリグ委員長就任1年、無期限先物・予測市場・仮想通貨ルールで取り組み",
+      "link": "https://coinpost.jp/?p=753269",
+      "published": "Wed, 23 Dec 2026 11:45:35 +0900",
+      "isoDate": "2026-12-23T02:45:35Z"
+    },
     {
       "source": "CoinPost",
       "title": "ビットコイン、5万ドル回復なるか　クリスマスに約94億ドルのオプション満期｜仮想NISHI",
@@ -180,48 +229,6 @@
       "link": "https://coinpost.jp/?p=753206",
       "published": "Wed, 23 Dec 2026 05:45:51 +0900",
       "isoDate": "2026-12-22T20:45:51Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ビットコインの資金流出、2020年以降で最大ペース＝グラスノード",
-      "link": "https://coinpost.jp/?p=753180",
-      "published": "Tue, 22 Dec 2026 22:30:12 +0900",
-      "isoDate": "2026-12-22T13:30:12Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "パンテラ、仮想通貨相場が「恐怖のピーク」に近いと分析　一段安の可能性も",
-      "link": "https://coinpost.jp/?p=753159",
-      "published": "Tue, 22 Dec 2026 16:00:36 +0900",
-      "isoDate": "2026-12-22T07:00:36Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "米司法省、仮想通貨投資詐欺に関連する48のウェブドメインを閉鎖",
-      "link": "https://coinpost.jp/?p=753093",
-      "published": "Tue, 22 Dec 2026 15:30:39 +0900",
-      "isoDate": "2026-12-22T06:30:39Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "韓国ビットマックス、保有ビットコイン全量売却へ　USDTに転換",
-      "link": "https://coinpost.jp/?p=753142",
-      "published": "Tue, 22 Dec 2026 15:00:11 +0900",
-      "isoDate": "2026-12-22T06:00:11Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "野村の仮想通貨子会社レーザー・デジタル、取引の大半を停止＝ブルームバーグ",
-      "link": "https://coinpost.jp/?p=753096",
-      "published": "Tue, 22 Dec 2026 13:00:00 +0900",
-      "isoDate": "2026-12-22T04:00:00Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "コインベース、保管ビットコインの9割以上が量子攻撃に耐性　残りも1月19日まで完了予定",
-      "link": "https://coinpost.jp/?p=753033",
-      "published": "Tue, 22 Dec 2026 11:30:21 +0900",
-      "isoDate": "2026-12-22T02:30:21Z"
     }
   ]
 }
