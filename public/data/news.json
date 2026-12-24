@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-24T08:31:04Z",
-  "last_checked": "2026-12-24T08:31:04Z",
+  "updated": "2026-12-24T16:13:40Z",
+  "last_checked": "2026-12-24T16:13:40Z",
   "gold_items": [
+    {
+      "source": "Investing.com 商品先物",
+      "title": "ロシアが穀物輸出関税免除を延長、ユーロネクスト小麦先物が小幅上昇",
+      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1798709",
+      "published": "2026-12-24 13:39:14",
+      "isoDate": "2026-12-24T13:39:14Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "トランプ大統領のイラン発言受け、欧州天然ガス価格が4カ月ぶり安値に",
+      "link": "https://jp.investing.com/news/commodities-news/article-1798623",
+      "published": "2026-12-24 09:38:03",
+      "isoDate": "2026-12-24T09:38:03Z"
+    },
     {
       "source": "Investing.com 商品先物",
       "title": "ドル安を背景に金価格が上昇、米インフレ見通しを投資家が注視",
@@ -11,7 +25,7 @@
     },
     {
       "source": "Investing.com 商品先物",
-      "title": "中東リスクと供給の底堅さを見極め、原油価格が下落続く",
+      "title": "ホルムズ海峡の原油輸送が堅調、石油価格は続落",
       "link": "https://jp.investing.com/news/commodities-news/article-1798464",
       "published": "2026-12-24 02:02:24",
       "isoDate": "2026-12-24T02:02:24Z"
@@ -57,36 +71,29 @@
       "link": "https://jp.investing.com/news/commodities-news/article-1796769",
       "published": "2026-12-22 12:09:20",
       "isoDate": "2026-12-22T12:09:20Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "中東タンカー攻撃でブレント原油が5日続伸、トランプ・アイゼンコット会談に注目",
-      "link": "https://jp.investing.com/news/commodities-news/article-1796331",
-      "published": "2026-12-22 01:36:11",
-      "isoDate": "2026-12-22T01:36:11Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "金価格、主要米インフレ指標発表前日に3日続落",
-      "link": "https://jp.investing.com/news/commodities-news/article-1796308",
-      "published": "2026-12-22 01:01:58",
-      "isoDate": "2026-12-22T01:01:58Z"
     }
   ],
   "usdjpy_items": [
+    {
+      "source": "Investing.com 外為",
+      "title": "Nvidiaのかつての顧客メガスピード、シンガポールで起訴へ",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1798705",
+      "published": "2026-12-24 13:33:10",
+      "isoDate": "2026-12-24T13:33:10Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "2027年の新NISA「年初一括投資」、アップルとグーグル株のどちらが買いか？",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1798625",
+      "published": "2026-12-24 09:47:29",
+      "isoDate": "2026-12-24T09:47:29Z"
+    },
     {
       "source": "Investing.com 外為",
       "title": "「耐量子暗号」で上昇期待のハイテク株、12月に20％高の半導体企業も",
       "link": "https://jp.investing.com/news/stock-market-news/article-1797910",
       "published": "2026-12-24 05:20:39",
       "isoDate": "2026-12-24T05:20:39Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "日産株が13%急騰、ホンダとの合併協議再開とトヨタとの提携報道を受け",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1798548",
-      "published": "2026-12-24 05:10:36",
-      "isoDate": "2026-12-24T05:10:36Z"
     },
     {
       "source": "Investing.com 外為",
@@ -132,13 +139,6 @@
     },
     {
       "source": "Investing.com 外為",
-      "title": "中国の「報復」警戒でレアアース関連株が急騰、日本の大手も一時12%高",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1797671",
-      "published": "2026-12-23 08:32:19",
-      "isoDate": "2026-12-23T08:32:19Z"
-    },
-    {
-      "source": "Investing.com 外為",
       "title": "年初来33％安のNetflix株は「売られすぎ」、AI分析で約4割の急反発期待",
       "link": "https://jp.investing.com/news/stock-market-news/article-1796597",
       "published": "2026-12-23 03:11:41",
@@ -146,6 +146,13 @@
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "ロシア最大手銀スベルバンク、アプリでビットコインとイーサリアムの売買開始",
+      "link": "https://coinpost.jp/?p=753602",
+      "published": "Thu, 24 Dec 2026 23:00:26 +0900",
+      "isoDate": "2026-12-24T14:00:26Z"
+    },
     {
       "source": "CoinPost",
       "title": "証券規制の国際機関IOSCO、量子対策の加速を市場に要請",
@@ -208,34 +215,6 @@
       "link": "https://coinpost.jp/?p=753472",
       "published": "Thu, 24 Dec 2026 10:30:24 +0900",
       "isoDate": "2026-12-24T01:30:24Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "コインベースCEO、量子・暗号不安「差し迫った脅威はない」　対策は急ぐ",
-      "link": "https://coinpost.jp/?p=753459",
-      "published": "Thu, 24 Dec 2026 10:00:36 +0900",
-      "isoDate": "2026-12-24T01:00:36Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ビットコイン量子対策の主要2案、現行署名の扱いで対立＝クリプトクアント",
-      "link": "https://coinpost.jp/?p=753439",
-      "published": "Thu, 24 Dec 2026 09:20:49 +0900",
-      "isoDate": "2026-12-24T00:20:49Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "USDTなど80銘柄のERC-20トークンの管理者鍵に量子リスク、プロジェクト・イレブンが分析ツール発表",
-      "link": "https://coinpost.jp/?p=753442",
-      "published": "Thu, 24 Dec 2026 08:45:38 +0900",
-      "isoDate": "2026-12-23T23:45:38Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ビットコインの量子対策、分散型ゆえ他の主要銘柄にやや後れ＝モルガン・スタンレー",
-      "link": "https://coinpost.jp/?p=753423",
-      "published": "Thu, 24 Dec 2026 07:50:34 +0900",
-      "isoDate": "2026-12-23T22:50:34Z"
     }
   ]
 }
