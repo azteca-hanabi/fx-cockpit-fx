@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T16:21:55Z",
-  "last_checked": "2026-12-25T16:21:55Z",
+  "updated": "2026-12-25T21:28:18Z",
+  "last_checked": "2026-12-25T21:28:18Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -57,13 +57,6 @@
       "link": "https://jp.investing.com/news/commodities-news/article-1797531",
       "published": "2026-12-23 01:26:13",
       "isoDate": "2026-12-23T01:26:13Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "黒海からの輸出見通し改善でヨーロッパ小麦先物が下落",
-      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1797182",
-      "published": "2026-12-22 18:59:10",
-      "isoDate": "2026-12-22T18:59:10Z"
     }
   ],
   "usdjpy_items": [
@@ -141,6 +134,20 @@
   "btc_items": [
     {
       "source": "CoinPost",
+      "title": "政府、暗号資産ETFをNISA成長投資枠から除外する税制改正大綱を閣議決定",
+      "link": "https://coinpost.jp/?p=753902",
+      "published": "Sat, 26 Dec 2026 06:15:40 +0900",
+      "isoDate": "2026-12-25T21:15:40Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "高市首相、優先度の高い政府システムに2031年までの量子コンピュータ対策を指示",
+      "link": "https://coinpost.jp/?p=753897",
+      "published": "Sat, 26 Dec 2026 05:55:19 +0900",
+      "isoDate": "2026-12-25T20:55:19Z"
+    },
+    {
+      "source": "CoinPost",
       "title": "ビットコイン、市場全体の含み損が21日連続＝アナリスト",
       "link": "https://coinpost.jp/?p=753877",
       "published": "Fri, 25 Dec 2026 22:30:17 +0900",
@@ -215,13 +222,6 @@
       "link": "https://coinpost.jp/?p=753657",
       "published": "Fri, 25 Dec 2026 11:30:55 +0900",
       "isoDate": "2026-12-25T02:30:55Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "仮想通貨スワップ「バターネットワーク」に攻撃、推計5億円超が流出",
-      "link": "https://coinpost.jp/?p=753678",
-      "published": "Fri, 25 Dec 2026 10:00:08 +0900",
-      "isoDate": "2026-12-25T01:00:08Z"
     }
   ]
 }
