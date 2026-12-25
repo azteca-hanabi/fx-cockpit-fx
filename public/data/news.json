@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T01:37:21Z",
-  "last_checked": "2026-12-25T01:37:21Z",
+  "updated": "2026-12-25T08:46:15Z",
+  "last_checked": "2026-12-25T08:46:15Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -76,38 +76,59 @@
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
+      "title": "8カ月で「株価1.6倍」の米ヘルスケア株、AIが見抜いた実力",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1797758",
+      "published": "2026-12-25 08:14:05",
+      "isoDate": "2026-12-25T08:14:05Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "「アンソロピック効果」で急伸期待、大手会計ソフト株に70％超の上昇余地",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1795526",
+      "published": "2026-12-25 08:07:29",
+      "isoDate": "2026-12-25T08:07:29Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "AI株急落の今こそ注目の「バフェット銘柄」、年初来60%高の米鉄鋼株も",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1772971",
+      "published": "2026-12-25 07:47:01",
+      "isoDate": "2026-12-25T07:47:01Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "日本人が知らない米国の中小型株、AIの推奨後に株価「2倍超」の銘柄も",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1785717",
+      "published": "2026-12-25 05:23:41",
+      "isoDate": "2026-12-25T05:23:41Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "ソフトバンクG、資金調達懸念でデータセンター子会社のIPOを保留に",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1798948",
+      "published": "2026-12-25 04:49:50",
+      "isoDate": "2026-12-25T04:49:50Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "2027年の新NISAで買うべき「日本株」は?　人気13銘柄をAIで徹底比較",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1788655",
+      "published": "2026-12-25 02:38:00",
+      "isoDate": "2026-12-25T02:38:00Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "スマホ向け半導体で注目の米ハイテク株、AI分析で「40％超の上昇余地」",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1798613",
+      "published": "2026-12-25 01:12:13",
+      "isoDate": "2026-12-25T01:12:13Z"
+    },
+    {
+      "source": "Investing.com 外為",
       "title": "2027年の最有力「半導体インフラ株」3銘柄、ドイツ銀行が選定",
       "link": "https://jp.investing.com/news/stock-market-news/article-1798641",
       "published": "2026-12-25 00:09:59",
       "isoDate": "2026-12-25T00:09:59Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "人型ロボット開発の米アジリティ株が23%急騰、2027年の本格普及に期待",
-      "link": "https://jp.investing.com/news/stock-market-news/article-93CH-1798762",
-      "published": "2026-12-24 22:24:14",
-      "isoDate": "2026-12-24T22:24:14Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "「2兆ドル企業」に躍進のアンソロピック、株価はIPOからほぼ2倍に",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1798784",
-      "published": "2026-12-24 21:14:18",
-      "isoDate": "2026-12-24T21:14:18Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "スペースX株に40%の上昇余地、米投資大手がロケット完全回収を絶賛",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1798597",
-      "published": "2026-12-24 20:56:11",
-      "isoDate": "2026-12-24T20:56:11Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "米国株が続伸、「サンタクロース・ラリー」が好発進、米中貿易休戦延長を好感",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1798441",
-      "published": "2026-12-24 20:43:20",
-      "isoDate": "2026-12-24T20:43:20Z"
     },
     {
       "source": "Investing.com 外為",
@@ -122,30 +143,44 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1798625",
       "published": "2026-12-24 09:47:29",
       "isoDate": "2026-12-24T09:47:29Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "「耐量子暗号」で上昇期待のハイテク株、12月に20％高の半導体企業も",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1797910",
-      "published": "2026-12-24 05:20:39",
-      "isoDate": "2026-12-24T05:20:39Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "スペースX株が一時6%急騰、40兆円規模のNVIDIA製半導体購入報道で",
-      "link": "https://jp.investing.com/news/stock-market-news/article-93CH-1798087",
-      "published": "2026-12-24 02:23:31",
-      "isoDate": "2026-12-24T02:23:31Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "8カ月で「株価1.6倍」の米ヘルスケア株、AIが見抜いた実力",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1797758",
-      "published": "2026-12-23 09:07:20",
-      "isoDate": "2026-12-23T09:07:20Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "JBA、暗号資産の源泉分離課税の選択制や法人税見直しなどを要望",
+      "link": "https://coinpost.jp/?p=753851",
+      "published": "Fri, 25 Dec 2026 17:13:20 +0900",
+      "isoDate": "2026-12-25T08:13:20Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "証拠金利子の非課税特例、暗号資産デリバティブも対象へ　金融庁説明",
+      "link": "https://coinpost.jp/?p=753790",
+      "published": "Fri, 25 Dec 2026 15:19:04 +0900",
+      "isoDate": "2026-12-25T06:19:04Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "中国、仮想通貨マイニング規制の対象を明確化へ　機器製造や修理も",
+      "link": "https://coinpost.jp/?p=753778",
+      "published": "Fri, 25 Dec 2026 15:00:16 +0900",
+      "isoDate": "2026-12-25T06:00:16Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "金融庁、補正予算案でサイバー対策に21.9億円　全体の6割",
+      "link": "https://coinpost.jp/?p=753782",
+      "published": "Fri, 25 Dec 2026 14:55:00 +0900",
+      "isoDate": "2026-12-25T05:55:00Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "アルゴランド、耐量子署名方式を1種類から5種類に拡充へ",
+      "link": "https://coinpost.jp/?p=753657",
+      "published": "Fri, 25 Dec 2026 11:30:55 +0900",
+      "isoDate": "2026-12-25T02:30:55Z"
+    },
     {
       "source": "CoinPost",
       "title": "仮想通貨スワップ「バターネットワーク」に攻撃、推計5億円超が流出",
@@ -194,34 +229,6 @@
       "link": "https://coinpost.jp/?p=753641",
       "published": "Fri, 25 Dec 2026 06:20:44 +0900",
       "isoDate": "2026-12-24T21:20:44Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "XRPやソラナの現物ETFは2026年も流入超、ビットコインは1.2億兆円流出",
-      "link": "https://coinpost.jp/?p=753642",
-      "published": "Fri, 25 Dec 2026 06:00:46 +0900",
-      "isoDate": "2026-12-24T21:00:46Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "21shares、HYPE2倍レバレッジ型など仮想通貨ETF6本を1月に提供終了へ",
-      "link": "https://coinpost.jp/?p=753632",
-      "published": "Fri, 25 Dec 2026 04:00:13 +0900",
-      "isoDate": "2026-12-24T19:00:13Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ロシア最大手銀スベルバンク、アプリでビットコインとイーサリアムの売買開始",
-      "link": "https://coinpost.jp/?p=753602",
-      "published": "Thu, 24 Dec 2026 23:00:26 +0900",
-      "isoDate": "2026-12-24T14:00:26Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "証券規制の国際機関IOSCO、量子対策の加速を市場に要請",
-      "link": "https://coinpost.jp/?p=753535",
-      "published": "Thu, 24 Dec 2026 16:00:24 +0900",
-      "isoDate": "2026-12-24T07:00:24Z"
     }
   ]
 }
