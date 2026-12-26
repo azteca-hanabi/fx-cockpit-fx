@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T08:24:02Z",
-  "last_checked": "2026-12-26T08:24:02Z",
+  "updated": "2026-12-26T15:08:38Z",
+  "last_checked": "2026-12-26T15:08:38Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -36,16 +36,16 @@
       "link": "https://jp.investing.com/news/commodities-news/article-93CH-1798095",
       "published": "2026-12-23 16:06:36",
       "isoDate": "2026-12-23T16:06:36Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "トランプ大統領のイラン発言で欧州天然ガス価格が下落、貯蔵水準にも注目",
-      "link": "https://jp.investing.com/news/commodities-news/article-1797870",
-      "published": "2026-12-23 11:57:32",
-      "isoDate": "2026-12-23T11:57:32Z"
     }
   ],
   "usdjpy_items": [
+    {
+      "source": "Investing.com 外為",
+      "title": "2027年は「米国株安・円高」に要注意、投資家はどう備えるべきか？",
+      "link": "https://jp.investing.com/news/forex-news/article-1788432",
+      "published": "2026-12-26 08:12:35",
+      "isoDate": "2026-12-26T08:12:35Z"
+    },
     {
       "source": "Investing.com 外為",
       "title": "2027年の新NISAで検討したい「日本の大型株」、AIで5銘柄を厳選",
@@ -90,17 +90,10 @@
     },
     {
       "source": "Investing.com 外為",
-      "title": "「アンソロピック効果」で急伸期待、大手会計ソフト株に70％超の上昇余地",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1795526",
-      "published": "2026-12-25 08:07:29",
-      "isoDate": "2026-12-25T08:07:29Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "10年後を見据えた米国株投資、AIで選ぶ「変化に負けない大型株」5銘柄",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1782408",
-      "published": "2026-12-25 08:05:21",
-      "isoDate": "2026-12-25T08:05:21Z"
+      "title": "7カ月で株価5倍、北欧発「量子セキュリティ」関連企業、AIが見抜いた実力",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1779849",
+      "published": "2026-12-25 08:01:36",
+      "isoDate": "2026-12-25T08:01:36Z"
     },
     {
       "source": "Investing.com 外為",
@@ -111,10 +104,10 @@
     },
     {
       "source": "Investing.com 外為",
-      "title": "年末年始セール中、12月のAI推奨銘柄が今なら55％オフ",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1774389",
-      "published": "2026-12-25 07:56:17",
-      "isoDate": "2026-12-25T07:56:17Z"
+      "title": "AI株急落の今こそ注目の「バフェット銘柄」、年初来60%高の米鉄鋼株も",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1772971",
+      "published": "2026-12-25 07:47:01",
+      "isoDate": "2026-12-25T07:47:01Z"
     }
   ],
   "btc_items": [
