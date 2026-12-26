@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T01:37:08Z",
-  "last_checked": "2026-12-26T01:37:08Z",
+  "updated": "2026-12-26T08:24:02Z",
+  "last_checked": "2026-12-26T08:24:02Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -43,16 +43,30 @@
       "link": "https://jp.investing.com/news/commodities-news/article-1797870",
       "published": "2026-12-23 11:57:32",
       "isoDate": "2026-12-23T11:57:32Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "米11月インフレが予想上回り、金価格が乱高下",
-      "link": "https://jp.investing.com/news/commodities-news/article-1797599",
-      "published": "2026-12-23 02:15:20",
-      "isoDate": "2026-12-23T02:15:20Z"
     }
   ],
   "usdjpy_items": [
+    {
+      "source": "Investing.com 外為",
+      "title": "2027年の新NISAで検討したい「日本の大型株」、AIで5銘柄を厳選",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1772005",
+      "published": "2026-12-26 05:00:14",
+      "isoDate": "2026-12-26T05:00:14Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "新興市場見通し：強もみ合いか、年末年始は需給主導相場へ",
+      "link": "https://jp.investing.com/news/forex-news/article-1799061",
+      "published": "2026-12-26 05:00:04",
+      "isoDate": "2026-12-26T05:00:04Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "AI分析で「割安サイン点灯」、最大66%の反発期待の米国株4銘柄",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1791335",
+      "published": "2026-12-26 00:45:31",
+      "isoDate": "2026-12-26T00:45:31Z"
+    },
     {
       "source": "Investing.com 外為",
       "title": "8カ月で「株価1.6倍」の米ヘルスケア株、AIが見抜いた実力",
@@ -101,30 +115,23 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1774389",
       "published": "2026-12-25 07:56:17",
       "isoDate": "2026-12-25T07:56:17Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "ソフトバンクG、資金調達懸念でデータセンター子会社のIPOを保留に",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1798948",
-      "published": "2026-12-25 04:49:50",
-      "isoDate": "2026-12-25T04:49:50Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "2027年の新NISAで買うべき「日本株」は?　人気13銘柄をAIで徹底比較",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1788655",
-      "published": "2026-12-25 02:38:00",
-      "isoDate": "2026-12-25T02:38:00Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "スマホ向け半導体で注目の米ハイテク株、AI分析で「40％超の上昇余地」",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1798613",
-      "published": "2026-12-25 01:12:13",
-      "isoDate": "2026-12-25T01:12:13Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "将来の量子攻撃リスクがあるビットコイン、27％が289アドレスに集中",
+      "link": "https://coinpost.jp/?p=753923",
+      "published": "Sat, 26 Dec 2026 16:00:31 +0900",
+      "isoDate": "2026-12-26T07:00:31Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "仮想通貨上位100銘柄、1年で上昇は12銘柄のみ　淘汰進む＝レポート",
+      "link": "https://coinpost.jp/?p=753914",
+      "published": "Sat, 26 Dec 2026 11:25:35 +0900",
+      "isoDate": "2026-12-26T02:25:35Z"
+    },
     {
       "source": "CoinPost",
       "title": "ビットコイン採掘企業のAIデータセンター、原発約1.5基分の規模が収益化＝2026年12月時点",
@@ -201,20 +208,6 @@
       "link": "https://coinpost.jp/?p=753790",
       "published": "Fri, 25 Dec 2026 15:19:04 +0900",
       "isoDate": "2026-12-25T06:19:04Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "中国、仮想通貨マイニング規制の対象を明確化へ　機器製造や修理も",
-      "link": "https://coinpost.jp/?p=753778",
-      "published": "Fri, 25 Dec 2026 15:00:16 +0900",
-      "isoDate": "2026-12-25T06:00:16Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "金融庁、補正予算案でサイバー対策に21.9億円　全体の6割",
-      "link": "https://coinpost.jp/?p=753782",
-      "published": "Fri, 25 Dec 2026 14:55:00 +0900",
-      "isoDate": "2026-12-25T05:55:00Z"
     }
   ]
 }
