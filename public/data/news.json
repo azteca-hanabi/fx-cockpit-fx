@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-26T15:08:38Z",
-  "last_checked": "2026-12-26T15:08:38Z",
+  "updated": "2026-12-26T19:36:37Z",
+  "last_checked": "2026-12-26T19:36:37Z",
   "gold_items": [
+    {
+      "source": "Investing.com 商品先物",
+      "title": "ロシア産LNGタンカー、EU禁輸前に欧州港へ急ぐ",
+      "link": "https://jp.investing.com/news/commodities-news/article-1799086",
+      "published": "2026-12-26 16:04:27",
+      "isoDate": "2026-12-26T16:04:27Z"
+    },
     {
       "source": "Investing.com 商品先物",
       "title": "ロシアが穀物輸出関税免除を延長、ユーロネクスト小麦先物が小幅上昇",
@@ -29,13 +36,6 @@
       "link": "https://jp.investing.com/news/commodities-news/article-1798464",
       "published": "2026-12-24 02:02:24",
       "isoDate": "2026-12-24T02:02:24Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "米国の原油・燃料在庫、EIA週次データで増加",
-      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1798095",
-      "published": "2026-12-23 16:06:36",
-      "isoDate": "2026-12-23T16:06:36Z"
     }
   ],
   "usdjpy_items": [
