@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T09:57:20Z",
-  "last_checked": "2026-12-27T09:57:20Z",
+  "updated": "2026-12-27T16:53:04Z",
+  "last_checked": "2026-12-27T16:53:04Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -8,16 +8,16 @@
       "link": "https://jp.investing.com/news/commodities-news/article-1799086",
       "published": "2026-12-26 16:04:27",
       "isoDate": "2026-12-26T16:04:27Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "ロシアが穀物輸出関税免除を延長、ユーロネクスト小麦先物が小幅上昇",
-      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1798709",
-      "published": "2026-12-24 13:39:14",
-      "isoDate": "2026-12-24T13:39:14Z"
     }
   ],
   "usdjpy_items": [
+    {
+      "source": "Investing.com 外為",
+      "title": "バンク・オブ・アメリカが2027年に向けた米国生活必需品セクターのトップ銘柄を選定",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1799114",
+      "published": "2026-12-27 16:26:26",
+      "isoDate": "2026-12-27T16:26:26Z"
+    },
     {
       "source": "Investing.com 外為",
       "title": "強気シナリオで株価1.7倍も、2027年狙い目の米「割安ハイテク株」5選",
@@ -27,10 +27,24 @@
     },
     {
       "source": "Investing.com 外為",
-      "title": "ビットコイン、金利見通しと流動性懸念で4万9000ドル近辺で推移",
+      "title": "ビットコイン、5万ドル付近で小幅上昇も市場心理は低迷",
       "link": "https://jp.investing.com/news/cryptocurrency-news/article-1799099",
       "published": "2026-12-27 03:42:15",
       "isoDate": "2026-12-27T03:42:15Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "【年末セール開始】InvestingProが55％オフ、月額1200円未満で利用可能に",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1793520",
+      "published": "2026-12-27 03:05:09",
+      "isoDate": "2026-12-27T03:05:09Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "年初来33％安のNetflix株は「売られすぎ」、AI分析で約4割の急反発期待",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1796597",
+      "published": "2026-12-27 02:58:15",
+      "isoDate": "2026-12-27T02:58:15Z"
     },
     {
       "source": "Investing.com 外為",
@@ -38,13 +52,6 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1795526",
       "published": "2026-12-27 02:46:25",
       "isoDate": "2026-12-27T02:46:25Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "SKハイニックス、次世代HBM4Eチップの量産を開始",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1799095",
-      "published": "2026-12-27 00:25:33",
-      "isoDate": "2026-12-27T00:25:33Z"
     },
     {
       "source": "Investing.com 外為",
@@ -69,24 +76,10 @@
     },
     {
       "source": "Investing.com 外為",
-      "title": "2027年は「米国株安・円高」に要注意、投資家はどう備えるべきか？",
-      "link": "https://jp.investing.com/news/forex-news/article-1788432",
-      "published": "2026-12-26 08:12:35",
-      "isoDate": "2026-12-26T08:12:35Z"
-    },
-    {
-      "source": "Investing.com 外為",
       "title": "新興市場見通し：強もみ合いか、年末年始は需給主導相場へ",
       "link": "https://jp.investing.com/news/forex-news/article-1799061",
       "published": "2026-12-26 05:00:04",
       "isoDate": "2026-12-26T05:00:04Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "米国株式市場見通し：年明け以降のAI関連回帰の有無が焦点、CESが注目イベント",
-      "link": "https://jp.investing.com/news/forex-news/article-1799060",
-      "published": "2026-12-26 05:00:03",
-      "isoDate": "2026-12-26T05:00:03Z"
     }
   ],
   "btc_items": [
