@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T09:32:02Z",
-  "last_checked": "2026-12-28T09:32:02Z",
+  "updated": "2026-12-28T20:40:37Z",
+  "last_checked": "2026-12-28T20:40:37Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -27,10 +27,45 @@
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
+      "title": "米キューバ攻撃の狙いは？ 今後の「3つのシナリオ」と株式市場への影響",
+      "link": "https://jp.investing.com/news/economy-news/article-1799388",
+      "published": "2026-12-28 16:45:51",
+      "isoDate": "2026-12-28T16:45:51Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "メモリ株が急落、米国防総省が中国CXMTを軍事企業リストから削除",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1799527",
+      "published": "2026-12-28 14:11:08",
+      "isoDate": "2026-12-28T14:11:08Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "キューバへの軍事攻撃とAIチップ規制が重なり、米国株が下落",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1799433",
+      "published": "2026-12-28 12:27:29",
+      "isoDate": "2026-12-28T12:27:29Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "混迷のハイテク株市場の「勝ち組」は？ AIが見抜いた有望株と売り時",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1780883",
+      "published": "2026-12-28 08:32:20",
+      "isoDate": "2026-12-28T08:32:20Z"
+    },
+    {
+      "source": "Investing.com 外為",
       "title": "2027年に「買い」の米航空株3銘柄、ゴールドマン選定",
       "link": "https://jp.investing.com/news/stock-market-news/article-1794020",
       "published": "2026-12-28 08:29:53",
       "isoDate": "2026-12-28T08:29:53Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "米国人の老後資産は「AI関連株に集中し過ぎ」、投資大手が警鐘",
+      "link": "https://jp.investing.com/news/economy-news/article-1795161",
+      "published": "2026-12-28 08:28:17",
+      "isoDate": "2026-12-28T08:28:17Z"
     },
     {
       "source": "Investing.com 外為",
@@ -48,27 +83,6 @@
     },
     {
       "source": "Investing.com 外為",
-      "title": "後場の日経平均は248円安でスタート、アドバンテストやJフロントなどが下落",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1799219",
-      "published": "2026-12-28 04:00:14",
-      "isoDate": "2026-12-28T04:00:14Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "株価6倍に急伸の「セキュリティ企業」見抜いたAI投資ツール、今なら55%オフ",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1793903",
-      "published": "2026-12-27 23:51:20",
-      "isoDate": "2026-12-27T23:51:20Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "年末ラリーで注目の「割安株4銘柄」をAIが特定、最大57%急伸の可能性",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1795468",
-      "published": "2026-12-27 23:49:40",
-      "isoDate": "2026-12-27T23:49:40Z"
-    },
-    {
-      "source": "Investing.com 外為",
       "title": "P&Gやコカ・コーラなど、2027年に注目すべき米「生活必需品株」11銘柄",
       "link": "https://jp.investing.com/news/stock-market-news/article-1799114",
       "published": "2026-12-27 21:54:25",
@@ -76,24 +90,10 @@
     },
     {
       "source": "Investing.com 外為",
-      "title": "米国の「少子高齢化」が追い風となる5分野、バンク・オブ・アメリカが選定",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1799117",
-      "published": "2026-12-27 21:39:22",
-      "isoDate": "2026-12-27T21:39:22Z"
-    },
-    {
-      "source": "Investing.com 外為",
       "title": "新NISAで狙いたい「割安ハイテク株」5選、ウーバーは強気シナリオで株価1.7倍に",
       "link": "https://jp.investing.com/news/stock-market-news/article-1799102",
       "published": "2026-12-27 05:42:51",
       "isoDate": "2026-12-27T05:42:51Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "年初来33％安のNetflix株は「売られすぎ」、AI分析で約4割の急反発期待",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1796597",
-      "published": "2026-12-27 02:58:15",
-      "isoDate": "2026-12-27T02:58:15Z"
     }
   ],
   "btc_items": [
