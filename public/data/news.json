@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-27T21:18:09Z",
-  "last_checked": "2026-12-27T21:18:09Z",
+  "updated": "2026-12-28T01:31:05Z",
+  "last_checked": "2026-12-28T01:31:05Z",
   "gold_items": [
+    {
+      "source": "Investing.com 商品先物",
+      "title": "イランが交渉拒否、ホルムズ海峡攻撃続くなか原油が90ドル割れ",
+      "link": "https://jp.investing.com/news/commodities-news/article-1799173",
+      "published": "2026-12-28 01:10:53",
+      "isoDate": "2026-12-28T01:10:53Z"
+    },
     {
       "source": "Investing.com 商品先物",
       "title": "ロシア産LNGタンカー、EU禁輸前に欧州港へ急ぐ",
@@ -13,31 +20,59 @@
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
-      "title": "バンク・オブ・アメリカが2027年に向けた米国生活必需品セクターのトップ銘柄を選定",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1799114",
-      "published": "2026-12-27 16:26:26",
-      "isoDate": "2026-12-27T16:26:26Z"
+      "title": "株価6倍に急伸の「セキュリティ企業」見抜いたAI投資ツール、今なら55%オフ",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1793903",
+      "published": "2026-12-27 23:51:20",
+      "isoDate": "2026-12-27T23:51:20Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "強気シナリオで株価1.7倍も、2027年狙い目の米「割安ハイテク株」5選",
+      "title": "年末ラリーで注目の「割安株4銘柄」をAIが特定、最大57%急伸の可能性",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1795468",
+      "published": "2026-12-27 23:49:40",
+      "isoDate": "2026-12-27T23:49:40Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "トランプ大統領が対中AI半導体輸出規制法案を署名なしで成立させ、米株先物が下落",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1799146",
+      "published": "2026-12-27 23:42:02",
+      "isoDate": "2026-12-27T23:42:02Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "トランプ氏、対中半導体輸出規制法案に「署名しない」、成立は容認",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1799121",
+      "published": "2026-12-27 22:37:44",
+      "isoDate": "2026-12-27T22:37:44Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "P&Gやコカ・コーラなど、2027年に注目すべき米「生活必需品株」11銘柄",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1799114",
+      "published": "2026-12-27 21:54:25",
+      "isoDate": "2026-12-27T21:54:25Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "米国の「少子高齢化」が追い風となる5分野、バンク・オブ・アメリカが選定",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1799117",
+      "published": "2026-12-27 21:39:22",
+      "isoDate": "2026-12-27T21:39:22Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "2027年、S&P500は大幅高へ、 「24%上昇」が見込める3つの理由",
+      "link": "https://jp.investing.com/news/economy-news/article-1799084",
+      "published": "2026-12-27 21:16:57",
+      "isoDate": "2026-12-27T21:16:57Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "新NISAで狙いたい「割安ハイテク株」5選、ウーバーは強気シナリオで株価1.7倍に",
       "link": "https://jp.investing.com/news/stock-market-news/article-1799102",
       "published": "2026-12-27 05:42:51",
       "isoDate": "2026-12-27T05:42:51Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "ビットコイン、5万ドル付近で小幅上昇も市場心理は低迷",
-      "link": "https://jp.investing.com/news/cryptocurrency-news/article-1799099",
-      "published": "2026-12-27 03:42:15",
-      "isoDate": "2026-12-27T03:42:15Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "【年末セール開始】InvestingProが55％オフ、月額1200円未満で利用可能に",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1793520",
-      "published": "2026-12-27 03:05:09",
-      "isoDate": "2026-12-27T03:05:09Z"
     },
     {
       "source": "Investing.com 外為",
@@ -52,37 +87,30 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1795526",
       "published": "2026-12-27 02:46:25",
       "isoDate": "2026-12-27T02:46:25Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "2027年は円高ドル安、年半ばに150円、年末には145円と米シティ予測",
-      "link": "https://jp.investing.com/news/forex-news/article-1799067",
-      "published": "2026-12-26 23:42:10",
-      "isoDate": "2026-12-26T23:42:10Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "2027年のS&P500は大幅高か？ 「24%上昇」が見込める3つの理由",
-      "link": "https://jp.investing.com/news/economy-news/article-1799084",
-      "published": "2026-12-26 23:27:43",
-      "isoDate": "2026-12-26T23:27:43Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "コインベースグローバル、クリスマスに入金バグを悪用したハッキング被害",
-      "link": "https://jp.investing.com/news/cryptocurrency-news/article-1799091",
-      "published": "2026-12-26 22:21:26",
-      "isoDate": "2026-12-26T22:21:26Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "新興市場見通し：強もみ合いか、年末年始は需給主導相場へ",
-      "link": "https://jp.investing.com/news/forex-news/article-1799061",
-      "published": "2026-12-26 05:00:04",
-      "isoDate": "2026-12-26T05:00:04Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "コインベース幹部、サトシ・ナカモトの正体に迫る手がかりの一つを検証",
+      "link": "https://coinpost.jp/?p=753939",
+      "published": "Mon, 28 Dec 2026 10:00:59 +0900",
+      "isoDate": "2026-12-28T01:00:59Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ビットコイン、27年に8万ドル台後半も　過去サイクル分析＝アナリスト",
+      "link": "https://coinpost.jp/?p=753934",
+      "published": "Mon, 28 Dec 2026 08:55:17 +0900",
+      "isoDate": "2026-12-27T23:55:17Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ビットコイン弱気相場、最高値から425日で過去最長に＝アナリスト",
+      "link": "https://coinpost.jp/?p=753931",
+      "published": "Mon, 28 Dec 2026 08:03:53 +0900",
+      "isoDate": "2026-12-27T23:03:53Z"
+    },
     {
       "source": "CoinPost",
       "title": "ビットコイン、暗号解読懸念後退で800万円台　年末の5万ドル突破が焦点｜bitbankアナリスト寄稿",
@@ -152,34 +180,6 @@
       "link": "https://coinpost.jp/?p=753808",
       "published": "Fri, 25 Dec 2026 22:00:36 +0900",
       "isoDate": "2026-12-25T13:00:36Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "機関12社の2026年ビットコイン・仮想通貨予測の結果、的中率47％",
-      "link": "https://coinpost.jp/?p=753656",
-      "published": "Fri, 25 Dec 2026 20:30:52 +0900",
-      "isoDate": "2026-12-25T11:30:52Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "enish、暗号資産トレジャリー事業を終了へ　量子懸念と資金確保で",
-      "link": "https://coinpost.jp/?p=753888",
-      "published": "Fri, 25 Dec 2026 18:34:18 +0900",
-      "isoDate": "2026-12-25T09:34:18Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "Zaif、モナコインなど4銘柄を取扱廃止へ",
-      "link": "https://coinpost.jp/?p=753882",
-      "published": "Fri, 25 Dec 2026 18:21:21 +0900",
-      "isoDate": "2026-12-25T09:21:21Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "JBA、暗号資産の源泉分離課税の選択制や法人税見直しなどを要望",
-      "link": "https://coinpost.jp/?p=753851",
-      "published": "Fri, 25 Dec 2026 17:13:20 +0900",
-      "isoDate": "2026-12-25T08:13:20Z"
     }
   ]
 }
