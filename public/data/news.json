@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-29T12:08:42Z",
-  "last_checked": "2026-12-29T12:08:42Z",
+  "updated": "2026-12-29T20:18:50Z",
+  "last_checked": "2026-12-29T20:18:50Z",
   "gold_items": [
+    {
+      "source": "Investing.com 商品先物",
+      "title": "ユーロが21ヶ月ぶり安値、ユーロネクスト小麦先物が上昇",
+      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1800335",
+      "published": "2026-12-29 19:03:30",
+      "isoDate": "2026-12-29T19:03:30Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "北西欧ガソリン精製マージン、約2週間ぶり高値の6.56ドル/バレルに上昇",
+      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1800328",
+      "published": "2026-12-29 18:46:07",
+      "isoDate": "2026-12-29T18:46:07Z"
+    },
     {
       "source": "Investing.com 商品先物",
       "title": "ウェルズ・ファーゴ：コモディティの最近の下落は買い場",
@@ -18,14 +32,14 @@
     },
     {
       "source": "Investing.com 商品先物",
-      "title": "金価格、地政学的リスクで小幅上昇もFRB利上げ観測が上値抑制",
+      "title": "ドル高とFED利上げ期待が重荷、金価格が下落",
       "link": "https://jp.investing.com/news/commodities-news/article-1799886",
       "published": "2026-12-29 01:49:35",
       "isoDate": "2026-12-29T01:49:35Z"
     },
     {
       "source": "Investing.com 商品先物",
-      "title": "ブレント原油が91ドル回復、供給過剰懸念は続く",
+      "title": "ホルムズ海峡リスクと2027年の供給過剰見通しが交錯し、原油価格が下落",
       "link": "https://jp.investing.com/news/commodities-news/article-1799861",
       "published": "2026-12-29 01:00:29",
       "isoDate": "2026-12-29T01:00:29Z"
@@ -43,29 +57,29 @@
       "link": "https://jp.investing.com/news/commodities-news/article-1799173",
       "published": "2026-12-28 01:10:53",
       "isoDate": "2026-12-28T01:10:53Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "ロシア産LNGタンカー、EU禁輸前に欧州港へ急ぐ",
-      "link": "https://jp.investing.com/news/commodities-news/article-1799086",
-      "published": "2026-12-26 16:04:27",
-      "isoDate": "2026-12-26T16:04:27Z"
     }
   ],
   "usdjpy_items": [
+    {
+      "source": "Investing.com 外為",
+      "title": "【考察】NVIDIAとアンソロピック、2027年に買うべきAI株はどっちだ？",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1800098",
+      "published": "2026-12-29 12:58:07",
+      "isoDate": "2026-12-29T12:58:07Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "年末年始セール中、12月のAI推奨銘柄が今なら55％オフ",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1774389",
+      "published": "2026-12-29 11:58:33",
+      "isoDate": "2026-12-29T11:58:33Z"
+    },
     {
       "source": "Investing.com 外為",
       "title": "日本人が知らない米国の中小型株、AIの推奨後に株価「2倍超」の銘柄も",
       "link": "https://jp.investing.com/news/stock-market-news/article-1785717",
       "published": "2026-12-29 08:58:24",
       "isoDate": "2026-12-29T08:58:24Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "AI株急落の今こそ注目の「バフェット銘柄」、年初来60%高の米鉄鋼株も",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1772971",
-      "published": "2026-12-29 08:51:55",
-      "isoDate": "2026-12-29T08:51:55Z"
     },
     {
       "source": "Investing.com 外為",
@@ -80,13 +94,6 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1797758",
       "published": "2026-12-29 00:33:04",
       "isoDate": "2026-12-29T00:33:04Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "AIが買い推奨の米クラウド株が11％急騰、「インシデント管理」の注目企業",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1779510",
-      "published": "2026-12-29 00:28:17",
-      "isoDate": "2026-12-29T00:28:17Z"
     },
     {
       "source": "Investing.com 外為",
@@ -127,7 +134,28 @@
   "btc_items": [
     {
       "source": "CoinPost",
-      "title": "メタプラネット、ビットコイン還元カードを提供へ　ナッジに出資",
+      "title": "ビットコイン量子対策、ウォレット間の署名前データ規格に草案",
+      "link": "https://coinpost.jp/?p=754034",
+      "published": "Tue, 29 Dec 2026 23:00:19 +0900",
+      "isoDate": "2026-12-29T14:00:19Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ビットコインは「失われた10年」か、価格は極めて割安＝ビットワイズ幹部",
+      "link": "https://coinpost.jp/?p=754016",
+      "published": "Tue, 29 Dec 2026 22:30:21 +0900",
+      "isoDate": "2026-12-29T13:30:21Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "アルト86銘柄の過半が半値以下、HYPE除くとBTC下回る＝SoSoValue",
+      "link": "https://coinpost.jp/?p=754019",
+      "published": "Tue, 29 Dec 2026 22:00:09 +0900",
+      "isoDate": "2026-12-29T13:00:09Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "メタプラネット、ビットコインが貯まるクレジットカードを提供へ",
       "link": "https://coinpost.jp/?p=754038",
       "published": "Tue, 29 Dec 2026 18:00:34 +0900",
       "isoDate": "2026-12-29T09:00:34Z"
@@ -208,20 +236,6 @@
       "link": "https://coinpost.jp/?p=753949",
       "published": "Mon, 28 Dec 2026 15:00:07 +0900",
       "isoDate": "2026-12-28T06:00:07Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "エルサルバドル、仮想通貨で得る市民権制度を年内終了へ＝EU報告書",
-      "link": "https://coinpost.jp/?p=753954",
-      "published": "Mon, 28 Dec 2026 11:51:03 +0900",
-      "isoDate": "2026-12-28T02:51:03Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "グーグル、ジェミニの暗号解読利用を制限　米AI大手3社の対応出そろう",
-      "link": "https://coinpost.jp/?p=753945",
-      "published": "Mon, 28 Dec 2026 10:41:19 +0900",
-      "isoDate": "2026-12-28T01:41:19Z"
     }
   ]
 }
