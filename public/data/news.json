@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-29T03:31:43Z",
-  "last_checked": "2026-12-29T03:31:43Z",
+  "updated": "2026-12-29T12:08:42Z",
+  "last_checked": "2026-12-29T12:08:42Z",
   "gold_items": [
+    {
+      "source": "Investing.com 商品先物",
+      "title": "ウェルズ・ファーゴ：コモディティの最近の下落は買い場",
+      "link": "https://jp.investing.com/news/commodities-news/article-1800095",
+      "published": "2026-12-29 11:49:16",
+      "isoDate": "2026-12-29T11:49:16Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "欧州ガス価格が分岐、英国市場は休暇明けで3%超上昇",
+      "link": "https://jp.investing.com/news/commodities-news/article-1800063",
+      "published": "2026-12-29 10:42:52",
+      "isoDate": "2026-12-29T10:42:52Z"
+    },
     {
       "source": "Investing.com 商品先物",
       "title": "金価格、地政学的リスクで小幅上昇もFRB利上げ観測が上値抑制",
@@ -11,7 +25,7 @@
     },
     {
       "source": "Investing.com 商品先物",
-      "title": "ホルムズ海峡の緊張続く中、原油相場は横ばい",
+      "title": "ブレント原油が91ドル回復、供給過剰懸念は続く",
       "link": "https://jp.investing.com/news/commodities-news/article-1799861",
       "published": "2026-12-29 01:00:29",
       "isoDate": "2026-12-29T01:00:29Z"
@@ -41,10 +55,24 @@
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
-      "title": "シンガポール、NvidiaチップのMegaspeedによる密輸疑惑で刑事訴追",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1799907",
-      "published": "2026-12-29 02:15:39",
-      "isoDate": "2026-12-29T02:15:39Z"
+      "title": "日本人が知らない米国の中小型株、AIの推奨後に株価「2倍超」の銘柄も",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1785717",
+      "published": "2026-12-29 08:58:24",
+      "isoDate": "2026-12-29T08:58:24Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "AI株急落の今こそ注目の「バフェット銘柄」、年初来60%高の米鉄鋼株も",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1772971",
+      "published": "2026-12-29 08:51:55",
+      "isoDate": "2026-12-29T08:51:55Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "有事のドル買いで円安加速、5カ月ぶり162円台後半、「介入」を警戒",
+      "link": "https://jp.investing.com/news/forex-news/article-1799938",
+      "published": "2026-12-29 05:37:27",
+      "isoDate": "2026-12-29T05:37:27Z"
     },
     {
       "source": "Investing.com 外為",
@@ -94,23 +122,37 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1799433",
       "published": "2026-12-28 23:02:42",
       "isoDate": "2026-12-28T23:02:42Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "混迷のハイテク株市場の「勝ち組」は？ AIが見抜いた有望株と売り時",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1780883",
-      "published": "2026-12-28 08:32:20",
-      "isoDate": "2026-12-28T08:32:20Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "2027年の新NISAで検討したい「日本の大型株」、AIで5銘柄を厳選",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1772005",
-      "published": "2026-12-28 08:01:22",
-      "isoDate": "2026-12-28T08:01:22Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "メタプラネット、ビットコイン還元カードを提供へ　ナッジに出資",
+      "link": "https://coinpost.jp/?p=754038",
+      "published": "Tue, 29 Dec 2026 18:00:34 +0900",
+      "isoDate": "2026-12-29T09:00:34Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "仮想通貨を知る人の投資経験率、日本12％・米国45％　SBI系調査",
+      "link": "https://coinpost.jp/?p=754028",
+      "published": "Tue, 29 Dec 2026 16:00:26 +0900",
+      "isoDate": "2026-12-29T07:00:26Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ビットコインETF、初の年間純流出へ　13.3万BTC流出＝アナリスト",
+      "link": "https://coinpost.jp/?p=754015",
+      "published": "Tue, 29 Dec 2026 15:30:23 +0900",
+      "isoDate": "2026-12-29T06:30:23Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "トム・リー「ビットマインは2027年のイーサリアムに楽観的」　週次資産報告公開",
+      "link": "https://coinpost.jp/?p=754003",
+      "published": "Tue, 29 Dec 2026 15:00:00 +0900",
+      "isoDate": "2026-12-29T06:00:00Z"
+    },
     {
       "source": "CoinPost",
       "title": "米ライトストラテジー、株価1ドル割れでナスダックから不適合通知",
@@ -180,27 +222,6 @@
       "link": "https://coinpost.jp/?p=753945",
       "published": "Mon, 28 Dec 2026 10:41:19 +0900",
       "isoDate": "2026-12-28T01:41:19Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "コインベース幹部、サトシ・ナカモトの正体に迫る手がかりの一つを検証",
-      "link": "https://coinpost.jp/?p=753939",
-      "published": "Mon, 28 Dec 2026 10:00:59 +0900",
-      "isoDate": "2026-12-28T01:00:59Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ビットコイン、27年に8万ドル台後半も　過去サイクル分析＝アナリスト",
-      "link": "https://coinpost.jp/?p=753934",
-      "published": "Mon, 28 Dec 2026 08:55:17 +0900",
-      "isoDate": "2026-12-27T23:55:17Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ビットコイン弱気相場、最高値から425日で過去最長に＝アナリスト",
-      "link": "https://coinpost.jp/?p=753931",
-      "published": "Mon, 28 Dec 2026 08:03:53 +0900",
-      "isoDate": "2026-12-27T23:03:53Z"
     }
   ]
 }
