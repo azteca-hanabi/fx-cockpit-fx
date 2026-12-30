@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T16:27:37Z",
-  "last_checked": "2026-12-30T16:27:37Z",
+  "updated": "2026-12-30T22:22:26Z",
+  "last_checked": "2026-12-30T22:22:26Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -11,7 +11,7 @@
     },
     {
       "source": "Investing.com 商品先物",
-      "title": "金、2日続落後に小反発－FRB議事録に注目",
+      "title": "金価格、Fed議事録で追加利上げ示唆後も下落継続",
       "link": "https://jp.investing.com/news/commodities-news/article-1800517",
       "published": "2026-12-30 01:21:40",
       "isoDate": "2026-12-30T01:21:40Z"
@@ -76,6 +76,20 @@
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
+      "title": "S&P 500とダウが「デスクロス」を記録――サンタラリーは来るか",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1800920",
+      "published": "2026-12-30 16:59:50",
+      "isoDate": "2026-12-30T16:59:50Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "マスク氏、AnthropicがSpaceXとテスラを遮断したとの報道を否定——「関係は非常に良好」",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1800891",
+      "published": "2026-12-30 15:53:21",
+      "isoDate": "2026-12-30T15:53:21Z"
+    },
+    {
+      "source": "Investing.com 外為",
       "title": "AI分析で「割安サイン点灯」、最大66%の反発期待の米国株4銘柄",
       "link": "https://jp.investing.com/news/stock-market-news/article-1791335",
       "published": "2026-12-30 04:48:14",
@@ -118,24 +132,10 @@
     },
     {
       "source": "Investing.com 外為",
-      "title": "スマホ向け半導体で注目の米ハイテク株、AI分析で「40％超の上昇余地」",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1798613",
-      "published": "2026-12-29 21:48:20",
-      "isoDate": "2026-12-29T21:48:20Z"
-    },
-    {
-      "source": "Investing.com 外為",
       "title": "SpaceXが「スターリンクの月面版」を計画、605基の衛星打ち上げ認可申請",
       "link": "https://jp.investing.com/news/stock-market-news/article-1800316",
       "published": "2026-12-29 21:31:06",
       "isoDate": "2026-12-29T21:31:06Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "【考察】NVIDIAとアンソロピック、2027年に買うべきAI株はどっちだ？",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1800098",
-      "published": "2026-12-29 21:20:16",
-      "isoDate": "2026-12-29T21:20:16Z"
     },
     {
       "source": "Investing.com 外為",
