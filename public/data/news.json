@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-29T20:18:50Z",
-  "last_checked": "2026-12-29T20:18:50Z",
+  "updated": "2026-12-30T01:28:21Z",
+  "last_checked": "2026-12-30T01:28:21Z",
   "gold_items": [
+    {
+      "source": "Investing.com 商品先物",
+      "title": "米原油在庫の急増がホルムズ海峡リスクを相殺し、原油価格が下落",
+      "link": "https://jp.investing.com/news/commodities-news/article-1800506",
+      "published": "2026-12-30 00:59:33",
+      "isoDate": "2026-12-30T00:59:33Z"
+    },
     {
       "source": "Investing.com 商品先物",
       "title": "ユーロが21ヶ月ぶり安値、ユーロネクスト小麦先物が上昇",
@@ -32,14 +39,14 @@
     },
     {
       "source": "Investing.com 商品先物",
-      "title": "ドル高とFED利上げ期待が重荷、金価格が下落",
+      "title": "ドル高とFRB利上げ観測が重荷となり、金価格が下落",
       "link": "https://jp.investing.com/news/commodities-news/article-1799886",
       "published": "2026-12-29 01:49:35",
       "isoDate": "2026-12-29T01:49:35Z"
     },
     {
       "source": "Investing.com 商品先物",
-      "title": "ホルムズ海峡リスクと2027年の供給過剰見通しが交錯し、原油価格が下落",
+      "title": "ホルムズ海峡リスクと2027年の供給過剰見通しが重なり、原油価格が下落",
       "link": "https://jp.investing.com/news/commodities-news/article-1799861",
       "published": "2026-12-29 01:00:29",
       "isoDate": "2026-12-29T01:00:29Z"
@@ -62,10 +69,45 @@
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
+      "title": "SpaceXが「スターリンクの月面版」を計画、605基の衛星打ち上げ認可申請",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1800316",
+      "published": "2026-12-29 21:31:06",
+      "isoDate": "2026-12-29T21:31:06Z"
+    },
+    {
+      "source": "Investing.com 外為",
       "title": "【考察】NVIDIAとアンソロピック、2027年に買うべきAI株はどっちだ？",
       "link": "https://jp.investing.com/news/stock-market-news/article-1800098",
-      "published": "2026-12-29 12:58:07",
-      "isoDate": "2026-12-29T12:58:07Z"
+      "published": "2026-12-29 21:20:16",
+      "isoDate": "2026-12-29T21:20:16Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "2027年に買うべき「マスク銘柄」はテスラかスペースXか？",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1800115",
+      "published": "2026-12-29 21:16:48",
+      "isoDate": "2026-12-29T21:16:48Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "エヌビディア、顧客がGoogleとAMDを検討する中で競争激化に直面",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1800366",
+      "published": "2026-12-29 21:00:03",
+      "isoDate": "2026-12-29T21:00:03Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "米スターバックス、ピザ風スナックなどで1兆円の「フード事業」強化へ",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1800272",
+      "published": "2026-12-29 15:55:28",
+      "isoDate": "2026-12-29T15:55:28Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "年初が株安でも心配無用、2027年も米国株は上昇とウェルズ・ファーゴが予測",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1800080",
+      "published": "2026-12-29 13:11:31",
+      "isoDate": "2026-12-29T13:11:31Z"
     },
     {
       "source": "Investing.com 外為",
@@ -94,44 +136,16 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1797758",
       "published": "2026-12-29 00:33:04",
       "isoDate": "2026-12-29T00:33:04Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "2027年の新NISAで買うべき「日本株」は?　人気13銘柄をAIで徹底比較",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1788655",
-      "published": "2026-12-29 00:25:19",
-      "isoDate": "2026-12-29T00:25:19Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "米ディズニーがスポーツ配信「DAZN」買収を検討か、企業価値は3.3兆円",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1799633",
-      "published": "2026-12-29 00:05:51",
-      "isoDate": "2026-12-29T00:05:51Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "アマゾンとNVIDIAの「危険な融資契約」、AI半導体向けに最大13兆円",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1799748",
-      "published": "2026-12-28 23:39:33",
-      "isoDate": "2026-12-28T23:39:33Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "インテルは2.4%高、ブロードコムは1.4%高、米半導体株は下落から「反発」",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1799368",
-      "published": "2026-12-28 23:14:44",
-      "isoDate": "2026-12-28T23:14:44Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "米国株は反落、キューバ攻撃と対中半導体規制が重荷に",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1799433",
-      "published": "2026-12-28 23:02:42",
-      "isoDate": "2026-12-28T23:02:42Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "2027年のビットコイン価格、6〜9万ドルで推移と予想＝コインシェアーズ",
+      "link": "https://coinpost.jp/?p=750466",
+      "published": "Wed, 30 Dec 2026 09:00:07 +0900",
+      "isoDate": "2026-12-30T00:00:07Z"
+    },
     {
       "source": "CoinPost",
       "title": "ビットコイン量子対策、ウォレット間の署名前データ規格に草案",
