@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-30T22:22:26Z",
-  "last_checked": "2026-12-30T22:22:26Z",
+  "updated": "2026-12-31T02:57:06Z",
+  "last_checked": "2026-12-31T02:57:06Z",
   "gold_items": [
+    {
+      "source": "Investing.com 商品先物",
+      "title": "タカ派的なFed見通しでゴールドが4カ月連続の月間下落へ、年間でも大幅安",
+      "link": "https://jp.investing.com/news/commodities-news/article-1801169",
+      "published": "2026-12-31 02:05:56",
+      "isoDate": "2026-12-31T02:05:56Z"
+    },
+    {
+      "source": "Investing.com 商品先物",
+      "title": "ブレント原油・WTI、12月の下落にもかかわらず2021年以来最大の年間上昇へ",
+      "link": "https://jp.investing.com/news/commodities-news/article-1801161",
+      "published": "2026-12-31 01:04:49",
+      "isoDate": "2026-12-31T01:04:49Z"
+    },
     {
       "source": "Investing.com 商品先物",
       "title": "欧州天然ガス、4カ月ぶり安値付近で小幅下落も2021年以来最大の年間上昇率",
@@ -18,7 +32,7 @@
     },
     {
       "source": "Investing.com 商品先物",
-      "title": "米原油在庫の積み増しが圧力を強め、原油価格がさらに下落",
+      "title": "米原油在庫が8月以来最大の積み増しを記録し、原油価格が5日続落",
       "link": "https://jp.investing.com/news/commodities-news/article-1800506",
       "published": "2026-12-30 00:59:33",
       "isoDate": "2026-12-30T00:59:33Z"
@@ -57,23 +71,44 @@
       "link": "https://jp.investing.com/news/commodities-news/article-1799886",
       "published": "2026-12-29 01:49:35",
       "isoDate": "2026-12-29T01:49:35Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "ホルムズ海峡リスクと2027年の供給過剰見通しが重なり、原油価格が下落",
-      "link": "https://jp.investing.com/news/commodities-news/article-1799861",
-      "published": "2026-12-29 01:00:29",
-      "isoDate": "2026-12-29T01:00:29Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "金利上昇観測と堅調なドルが重荷、金価格が下落",
-      "link": "https://jp.investing.com/news/commodities-news/article-1799189",
-      "published": "2026-12-28 01:38:58",
-      "isoDate": "2026-12-28T01:38:58Z"
     }
   ],
   "usdjpy_items": [
+    {
+      "source": "Investing.com 外為",
+      "title": "マスク氏、アンソロピックとの不仲説を否定、「関係は極めて良好」",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1800891",
+      "published": "2026-12-31 01:14:01",
+      "isoDate": "2026-12-31T01:14:01Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "【新春セールで55%オフ】2027年第1弾の「AI推奨銘柄」が間もなく公開",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1800780",
+      "published": "2026-12-31 00:36:11",
+      "isoDate": "2026-12-31T00:36:11Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "サイバーセキュリティ株が急騰、オクタは一時8%高",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1800715",
+      "published": "2026-12-30 23:30:48",
+      "isoDate": "2026-12-30T23:30:48Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "米国株式市場は大幅続落、過剰な利上げを警戒",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1801117",
+      "published": "2026-12-30 23:15:05",
+      "isoDate": "2026-12-30T23:15:05Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "新年のウォール街に暗雲、S&P500に弱気の「デスクロス」が迫る",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1800688",
+      "published": "2026-12-30 23:13:02",
+      "isoDate": "2026-12-30T23:13:02Z"
+    },
     {
       "source": "Investing.com 外為",
       "title": "S&P 500とダウが「デスクロス」を記録――サンタラリーは来るか",
@@ -83,31 +118,10 @@
     },
     {
       "source": "Investing.com 外為",
-      "title": "マスク氏、AnthropicがSpaceXとテスラを遮断したとの報道を否定——「関係は非常に良好」",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1800891",
-      "published": "2026-12-30 15:53:21",
-      "isoDate": "2026-12-30T15:53:21Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "AI分析で「割安サイン点灯」、最大66%の反発期待の米国株4銘柄",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1791335",
-      "published": "2026-12-30 04:48:14",
-      "isoDate": "2026-12-30T04:48:14Z"
-    },
-    {
-      "source": "Investing.com 外為",
       "title": "2027年の新NISAで買うべき「日本株」は?　人気13銘柄をAIで徹底比較",
       "link": "https://jp.investing.com/news/stock-market-news/article-1788655",
       "published": "2026-12-30 04:40:25",
       "isoDate": "2026-12-30T04:40:25Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "8カ月で「株価1.6倍」の米ヘルスケア株、AIが見抜いた実力",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1797758",
-      "published": "2026-12-30 04:33:41",
-      "isoDate": "2026-12-30T04:33:41Z"
     },
     {
       "source": "Investing.com 外為",
@@ -129,23 +143,37 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1779402",
       "published": "2026-12-30 04:23:49",
       "isoDate": "2026-12-30T04:23:49Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "SpaceXが「スターリンクの月面版」を計画、605基の衛星打ち上げ認可申請",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1800316",
-      "published": "2026-12-29 21:31:06",
-      "isoDate": "2026-12-29T21:31:06Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "2027年に買うべき「マスク銘柄」はテスラかスペースXか？",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1800115",
-      "published": "2026-12-29 21:16:48",
-      "isoDate": "2026-12-29T21:16:48Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "ビットコイン5万ドル台回復、量子対策案で最大の対立点が解消へ",
+      "link": "https://coinpost.jp/?p=754044",
+      "published": "Thu, 31 Dec 2026 11:20:23 +0900",
+      "isoDate": "2026-12-31T02:20:23Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "量子対策加速の2026年、仮想通貨市場を重要ニュースから振り返る",
+      "link": "https://coinpost.jp/?p=752850",
+      "published": "Thu, 31 Dec 2026 11:00:44 +0900",
+      "isoDate": "2026-12-31T02:00:44Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "米政府が早期移行すべき暗号技術を明示、ビットコインや銀行が使う方式も該当",
+      "link": "https://coinpost.jp/?p=754045",
+      "published": "Thu, 31 Dec 2026 10:50:33 +0900",
+      "isoDate": "2026-12-31T01:50:33Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ブラックロック、2027年はAI活用企業に注目　ビットコインと金の分散効果に疑問符",
+      "link": "https://coinpost.jp/?p=750517",
+      "published": "Thu, 31 Dec 2026 09:00:12 +0900",
+      "isoDate": "2026-12-31T00:00:12Z"
+    },
     {
       "source": "CoinPost",
       "title": "仮想通貨の時価総額TOP20と国内発トークン、2026年の騰落率まとめ",
@@ -222,34 +250,6 @@
       "link": "https://coinpost.jp/?p=754000",
       "published": "Tue, 29 Dec 2026 10:30:27 +0900",
       "isoDate": "2026-12-29T01:30:27Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "「2027年、ビットコインは8万ドルに到達と予想」ドラゴンフライ・キャピタル共同経営者",
-      "link": "https://coinpost.jp/?p=753989",
-      "published": "Tue, 29 Dec 2026 10:00:45 +0900",
-      "isoDate": "2026-12-29T01:00:45Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ストラテジー、ビットコイン購入を見送り　ストライブは94BTC追加",
-      "link": "https://coinpost.jp/?p=753994",
-      "published": "Tue, 29 Dec 2026 09:26:26 +0900",
-      "isoDate": "2026-12-29T00:26:26Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "韓国金融委、耐量子移行計画を発表　仮想通貨業者は27年4Qから移行へ",
-      "link": "https://coinpost.jp/?p=753984",
-      "published": "Tue, 29 Dec 2026 09:04:56 +0900",
-      "isoDate": "2026-12-29T00:04:56Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "野村、仮想通貨子会社レーザー・デジタルを英社に売却へ＝日経",
-      "link": "https://coinpost.jp/?p=753978",
-      "published": "Mon, 28 Dec 2026 15:36:26 +0900",
-      "isoDate": "2026-12-28T06:36:26Z"
     }
   ]
 }
