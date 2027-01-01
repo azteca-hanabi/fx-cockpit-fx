@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T15:59:35Z",
-  "last_checked": "2027-01-01T15:59:35Z",
+  "updated": "2027-01-01T22:08:24Z",
+  "last_checked": "2027-01-01T22:08:24Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -43,29 +43,15 @@
       "link": "https://jp.investing.com/news/commodities-news/article-1800506",
       "published": "2026-12-30 00:59:33",
       "isoDate": "2026-12-30T00:59:33Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "ユーロが21ヶ月ぶり安値、ユーロネクスト小麦先物が上昇",
-      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1800335",
-      "published": "2026-12-29 19:03:30",
-      "isoDate": "2026-12-29T19:03:30Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "北西欧ガソリン精製マージン、約2週間ぶり高値の6.56ドル/バレルに上昇",
-      "link": "https://jp.investing.com/news/commodities-news/article-93CH-1800328",
-      "published": "2026-12-29 18:46:07",
-      "isoDate": "2026-12-29T18:46:07Z"
     }
   ],
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
-      "title": "アマゾンの通信衛星、「商売敵」のスペースXのロケットで打ち上げへ",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1801473",
-      "published": "2027-01-01 14:08:22",
-      "isoDate": "2027-01-01T14:08:22Z"
+      "title": "シスコ・システムズが2026年ダウ構成銘柄の最高騰、ナイキは最低迷",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1801643",
+      "published": "2027-01-01 17:54:10",
+      "isoDate": "2027-01-01T17:54:10Z"
     },
     {
       "source": "Investing.com 外為",
@@ -132,6 +118,27 @@
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "バイナンス、改ざんサイトを開くだけで不正ログインの恐れがあるiPhone攻撃に注意喚起",
+      "link": "https://coinpost.jp/?p=754077",
+      "published": "Sat, 02 Jan 2027 06:40:04 +0900",
+      "isoDate": "2027-01-01T21:40:04Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ビットコインの2027年高値、米金融政策と量子対策次第で最大9万9000ドルか＝CryptoQuant",
+      "link": "https://coinpost.jp/?p=754078",
+      "published": "Sat, 02 Jan 2027 06:20:06 +0900",
+      "isoDate": "2027-01-01T21:20:06Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "ストラテジーのビットコイン保有量、2026年に18万2500BTC増加し発行上限の4％超に",
+      "link": "https://coinpost.jp/?p=754079",
+      "published": "Sat, 02 Jan 2027 05:50:08 +0900",
+      "isoDate": "2027-01-01T20:50:08Z"
+    },
     {
       "source": "CoinPost",
       "title": "2027年のビットコイン、「供給よりも需要」が価格を左右する可能性＝フィデリティ",
