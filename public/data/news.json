@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-02T02:50:42Z",
-  "last_checked": "2027-01-02T02:50:42Z",
+  "updated": "2027-01-02T10:02:12Z",
+  "last_checked": "2027-01-02T10:02:12Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -32,6 +32,13 @@
     }
   ],
   "usdjpy_items": [
+    {
+      "source": "Investing.com 外為",
+      "title": "2027年の新NISA「年初一括投資」、アップルとグーグル株のどちらが買いか？",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1798625",
+      "published": "2027-01-02 04:39:49",
+      "isoDate": "2027-01-02T04:39:49Z"
+    },
     {
       "source": "Investing.com 外為",
       "title": "2027年の「勝ち組株」を最速入手！ AI厳選の米国株4選、最大71%の上昇余地",
@@ -94,16 +101,16 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1801624",
       "published": "2027-01-01 07:31:47",
       "isoDate": "2027-01-01T07:31:47Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "2027年のS&P 500は14%上昇へ、米シティが「波乱含みの1年」を予測",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1801266",
-      "published": "2026-12-31 23:26:11",
-      "isoDate": "2026-12-31T23:26:11Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "「2027年にAIがサトシの正体を特定」、米資産運用大手F・テンプルトンが予測",
+      "link": "https://coinpost.jp/?p=754098",
+      "published": "Sat, 02 Jan 2027 14:00:07 +0900",
+      "isoDate": "2027-01-02T05:00:07Z"
+    },
     {
       "source": "CoinPost",
       "title": "仮想通貨Starknet（スタークネット）の独自チェーン、量子・AIの脅威から資産を100年守る設計目指す",
@@ -187,20 +194,6 @@
       "link": "https://coinpost.jp/?p=754044",
       "published": "Thu, 31 Dec 2026 11:20:23 +0900",
       "isoDate": "2026-12-31T02:20:23Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "量子対策加速の2026年、仮想通貨市場を重要ニュースから振り返る",
-      "link": "https://coinpost.jp/?p=752850",
-      "published": "Thu, 31 Dec 2026 11:00:44 +0900",
-      "isoDate": "2026-12-31T02:00:44Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "米政府、銀行も使う暗号技術の期限を8年早め2027年末に　ビットコインの方式も早期移行対象",
-      "link": "https://coinpost.jp/?p=754045",
-      "published": "Thu, 31 Dec 2026 10:50:33 +0900",
-      "isoDate": "2026-12-31T01:50:33Z"
     }
   ]
 }
