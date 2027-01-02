@@ -1,7 +1,14 @@
 {
-  "updated": "2027-01-02T10:02:12Z",
-  "last_checked": "2027-01-02T10:02:12Z",
+  "updated": "2027-01-02T17:00:16Z",
+  "last_checked": "2027-01-02T17:00:16Z",
   "gold_items": [
+    {
+      "source": "Investing.com 商品先物",
+      "title": "イラン情勢緊迫で暗号資産市場の「原油先物」が急騰、WTIが9%高",
+      "link": "https://jp.investing.com/news/commodities-news/article-1801658",
+      "published": "2027-01-02 12:16:13",
+      "isoDate": "2027-01-02T12:16:13Z"
+    },
     {
       "source": "Investing.com 商品先物",
       "title": "欧州天然ガス価格、イラン攻撃報道で急騰―年間上昇率130%超",
@@ -22,16 +29,23 @@
       "link": "https://jp.investing.com/news/commodities-news/article-1801161",
       "published": "2026-12-31 01:04:49",
       "isoDate": "2026-12-31T01:04:49Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "欧州天然ガス、4カ月ぶり安値付近で小幅下落も2021年以来最大の年間上昇率",
-      "link": "https://jp.investing.com/news/commodities-news/article-1800735",
-      "published": "2026-12-30 12:31:16",
-      "isoDate": "2026-12-30T12:31:16Z"
     }
   ],
   "usdjpy_items": [
+    {
+      "source": "Investing.com 外為",
+      "title": "新NISAで狙いたい「割安ハイテク株」5選、ウーバーは強気シナリオで株価1.7倍に",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1799102",
+      "published": "2027-01-02 09:59:38",
+      "isoDate": "2027-01-02T09:59:38Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "8カ月で「株価1.6倍」の米ヘルスケア株、AIが見抜いた実力",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1797758",
+      "published": "2027-01-02 09:57:39",
+      "isoDate": "2027-01-02T09:57:39Z"
+    },
     {
       "source": "Investing.com 外為",
       "title": "2027年の新NISA「年初一括投資」、アップルとグーグル株のどちらが買いか？",
@@ -87,20 +101,6 @@
       "link": "https://jp.investing.com/news/technology-news/article-1801650",
       "published": "2027-01-01 23:05:40",
       "isoDate": "2027-01-01T23:05:40Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "半導体株は2027年初めに底打ちか、米金融大手が選ぶ有望5銘柄",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1789182",
-      "published": "2027-01-01 07:48:29",
-      "isoDate": "2027-01-01T07:48:29Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "アンソロピック、2年以上にわたりユーザー情報を「外部に誤送信」と発表",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1801624",
-      "published": "2027-01-01 07:31:47",
-      "isoDate": "2027-01-01T07:31:47Z"
     }
   ],
   "btc_items": [
