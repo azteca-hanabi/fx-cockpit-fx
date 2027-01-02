@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T22:08:24Z",
-  "last_checked": "2027-01-01T22:08:24Z",
+  "updated": "2027-01-02T02:50:42Z",
+  "last_checked": "2027-01-02T02:50:42Z",
   "gold_items": [
     {
       "source": "Investing.com 商品先物",
@@ -29,36 +29,57 @@
       "link": "https://jp.investing.com/news/commodities-news/article-1800735",
       "published": "2026-12-30 12:31:16",
       "isoDate": "2026-12-30T12:31:16Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "金価格、Fed議事録で追加利上げ示唆後も下落継続",
-      "link": "https://jp.investing.com/news/commodities-news/article-1800517",
-      "published": "2026-12-30 01:21:40",
-      "isoDate": "2026-12-30T01:21:40Z"
-    },
-    {
-      "source": "Investing.com 商品先物",
-      "title": "米原油在庫が8月以来最大の積み増しを記録し、原油価格が5日続落",
-      "link": "https://jp.investing.com/news/commodities-news/article-1800506",
-      "published": "2026-12-30 00:59:33",
-      "isoDate": "2026-12-30T00:59:33Z"
     }
   ],
   "usdjpy_items": [
     {
       "source": "Investing.com 外為",
-      "title": "シスコ・システムズが2026年ダウ構成銘柄の最高騰、ナイキは最低迷",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1801643",
-      "published": "2027-01-01 17:54:10",
-      "isoDate": "2027-01-01T17:54:10Z"
+      "title": "2027年の「勝ち組株」を最速入手！ AI厳選の米国株4選、最大71%の上昇余地",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1801207",
+      "published": "2027-01-02 00:30:27",
+      "isoDate": "2027-01-02T00:30:27Z"
     },
     {
       "source": "Investing.com 外為",
-      "title": "米ハイテク「M7」が失速した2026年、アップルとアマゾンが「意外な勝ち組」に",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1801479",
-      "published": "2027-01-01 13:32:38",
-      "isoDate": "2027-01-01T13:32:38Z"
+      "title": "株価2倍超の実績も、AIが太鼓判を押す「2027年の勝ち組株」一挙公開中",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1800684",
+      "published": "2027-01-02 00:26:02",
+      "isoDate": "2027-01-02T00:26:02Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "【新春セールで55%オフ】2027年第1弾の「AI推奨銘柄」を絶賛公開中",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1800780",
+      "published": "2027-01-02 00:19:30",
+      "isoDate": "2027-01-02T00:19:30Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "2026年のS&P 500「勝ち組・負け組」10銘柄、首位モデルナは株価8.7倍に急伸",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1801642",
+      "published": "2027-01-01 23:48:04",
+      "isoDate": "2027-01-01T23:48:04Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "AIインフラの「次の勝ち組」は？ 米投資大手が有望視する8銘柄",
+      "link": "https://jp.investing.com/news/analyst-ratings/article-1801653",
+      "published": "2027-01-01 23:38:58",
+      "isoDate": "2027-01-01T23:38:58Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "2026年のNYダウ「勝ち組・負け組」10銘柄、最上位にCISCO、最下位にNIKE",
+      "link": "https://jp.investing.com/news/stock-market-news/article-1801643",
+      "published": "2027-01-01 23:31:18",
+      "isoDate": "2027-01-01T23:31:18Z"
+    },
+    {
+      "source": "Investing.com 外為",
+      "title": "米民主党の次期下院議長、「AI開発の一時停止」要求、規制強化へ",
+      "link": "https://jp.investing.com/news/technology-news/article-1801650",
+      "published": "2027-01-01 23:05:40",
+      "isoDate": "2027-01-01T23:05:40Z"
     },
     {
       "source": "Investing.com 外為",
@@ -80,44 +101,37 @@
       "link": "https://jp.investing.com/news/stock-market-news/article-1801266",
       "published": "2026-12-31 23:26:11",
       "isoDate": "2026-12-31T23:26:11Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "エヌビディア株は2026年に28%下落、時価総額212兆円が消失",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1801503",
-      "published": "2026-12-31 23:02:18",
-      "isoDate": "2026-12-31T23:02:18Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "Oktaなどサイバーセキュリティ関連株が続伸、AI大手への攻撃頻発で",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1801226",
-      "published": "2026-12-31 22:50:58",
-      "isoDate": "2026-12-31T22:50:58Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "テスラの人型ロボがサッカーの足技を披露、「実用化」には課題も",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1801511",
-      "published": "2026-12-31 22:36:53",
-      "isoDate": "2026-12-31T22:36:53Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "2027年の「勝ち組株」を最速入手！ AI厳選の米国株4選、最大71%の上昇余地",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1801207",
-      "published": "2026-12-31 07:44:12",
-      "isoDate": "2026-12-31T07:44:12Z"
-    },
-    {
-      "source": "Investing.com 外為",
-      "title": "株価2倍超の実績も、AIが太鼓判を押す「2027年の勝ち組株」一挙公開へ",
-      "link": "https://jp.investing.com/news/stock-market-news/article-1800684",
-      "published": "2026-12-31 02:48:08",
-      "isoDate": "2026-12-31T02:48:08Z"
     }
   ],
   "btc_items": [
+    {
+      "source": "CoinPost",
+      "title": "仮想通貨Starknet（スタークネット）の独自チェーン、量子・AIの脅威から資産を100年守る設計目指す",
+      "link": "https://coinpost.jp/?p=754083",
+      "published": "Sat, 02 Jan 2027 11:40:20 +0900",
+      "isoDate": "2027-01-02T02:40:20Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "Delphi Digitalの2027年見通し　上半期は「リスクオフ」、長期は通貨価値希薄に注目",
+      "link": "https://coinpost.jp/?p=751315",
+      "published": "Sat, 02 Jan 2027 11:00:22 +0900",
+      "isoDate": "2027-01-02T02:00:22Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "アダム・バック、米政府の早急な暗号移行勧告受けビットコインの長期保管に2段構えの新署名を提案",
+      "link": "https://coinpost.jp/?p=754082",
+      "published": "Sat, 02 Jan 2027 08:00:16 +0900",
+      "isoDate": "2027-01-01T23:00:16Z"
+    },
+    {
+      "source": "CoinPost",
+      "title": "イーサリアム財団研究者、一部の楕円曲線暗号をAI活用で従来より効率的に解読できると推計",
+      "link": "https://coinpost.jp/?p=754075",
+      "published": "Sat, 02 Jan 2027 07:40:00 +0900",
+      "isoDate": "2027-01-01T22:40:00Z"
+    },
     {
       "source": "CoinPost",
       "title": "バイナンス、改ざんサイトを開くだけで不正ログインの恐れがあるiPhone攻撃に注意喚起",
@@ -187,27 +201,6 @@
       "link": "https://coinpost.jp/?p=754045",
       "published": "Thu, 31 Dec 2026 10:50:33 +0900",
       "isoDate": "2026-12-31T01:50:33Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ブラックロック、2027年はAI活用企業に注目　ビットコインと金の分散効果に疑問符",
-      "link": "https://coinpost.jp/?p=750517",
-      "published": "Thu, 31 Dec 2026 09:00:12 +0900",
-      "isoDate": "2026-12-31T00:00:12Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "仮想通貨の時価総額TOP20と国内発トークン、2026年の騰落率まとめ",
-      "link": "https://coinpost.jp/?p=753103",
-      "published": "Wed, 30 Dec 2026 11:00:54 +0900",
-      "isoDate": "2026-12-30T02:00:54Z"
-    },
-    {
-      "source": "CoinPost",
-      "title": "2027年のビットコイン価格、6〜9万ドルで推移と予想＝コインシェアーズ",
-      "link": "https://coinpost.jp/?p=750466",
-      "published": "Wed, 30 Dec 2026 09:00:07 +0900",
-      "isoDate": "2026-12-30T00:00:07Z"
     }
   ]
 }
